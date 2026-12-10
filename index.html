@@ -3,198 +3,311 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Applied AI &amp; Systems Reference Curriculum (#001..#494)</title>
+  <meta name="theme-color" content="#f6f6ef" />
+  <title>Applied AI &amp; Systems Engineering</title>
   <style>
     :root {
-      --bg: #0b1020; --card: #141c33; --card-alt: #10172b; --text: #eef2ff; --muted: #9aa7c7;
-      --accent: #4cc9f0; --ok: #2ec4b6; --warn: #ffb703; --danger: #ef4444; --purple: #a78bfa; --border: #243055;
+      color-scheme: light;
+      --canvas: #f6f6ef;
+      --paper: #fffefa;
+      --ink: #192b25;
+      --muted: #52625a;
+      --line: #dfe5da;
+      --accent: #1a5943;
+      --soft: #e8f0e4;
+      --hero: #13362d;
+      --highlight: #d6efa1;
+      --focus: #20664c;
+      --radius: 18px;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      line-height: 1.5;
     }
-    * { box-sizing: border-box; }
+    *, *::before, *::after { box-sizing: border-box; }
     body {
-      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
-      background: var(--bg); color: var(--text); line-height: 1.5;
+      margin: 0; color: var(--ink);
+      background: radial-gradient(ellipse at top left, #eaf0e3 0, transparent 32rem), var(--canvas);
     }
-    .wrap { max-width: 1240px; margin: 0 auto; padding: 20px 18px 64px; }
-    header {
-      background: var(--card); border: 1px solid var(--border); border-radius: 12px;
-      padding: 18px 20px; margin-bottom: 14px;
+    [hidden] { display: none !important; }
+    button, input, select { font: inherit; color: inherit; }
+    button, select, summary, input[type="checkbox"] { cursor: pointer; }
+    a { color: var(--accent); text-underline-offset: .22em; }
+    :focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
+    .skip-link {
+      position: fixed; z-index: 5; top: 10px; left: 10px; padding: 9px 13px;
+      background: var(--paper); border-radius: 7px; transform: translateY(-150%);
     }
-    h1 { margin: 0 0 8px 0; font-size: 1.38rem; }
-    .meta { display: flex; flex-wrap: wrap; gap: 14px; color: var(--muted); font-size: 0.88rem; }
-    .meta strong { color: var(--text); }
-    .banner {
-      background: #102a43; border: 1px solid #1d4e89; border-radius: 10px;
-      padding: 11px 14px; margin-top: 12px; font-size: 0.87rem; display: flex;
-      justify-content: space-between; gap: 12px; align-items: center; flex-wrap: wrap;
+    .skip-link:focus { transform: translateY(0); }
+    .shell { max-width: 1440px; margin: auto; padding-inline: clamp(16px, 4vw, 60px); }
+    .layout {
+      display: grid; grid-template-columns: minmax(190px, 218px) minmax(0, 1fr);
+      gap: clamp(22px, 3vw, 46px); align-items: start; padding-block: 26px 72px;
     }
-    .banner.warn { background: #261a0e; border-color: #92400e; color: #fde68a; }
-    .controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 11px; align-items: center; }
-    .btn {
-      background: #1b2542; color: var(--text); border: 1px solid var(--border);
-      padding: 6px 11px; border-radius: 8px; cursor: pointer; font-size: 0.82rem; text-decoration: none;
+    .sidebar { position: sticky; top: 24px; max-height: calc(100vh - 48px); overflow-y: auto; padding: 13px 3px 6px; }
+    .nav-heading, .field-caption, .metric-label {
+      color: var(--muted); font-size: .71rem; font-weight: 750; letter-spacing: .11em; text-transform: uppercase;
     }
-    .btn:hover { border-color: var(--accent); }
-    .btn.active { background: var(--accent); color: #08101e; border-color: var(--accent); font-weight: 600; }
-    .btn.primary { background: #1d4ed8; border-color: #2563eb; font-weight: 600; }
-    .btn.danger { background: #3b1318; border-color: #7f1d1d; color: #fecaca; }
-    .btn.danger.active { background: #ef4444; color: #fff; border-color: #ef4444; }
-    select.speed {
-      background: #0f1628; color: var(--text); border: 1px solid var(--border);
-      border-radius: 8px; padding: 6px 10px; font-size: 0.83rem;
+    .nav-heading { margin: 0 0 12px 10px; }
+    .stage-nav { display: grid; gap: 4px; }
+    .stage-link {
+      display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 9px;
+      width: 100%; align-items: center; padding: 9px 10px; border: 1px solid transparent;
+      border-radius: 11px; background: transparent; text-align: left; font-size: .87rem;
     }
-    input.search {
-      flex: 1; min-width: 240px; background: #0f1628; color: var(--text);
-      border: 1px solid var(--border); border-radius: 8px; padding: 7px 11px; font-size: 0.86rem;
+    .stage-link:hover { background: #eef1e8; }
+    .stage-link[aria-pressed="true"] { background: var(--soft); border-color: #d7e3d0; color: #194b38; font-weight: 700; }
+    .nav-index { font-variant-numeric: tabular-nums; }
+    .nav-index { color: var(--muted); font-size: .73rem; }
+    .nav-overview { display: flex; justify-content: space-between; margin-bottom: 4px; }
+    .hero {
+      position: relative; isolation: isolate; overflow: hidden; display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(152px, 215px); gap: 22px; align-items: end;
+      min-height: 286px; padding: clamp(24px, 3.8vw, 55px); border-radius: 24px;
+      background: radial-gradient(ellipse at 95% 0, #73966145 0, transparent 54%),
+        linear-gradient(122deg, #102c24 10%, #164238 62%, #295845 100%);
+      color: #f9faee; box-shadow: 0 15px 35px #254f2f1a;
     }
-    .stats-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 10px; margin: 12px 0 6px 0;
+    main[data-stage^="S"] .hero { --contour: #d6efa129; }
+    main:is([data-stage="S4"], [data-stage="S5"]) .hero {
+      --contour: #f2dda130;
+      background: radial-gradient(ellipse at 95% 0, #a1a56755 0, transparent 58%),
+        linear-gradient(122deg, #192b25 10%, #314439 64%, #52674a 100%);
     }
-    .stat-box {
-      background: #0f1628; border: 1px solid var(--border); border-radius: 8px;
-      padding: 10px 12px; font-size: 0.81rem; color: var(--muted);
+    main:is([data-stage="S6"], [data-stage="S7"], [data-stage="S8"], [data-stage="S9"]) .hero {
+      --contour: #b8e5d530;
+      background: radial-gradient(ellipse at 95% 0, #728eb455 0, transparent 58%),
+        linear-gradient(122deg, #152b2b 10%, #1f4345 62%, #335763 100%);
     }
-    .stat-box strong { display: block; color: var(--text); font-size: 0.94rem; margin-top: 3px; }
-    .prog-bar-outer {
-      width: 100%; height: 7px; background: #1e2944; border-radius: 999px; overflow: hidden; margin-top: 6px;
+    .hero::before {
+      content: ""; position: absolute; z-index: -1; pointer-events: none; inset: 0;
+      background: repeating-radial-gradient(ellipse at 99% 112%, transparent 0 14px, var(--contour, #d6efa129) 15px 16px, transparent 17px 24px);
+      mask-image: linear-gradient(110deg, transparent 31%, #000 78%);
     }
-    .prog-bar-inner { height: 100%; background: var(--ok); transition: width 0.2s ease; }
-    .stage-grid {
-      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 8px; margin-bottom: 14px;
+    .hero h1 {
+      margin: 0; font-family: Georgia, serif; font-weight: 400; font-size: clamp(2.6rem, 5.1vw, 5.1rem);
+      line-height: .98; letter-spacing: -.065em; text-wrap: balance;
     }
-    .stage-pill {
-      background: var(--card); border: 1px solid var(--border); border-radius: 8px;
-      padding: 8px 11px; cursor: pointer; text-align: left; color: var(--text);
+    .hero h1 span { color: var(--highlight); }
+    .hero-meta { margin: 0 0 13px; font-size: .78rem; font-weight: 650; color: #e0eadf; }
+    .hero-action {
+      display: inline-flex; align-items: center; gap: 12px; margin-top: 23px;
+      border: 1px solid transparent; border-radius: 8px; padding: 9px 15px;
+      background: var(--highlight); color: #17342c; text-decoration: none; font-size: .87rem; font-weight: 750;
     }
-    .stage-pill:hover { border-color: var(--accent); }
-    .stage-pill .sp-top { display: flex; justify-content: space-between; font-size: 0.79rem; font-weight: 700; color: var(--accent); }
-    .stage-pill .sp-bot { font-size: 0.76rem; color: var(--muted); margin-top: 2px; }
-    .stage-header {
-      margin: 18px 0 8px 0; padding: 10px 14px; border-radius: 10px;
-      background: #101933; border: 1px solid #2b3b66; display: flex; justify-content: space-between;
-      align-items: center; gap: 12px; flex-wrap: wrap; cursor: pointer;
+    .hero-action:hover { background: #ecf9cb; }
+    .hero-action:focus-visible { outline-color: #f4ffd8; }
+    .hero-aside {
+      align-self: end; border: 1px solid #e2f6df3b; border-radius: 14px; padding: 14px 15px;
+      background: linear-gradient(145deg, #153e34b5, #123128e8); box-shadow: 0 8px 20px #09221938;
     }
-    .stage-header h2 { margin: 0; font-size: 1.03rem; color: #93c5fd; }
-    .stage-header .sh-sub { font-size: 0.81rem; color: var(--muted); margin-top: 2px; }
-    .stage-header .sh-right { font-size: 0.82rem; color: #a7f3d0; font-weight: 600; white-space: nowrap; }
-    .card {
-      background: var(--card); border: 1px solid var(--border); border-radius: 10px;
-      padding: 13px 16px; margin-bottom: 8px; display: grid; grid-template-columns: 58px 1fr; gap: 12px; align-items: start;
+    .hero-aside .metric-label { color: #d7e6d6; margin-bottom: 7px; }
+    .focus-title {
+      display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 4; overflow: hidden;
+      color: #f3f9ec; font-size: .92rem; line-height: 1.4; font-weight: 650; text-decoration: none; overflow-wrap: anywhere;
     }
-    @media (max-width: 640px) {
-      .card { grid-template-columns: 1fr; gap: 6px; }
-      .seq { text-align: left; }
+    .focus-title[href]:hover { color: var(--highlight); text-decoration: underline; }
+    .focus-title:focus-visible { outline-color: #f4ffd8; }
+    .focus-duration { display: block; color: #e0eadf; margin-top: 5px; font-size: .79rem; }
+    .progress-summary { margin-top: 13px; border-top: 1px solid #e2f6df30; padding-top: 10px; }
+    .progress-text { display: flex; justify-content: space-between; align-items: center; gap: 8px; color: #e0eadf; font-size: .75rem; }
+    .progress-text strong { color: var(--highlight); font-variant-numeric: tabular-nums; }
+    .progress-line { width: 100%; height: 4px; margin: 7px 0 0; display: block; border: 0; border-radius: 99px; overflow: hidden; background: #e3f0dd40; }
+    .progress-line::-webkit-progress-bar { background: #e3f0dd40; }
+    .progress-line::-webkit-progress-value { background: var(--highlight); }
+    .progress-line::-moz-progress-bar { background: var(--highlight); }
+    .toolbar { display: flex; gap: 8px; margin: 22px 0 0; position: relative; z-index: 1; }
+    .tool-field, .options > summary {
+      display: flex; align-items: center; min-height: 46px; gap: 8px; padding: 0 11px;
+      background: var(--paper); border: 1px solid var(--line); border-radius: 10px; white-space: nowrap;
     }
-    .card.compact { padding: 9px 14px; margin-bottom: 5px; }
-    .card.done { opacity: 0.56; border-color: var(--ok); }
-    .card.quarantine { border-left: 4px solid var(--danger); background: #221419; }
-    .seq { font-weight: 700; font-size: 0.94rem; color: var(--accent); text-align: center; padding-top: 2px; }
-    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 5px; font-size: 0.76rem; }
-    .tag { background: #1e2944; border: 1px solid var(--border); border-radius: 999px; padding: 2px 9px; color: var(--muted); }
-    .tag.core { border-color: #1d4ed8; color: #bfdbfe; background: #132245; font-weight: 600; }
-    .tag.deep { border-color: #6d28d9; color: #ddd6fe; background: #241540; font-weight: 600; }
-    .tag.quar { border-color: #991b1b; color: #fecaca; background: #3b1318; font-weight: 600; }
-    .tag.lang { color: #ffd166; }
-    .title { font-weight: 600; font-size: 0.99rem; margin-bottom: 4px; }
-    .title a { color: var(--text); text-decoration: none; }
-    .title a:hover { color: var(--accent); text-decoration: underline; }
-    .links-row { display: flex; flex-wrap: wrap; gap: 7px; margin: 5px 0; }
-    .links-row a {
-      font-size: 0.79rem; padding: 3px 9px; border-radius: 6px; border: 1px solid #30446b;
-      background: #17233b; color: #93c5fd; text-decoration: none;
+    .search-field { flex: 1 1 auto; min-width: 0; }
+    .tool-field:focus-within { border-color: var(--focus); }
+    .tool-field input, .tool-field select {
+      outline: none; border: 0; background: transparent; padding: 5px 0; min-width: 0; font-size: .88rem;
     }
-    .links-row a:hover { border-color: var(--accent); color: #fff; }
-    .note { color: #cbd5e1; font-size: 0.85rem; margin: 4px 0; }
-    .caveat { color: #fde68a; font-size: 0.81rem; margin: 3px 0; }
-    .card.compact .note, .card.compact .caveat { display: none; }
-    label.donebox { display: flex; align-items: center; gap: 6px; font-size: 0.85rem; cursor: pointer; white-space: nowrap; }
-    .card.flash { outline: 2px solid #ffd166; box-shadow: 0 0 14px rgba(255, 209, 102, 0.35); }
-    .empty-state {
-      background: var(--card); border: 1px dashed var(--border); border-radius: 10px;
-      padding: 20px; text-align: center; color: var(--muted); font-size: 0.92rem; margin: 14px 0;
+    .tool-field input { width: 100%; }
+    .tool-field input::placeholder { color: var(--muted); opacity: 1; }
+    .tool-field select { max-width: 100%; }
+    .search-icon { position: relative; width: 13px; height: 13px; border: 1.6px solid var(--muted); border-radius: 50%; margin: 0 4px 2px 1px; flex: none; }
+    .search-icon::after { content: ""; position: absolute; width: 5px; height: 1.6px; right: -4px; bottom: -2px; background: var(--muted); transform: rotate(45deg); }
+    .mobile-stage { display: none; }
+    .options { position: relative; }
+    .options > summary { font-size: .88rem; font-weight: 650; list-style: none; }
+    summary::-webkit-details-marker { display: none; }
+    .options > summary:hover { border-color: #aabbaa; }
+    .chevron { width: 7px; height: 7px; border-right: 1.5px solid currentColor; border-bottom: 1.5px solid currentColor; transform: rotate(45deg); margin: -3px 2px 0 3px; flex: none; }
+    details[open] > summary .chevron { transform: rotate(225deg); margin-top: 3px; }
+    .options-panel {
+      position: absolute; top: calc(100% + 7px); right: 0; width: max-content; min-width: 188px;
+      background: var(--paper); border: 1px solid var(--line); border-radius: 11px; padding: 5px;
+      box-shadow: 0 12px 30px #1b3a2621;
     }
-    .hidden { display: none !important; }
+    .options-panel button, .options-panel label {
+      display: flex; align-items: center; gap: 8px; width: 100%; min-height: 34px;
+      text-align: left; border: 0; border-radius: 6px; background: transparent; padding: 6px 9px; font-size: .84rem;
+    }
+    .options-panel button:hover, .options-panel label:hover { background: var(--soft); }
+    .options-panel hr { border: 0; border-top: 1px solid var(--line); margin: 4px 5px; }
+    .options-panel .reset { color: #90452f; }
+    .options-panel input { accent-color: var(--accent); }
+    .queue-heading { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin: 23px 0 10px; }
+    .queue-heading h2 { margin: 0; font-size: 1.24rem; letter-spacing: -.035em; }
+    .quiet-button {
+      padding: 6px 10px; border: 1px solid #d5e2d1; border-radius: 8px;
+      background: var(--soft); color: var(--accent); font-size: .82rem; font-weight: 650;
+    }
+    .quiet-button:hover { background: #dbe8d4; border-color: #afc4a9; }
+    .status, .empty { font-size: .85rem; color: var(--muted); }
+    .status { margin: 9px 0 0; }
+    .status:empty { margin: 0; }
+    .stage-group { margin: 0 0 14px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); }
+    .stage-heading {
+      display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center;
+      list-style: none; gap: 12px; padding: 15px 17px; min-height: 62px; border-radius: var(--radius);
+    }
+    .stage-heading:hover { background: #f4f6ef; }
+    .stage-number {
+      width: 33px; height: 33px; display: grid; place-items: center; border-radius: 8px;
+      background: var(--soft); color: var(--accent); font-weight: 750; font-size: .76rem; font-variant-numeric: tabular-nums;
+    }
+    .stage-title { display: block; margin: 0; color: var(--ink); font-size: 1.02rem; font-weight: 750; letter-spacing: -.025em; }
+    .lesson-list { margin: 0; padding: 0; list-style: none; border-radius: 0 0 var(--radius) var(--radius); }
+    .lesson {
+      display: grid; grid-template-columns: 31px minmax(0, 1fr) max-content; gap: 12px;
+      padding: 12px 17px; align-items: start; border-top: 1px solid var(--line);
+    }
+    .lesson:last-child { border-radius: 0 0 var(--radius) var(--radius); }
+    .single-stage .lesson:first-child { border-top: 0; border-radius: var(--radius) var(--radius) 0 0; }
+    .single-stage .lesson:only-child { border-radius: var(--radius); }
+    .lesson:hover { background: #f9faf4; }
+    .lesson.up-next { background: #f0f6e8; box-shadow: inset 3px 0 #6b9964; }
+    .lesson.flash { background: #ecf4de; box-shadow: inset 3px 0 var(--focus); }
+    .lesson-icon {
+      width: 29px; height: 29px; display: grid; place-items: center; border-radius: 9px;
+      background: var(--soft); color: var(--accent); transition: background 160ms ease, color 160ms ease;
+    }
+    .lesson-icon::after {
+      content: ""; width: 8px; height: 10px; margin-left: 1px; background: currentColor;
+      clip-path: polygon(0 0, 100% 50%, 0 100%);
+    }
+    .lesson.done .lesson-icon { background: #e6efda; }
+    .lesson.done .lesson-icon::after {
+      margin: -2px 0 0; width: 6px; height: 10px; border: solid currentColor; border-width: 0 2px 2px 0;
+      background: none; clip-path: none; transform: rotate(45deg);
+    }
+    .lesson:hover .lesson-icon { background: #d6e7cc; }
+    .lesson.up-next .lesson-icon { background: #d8ecc8; color: #134b37; }
+    .lesson-title { color: var(--ink); font-weight: 650; font-size: .94rem; line-height: 1.4; text-decoration: none; overflow-wrap: anywhere; }
+    a.lesson-title:hover { color: var(--accent); text-decoration: underline; }
+    .external { margin-left: 4px; color: var(--accent); font-size: .77em; }
+    .lesson-meta { margin-top: 3px; color: var(--muted); font-size: .81rem; }
+    .lesson-utility { display: flex; align-items: center; justify-content: flex-end; gap: 9px; }
+    .duration { font-variant-numeric: tabular-nums; font-size: .78rem; color: var(--muted); white-space: nowrap; }
+    .done-toggle { display: grid; place-items: center; cursor: pointer; width: 36px; height: 30px; }
+    .done-toggle input { margin: 0; width: 17px; height: 17px; accent-color: var(--accent); }
+    .lesson-notes { grid-column: 2 / -1; margin-top: -6px; }
+    .lesson-notes > summary {
+      width: max-content; list-style: none; display: flex; align-items: center; gap: 4px;
+      color: var(--accent); font-size: .78rem; font-weight: 600; padding: 0 2px 2px 0;
+    }
+    .lesson-notes > summary:hover { text-decoration: underline; }
+    .lesson-notes .chevron { width: 5px; height: 5px; }
+    .notes-content { max-width: 72ch; color: var(--muted); margin: 5px 0 2px; font-size: .83rem; }
+    .notes-content p { margin: 4px 0; }
+    .notes-content .lesson-course { font-weight: 650; color: var(--ink); }
+    .notes-content a { display: inline-block; margin: 4px 12px 0 0; }
+    .empty { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 20px; margin: 0; }
+    .empty p { margin: 0 0 10px; }
+    .empty-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .hero-action:disabled { opacity: .58; cursor: default; }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+    @media (max-width: 1020px) {
+      .layout { grid-template-columns: 188px minmax(0, 1fr); gap: 20px; }
+      .hero { grid-template-columns: minmax(0, 1fr) minmax(135px, 165px); padding: 29px; }
+    }
+    @media (max-width: 820px) {
+      .layout { display: block; padding-top: 17px; }
+      .sidebar { display: none; }
+      .mobile-stage { display: flex; }
+      .toolbar { flex-wrap: wrap; }
+      .search-field { flex-basis: 100%; }
+      .mobile-stage { flex: 1; min-width: 0; }
+      .mobile-stage select { width: 100%; }
+    }
+    @media (max-width: 590px) {
+      .hero { display: block; min-height: auto; padding: 25px 20px; border-radius: 18px; }
+      .hero h1 { font-size: clamp(2.2rem, 10vw, 3.65rem); text-wrap: wrap; }
+      .hero-meta { margin-bottom: 10px; }
+      .hero-action { margin-top: 16px; }
+      .hero-aside { margin-top: 16px; padding: 11px 12px; }
+      .toolbar { margin-top: 14px; }
+      .toolbar .mobile-stage { flex-basis: 100%; }
+      .tool-field select { width: 100%; }
+      .queue-heading { margin-top: 17px; }
+      .stage-heading { gap: 8px; padding: 12px 10px; }
+      .stage-title { font-size: .92rem; }
+      .stage-number { width: 29px; height: 29px; }
+      .lesson { grid-template-columns: 29px minmax(0, 1fr) max-content; gap: 8px; padding: 10px; }
+      .lesson-title { font-size: .87rem; }
+      .lesson-meta { font-size: .74rem; }
+      .lesson-utility { flex-direction: column; gap: 0; align-items: flex-end; }
+      .duration { font-size: .72rem; }
+      .lesson-notes { margin-top: -3px; }
+    }
+    @media (prefers-reduced-motion: reduce) { .lesson-icon { transition: none; } }
   </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <h1>Applied AI &amp; Systems Engineering Reference Curriculum (#001 .. #494)</h1>
-    <div class="meta">
-      <span>Sequence: <strong>Linear Stages 1 &rarr; 9 (No Forks)</strong></span>
-      <span>Format: <strong>Public Reference Syllabus</strong></span>
-      <span>Scope: <strong>494 Resources (287 Essential Core + 207 Deep Mastery)</strong></span>
-      <span>Cost: <strong>100% Free &amp; Open Resources</strong></span>
-    </div>
+<a class="skip-link" href="#lessons-title">Skip to lessons</a>
+<div class="shell">
+  <div class="layout">
+    <aside class="sidebar">
+      <p class="nav-heading" id="nav-heading">Curriculum</p>
+      <nav class="stage-nav" id="stage-nav" aria-labelledby="nav-heading"></nav>
+    </aside>
 
-    <div class="banner">
-      <span>
-        <strong>How to Use This Reference:</strong> Browse strictly in learning sequence from <strong>#001 &rarr; #494</strong> (speed up to <code>1.5x&ndash;2x</code> on familiar syntax, slow down on derivations and from-scratch implementations). Filter by stage, track depth, or keyword below.
-      </span>
-      <span><a class="btn" href="human_course_playlist.md" target="_blank">Open Markdown Syllabus</a></span>
-    </div>
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div>
+          <p class="hero-meta" id="hero-context"></p>
+          <h1 id="page-title">Applied AI &amp;<br /><span>Systems Engineering</span></h1>
+          <a class="hero-action" href="#lessons-title">Browse lessons <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-aside">
+          <div class="metric-label" id="focus-label"></div>
+          <a class="focus-title" id="focus-title" target="_blank" rel="noopener noreferrer"></a>
+          <small class="focus-duration" id="focus-duration"></small>
 
-    <div class="banner warn">
-      <span>
-        <strong>Engineering Standards:</strong> Curated authentic university courses &amp; human educators (MIT, Harvard, Stanford, fast.ai, Karpathy, Raschka, Umar Jamil) &middot; Pure PyTorch &amp; First Principles (no TensorFlow/Keras or LangChain wrapper bloat) &middot; Third-party RAG notebooks map cleanly to local Hugging Face (<code>bge-small</code>) + Gemini API free tier or Ollama.
-      </span>
-    </div>
+        </div>
+      </section>
 
-    <div class="stats-grid">
-      <div class="stat-box">Curriculum Size
-        <strong>494 Resources (287 Core / 207 Deep)</strong>
+      <div class="toolbar" aria-label="Curriculum filters">
+        <label class="tool-field search-field">
+          <span class="sr-only">Search curriculum</span><span class="search-icon" aria-hidden="true"></span>
+          <input id="search-box" type="search" placeholder="Search this stage" autocomplete="off" aria-keyshortcuts="/" />
+        </label>
+        <label class="tool-field mobile-stage">
+          <span class="sr-only">Stage</span><select id="stage-select"><option value="ALL">All stages</option></select>
+        </label>
+        <label class="tool-field">
+          <span class="sr-only">Track</span>
+          <select id="track-select">
+            <option value="ALL">All tracks</option>
+            <option value="core">Essential Core</option>
+            <option value="deep">Deep Mastery</option>
+          </select>
+        </label>
+
       </div>
-      <div class="stat-box">Full Curriculum Runtime (@ <span id="speed-display">1.5x</span>)
-        <strong id="total-runtime-readout">Calculating...</strong>
+
+      <p class="status" role="status" id="progress-status"></p>
+      <div class="queue-heading">
+        <h2 id="lessons-title" tabindex="-1">Lessons</h2>
+        <button class="quiet-button" type="button" id="stage-toggle" aria-controls="queue" hidden>Expand all</button>
+        <p class="sr-only" id="result-count" aria-live="polite"></p>
       </div>
-      <div class="stat-box">Essential Core Track (@ Speed)
-        <strong id="core-runtime-readout">Calculating...</strong>
-      </div>
-      <div class="stat-box">Deep Mastery Add-ons (@ Speed)
-        <strong id="deep-runtime-readout">Calculating...</strong>
-      </div>
-    </div>
-
-    <div class="controls">
-      <label class="btn" style="display:inline-flex;align-items:center;gap:6px;">
-        Speed:
-        <select class="speed" id="speed-select" onchange="setSpeed(this.value)">
-          <option value="1">1.0x (Base)</option>
-          <option value="1.25">1.25x</option>
-          <option value="1.5" selected>1.5x (Reference)</option>
-          <option value="1.75">1.75x</option>
-          <option value="2">2.0x</option>
-        </select>
-      </label>
-      <button class="btn" type="button" id="compact-btn" onclick="toggleCompact()">Compact View: OFF</button>
-      <button class="btn" type="button" onclick="expandAllStages(true)">Expand All Stages</button>
-      <button class="btn" type="button" onclick="expandAllStages(false)">Collapse All Stages</button>
-    </div>
-
-    <div class="controls">
-      <button class="btn active" data-stage="ALL" onclick="filterStage('ALL', this)">All Stages (#001..#494)</button>
-      <button class="btn" data-stage="S1" onclick="filterStage('S1', this)">Stage 1: CLI, Git & Python</button>
-      <button class="btn" data-stage="S2" onclick="filterStage('S2', this)">Stage 2: Data, SQL & DBs</button>
-      <button class="btn" data-stage="S3" onclick="filterStage('S3', this)">Stage 3: APIs, Docker & CI</button>
-      <button class="btn" data-stage="S4" onclick="filterStage('S4', this)">Stage 4: Math & Eval Stats</button>
-      <button class="btn" data-stage="S5" onclick="filterStage('S5', this)">Stage 5: Classical ML & GBDTs</button>
-      <button class="btn" data-stage="S6" onclick="filterStage('S6', this)">Stage 6: DL, PyTorch & CV</button>
-      <button class="btn" data-stage="S7" onclick="filterStage('S7', this)">Stage 7: LLMs, VLMs & CS336</button>
-      <button class="btn" data-stage="S8" onclick="filterStage('S8', this)">Stage 8: RAG, Agents & Evals</button>
-      <button class="btn" data-stage="S9" onclick="filterStage('S9', this)">Stage 9: Inference & SysDesign</button>
-    </div>
-
-    <div class="controls">
-      <button class="btn active" data-track="ALL" onclick="filterTrack('ALL', this)">Essential Core + Deep Mastery</button>
-      <button class="btn" data-track="core" onclick="filterTrack('core', this)">Essential Core Only</button>
-      <button class="btn" data-track="deep" onclick="filterTrack('deep', this)">Deep Mastery Add-ons (MIT/Harvard/Stanford/Umar)</button>
-      <input class="search" id="search-box" type="search" placeholder="Search #seq, course, teacher, topic, video ID (e.g. Karpathy, CS336, Stat 110, eval)..." oninput="filterSearch(this.value)" />
-    </div>
-  </header>
-
-  <div class="stage-grid" id="stage-overview"></div>
-  <main id="queue"></main>
+      <section id="queue" aria-labelledby="lessons-title"></section>
+    </main>
+  </div>
 </div>
 
 <script id="human-playlist-data" type="application/json">
@@ -11650,222 +11763,327 @@
   ]
 }
 </script>
-
 <script>
-(function() {
-  const data = JSON.parse(document.getElementById('human-playlist-data').textContent);
-  const stages = data.stages || [];
-  const allItems = data.items || [];
-  const activeItems = allItems.filter(i => i.kind !== 'quarantine');
-  const stageMeta = Object.fromEntries(stages.map(s => [s.id, s]));
+(() => {
+  const byId = id => document.getElementById(id);
+  const data = JSON.parse(byId('human-playlist-data').textContent);
+  const activeItems = data.items;
+  const stages = data.stages.map(stage => ({
+    ...stage,
+    name: stage.short.replace(/^Stage \d+:\s*/, ''),
+    items: activeItems.filter(item => item.stage === stage.id),
+  }));
+  const search = byId('search-box');
+  const stageSelect = byId('stage-select');
+  const trackSelect = byId('track-select');
+  const stageToggle = byId('stage-toggle');
+  const lessonsTitle = byId('lessons-title');
+  const queue = byId('queue');
+  const motionReduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const announce = message => { byId('progress-status').textContent = message; };
 
-  let speed = 1.5;
-  let compactMode = false;
-  const collapsedStages = new Set();
-  let currentStage = 'ALL';
-  let currentTrack = 'ALL';
-  let searchQuery = '';
+  const tracker = null;
 
-  function esc(str) {
-    return String(str == null ? '' : str)
-      .replace(/&/g, '&amp;')
-      .replace(/</g, '&lt;')
-      .replace(/>/g, '&gt;')
-      .replace(/"/g, '&quot;')
-      .replace(/'/g, '&#39;');
+  const completed = tracker?.completed ?? new Set();
+  const hideWatched = byId('hide-watched');
+  const collapsed = new Set();
+  const nextLesson = () => activeItems.find(item => !completed.has(item.id));
+  let currentStage = (nextLesson() ?? activeItems.at(-1)).stage;
+
+  function text(tag, className, value) {
+    const el = document.createElement(tag);
+    if (className) el.className = className;
+    if (value) el.textContent = value;
+    return el;
   }
-  function fmtHours(sec) {
-    const totalMin = Math.round(sec / 60);
-    const h = Math.floor(totalMin / 60);
-    const m = totalMin % 60;
-    return `${h}h ${String(m).padStart(2, '0')}m`;
+
+  function externalLink(label, url, className) {
+    const link = text('a', className, label);
+    link.href = url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    return link;
   }
 
-  window.setSpeed = function(val) {
-    const parsed = parseFloat(val);
-    if ([1, 1.25, 1.5, 1.75, 2].includes(parsed)) {
-      speed = parsed;
-      
-      render();
-    }
-  };
-  window.toggleCompact = function() {
-    compactMode = !compactMode;
-    
-    const btn = document.getElementById('compact-btn');
-    if (btn) btn.textContent = compactMode ? 'Compact View: ON' : 'Compact View: OFF';
+  function toggleStage(id) {
+    const headingAboveViewport = lessonsTitle.getBoundingClientRect().top < 0;
+    currentStage = id;
+    stageSelect.value = id;
+    if (id === 'ALL') {
+      if (search.value.trim()) collapsed.clear();
+      else stages.forEach(stage => collapsed.add(stage.id));
+    } else collapsed.delete(id);
     render();
-  };
-  window.expandAllStages = function(expand) {
-    if (expand) {
-      collapsedStages.clear();
-    } else {
-      stages.forEach(s => collapsedStages.add(s.id));
-    }
-    render();
-  };
-  window.filterStage = function(stageId, btn) {
-    currentStage = stageId;
-    if (stageId !== 'ALL') collapsedStages.delete(stageId);
-    document.querySelectorAll('.controls button[data-stage]').forEach(b => b.classList.remove('active'));
-    if (btn) btn.classList.add('active');
-    else {
-      const matchBtn = document.querySelector(`.controls button[data-stage="${stageId}"]`);
-      if (matchBtn) matchBtn.classList.add('active');
-    }
-    render();
-  };
-  window.filterTrack = function(track, btn) {
-    currentTrack = track;
-    document.querySelectorAll('.controls button[data-track]').forEach(b => b.classList.remove('active'));
-    if (btn) btn.classList.add('active');
-    render();
-  };
-  window.filterSearch = function(val) {
-    searchQuery = (val || '').trim().toLowerCase();
-    if (searchQuery) collapsedStages.clear();
-    render();
-  };
+    if (headingAboveViewport) lessonsTitle.scrollIntoView({ block: 'start' });
+  }
 
-  function updateReadouts() {
-    const totalSec = activeItems.reduce((a, b) => a + (b.duration_sec || 0), 0);
-    const coreItems = activeItems.filter(i => i.track === 'core');
-    const deepItems = activeItems.filter(i => i.track === 'deep');
-    const coreTotSec = coreItems.reduce((a, b) => a + (b.duration_sec || 0), 0);
-    const deepTotSec = deepItems.reduce((a, b) => a + (b.duration_sec || 0), 0);
+  function returnToStudyStage() {
+    search.value = '';
+    trackSelect.value = 'ALL';
+    toggleStage((nextLesson() ?? activeItems.at(-1)).stage);
+  }
 
-    document.getElementById('speed-display').textContent = `${speed}x`;
-    document.getElementById('total-runtime-readout').textContent = `${fmtHours(totalSec / speed)} (1x: ${fmtHours(totalSec)})`;
-    document.getElementById('core-runtime-readout').textContent = `${fmtHours(coreTotSec / speed)} (1x: ${fmtHours(coreTotSec)})`;
-    document.getElementById('deep-runtime-readout').textContent = `${fmtHours(deepTotSec / speed)} (1x: ${fmtHours(deepTotSec)})`;
+  const stageControls = new Map();
+  function addStageControl(id, number, name) {
+    const button = text('button', id === 'ALL' ? 'stage-link nav-overview' : 'stage-link');
+    button.type = 'button';
+    if (number) button.append(text('span', 'nav-index', number));
+    button.append(text('span', '', name));
+    button.addEventListener('click', () => toggleStage(id));
+    byId('stage-nav').append(button);
+    stageControls.set(id, button);
+    if (id !== 'ALL') stageSelect.add(new Option(number ? `${number} · ${name}` : name, id));
+  }
 
-    const ov = document.getElementById('stage-overview');
-    ov.innerHTML = '';
-    stages.forEach(s => {
-      const sItems = activeItems.filter(i => i.stage === s.id);
-      const sTotSec = sItems.reduce((a, b) => a + (b.duration_sec || 0), 0);
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'stage-pill';
-      btn.innerHTML = `
-        <div class="sp-top"><span>${esc(s.short)}</span><span>${sItems.length} items</span></div>
-        <div class="sp-bot">Runtime @${speed}x: ${fmtHours(sTotSec / speed)}</div>
-      `;
-      btn.addEventListener('click', () => filterStage(s.id, null));
-      ov.appendChild(btn);
+  addStageControl('ALL', '', 'All stages');
+  stages.forEach((stage, index) => addStageControl(stage.id, String(index + 1).padStart(2, '0'), stage.name));
+  stageSelect.value = currentStage;
+
+  function matches(item, terms) {
+    if (!terms.length) return true;
+    const haystack = [item.seq, `#${item.seq}`, item.stage, item.course, item.creator, item.title, item.note, item.caveat, item.id]
+      .join(' ').toLowerCase();
+    return terms.every(term => haystack.includes(term));
+  }
+
+  function readouts() {
+    const stageIndex = stages.findIndex(stage => stage.id === currentStage);
+    const stage = stages[stageIndex];
+    const next = tracker ? nextLesson() : (stage?.items[0] ?? activeItems[0]);
+    byId('hero-context').textContent = stage ? `Stage ${stageIndex + 1}` : 'All stages';
+    byId('focus-label').textContent = tracker ? 'Up next' : 'First lesson';
+    const focusTitle = byId('focus-title');
+    focusTitle.textContent = next?.title ?? 'All lessons complete';
+    focusTitle.title = next?.title ?? '';
+    if (next?.url) focusTitle.href = next.url;
+    else focusTitle.removeAttribute('href');
+    byId('focus-duration').textContent = next?.duration_label ?? '';
+    if (tracker) {
+      const done = activeItems.filter(item => completed.has(item.id)).length;
+      const percent = Math.round(1000 * done / activeItems.length) / 10;
+      byId('overall-percent').textContent = `${percent}%`;
+      byId('overall-progress').value = percent;
+      byId('resume').disabled = !next;
+      const previous = queue.querySelector('.up-next');
+      previous?.classList.remove('up-next');
+      previous?.querySelector('.lesson-title').removeAttribute('aria-current');
+      const current = next && byId(`item-${next.id}`);
+      current?.classList.add('up-next');
+      current?.querySelector('.lesson-title').setAttribute('aria-current', 'true');
+    }
+  }
+
+  function lessonRow(item) {
+    const row = text('li', 'lesson');
+    row.id = `item-${item.id}`;
+    row.dataset.sequence = item.seq;
+    row.classList.toggle('done', completed.has(item.id));
+    const icon = text('span', 'lesson-icon');
+    icon.setAttribute('aria-hidden', 'true');
+    row.append(icon);
+
+    const copy = text('div');
+    const title = item.url ? externalLink(item.title, item.url, 'lesson-title') : text('span', 'lesson-title', item.title);
+    if (item.url) {
+      const arrow = text('span', 'external', '↗');
+      arrow.setAttribute('aria-hidden', 'true');
+      title.append(arrow);
+    }
+    copy.append(title);
+    const metadata = [item.creator];
+    if (item.track === 'deep') metadata.push('Deep Mastery');
+    if (item.lang !== 'EN') metadata.push(item.lang);
+    copy.append(text('div', 'lesson-meta', metadata.filter(Boolean).join(' · ')));
+    row.append(copy);
+
+    const tools = text('div', 'lesson-utility');
+    tools.append(text('span', 'duration', item.duration_label));
+
+    if (tracker) {
+      const label = text('label', 'done-toggle');
+      const checkbox = text('input');
+      checkbox.type = 'checkbox';
+      checkbox.checked = completed.has(item.id);
+      checkbox.setAttribute('aria-label', `Watched: ${item.title}`);
+      label.title = 'Mark as watched';
+      label.append(checkbox);
+      tools.append(label);
+      checkbox.addEventListener('change', () => {
+        if (checkbox.checked) completed.add(item.id);
+        else completed.delete(item.id);
+        tracker.save();
+        if (hideWatched.checked) {
+          const next = row.nextElementSibling ?? row.previousElementSibling;
+          const nextId = next?.id;
+          const stage = row.closest('.stage-group');
+          const stageId = stage?.id;
+          render();
+          (byId(nextId)?.querySelector('input') ?? byId(stageId)?.querySelector('summary') ?? byId('lessons-title')).focus();
+        } else {
+          row.classList.toggle('done', checkbox.checked);
+          readouts();
+        }
+      });
+    }
+    row.append(tools);
+
+    const companions = (item.links || []).filter(link => link.url !== item.url);
+    const course = item.course !== item.title && item.course !== item.creator ? item.course : '';
+    if (companions.length || course || item.note || item.caveat) {
+      const details = text('details', 'lesson-notes');
+      const summary = text('summary', '', course || item.note || item.caveat ? 'Details' : 'Companion links');
+      const arrow = text('span', 'chevron');
+      arrow.setAttribute('aria-hidden', 'true');
+      summary.append(arrow);
+      const body = text('div', 'notes-content');
+      if (course) body.append(text('p', 'lesson-course', course));
+      if (item.note) body.append(text('p', '', item.note));
+      if (item.caveat) body.append(text('p', '', item.caveat));
+      companions.forEach(link => body.append(externalLink(link.label, link.url)));
+      details.append(summary, body);
+      row.append(details);
+    }
+    return row;
+  }
+
+  function stageGroup(stage, visible) {
+    const overview = currentStage === 'ALL';
+    const group = text(overview ? 'details' : 'div', overview ? 'stage-group' : 'stage-group single-stage');
+    group.id = `group-${stage.id}`;
+    if (overview) {
+      group.dataset.stage = stage.id;
+      group.open = !collapsed.has(stage.id);
+      group.addEventListener('toggle', () => {
+        if (!group.isConnected) return;
+        if (group.open) collapsed.delete(stage.id);
+        else collapsed.add(stage.id);
+        updateStageToggle();
+      });
+      const heading = text('summary', 'stage-heading');
+      const number = text('span', 'stage-number', stage.id.slice(1).padStart(2, '0'));
+      number.setAttribute('aria-hidden', 'true');
+      const arrow = text('span', 'chevron');
+      arrow.setAttribute('aria-hidden', 'true');
+      heading.append(number, text('span', 'stage-title', stage.name), arrow);
+      group.append(heading);
+    }
+    const list = text('ol', 'lesson-list');
+    visible.forEach(item => list.append(lessonRow(item)));
+    group.append(list);
+    return group;
+  }
+
+  function updateStageToggle() {
+    const groups = queue.querySelectorAll('details.stage-group');
+    stageToggle.hidden = !groups.length;
+    stageToggle.textContent = queue.querySelector('details.stage-group[open]') ? 'Collapse all' : 'Expand all';
+  }
+
+  function emptyState(terms, track) {
+    const box = text('div', 'empty');
+    const caughtUp = hideWatched?.checked && !terms.length && track === 'ALL';
+    box.append(text('p', '', caughtUp ? 'Everything in this view is watched.' : 'No lessons match these filters.'));
+    const actions = text('div', 'empty-actions');
+    if (terms.length && currentStage !== 'ALL') {
+      const searchAll = text('button', 'quiet-button', 'Search all stages');
+      searchAll.type = 'button';
+      searchAll.addEventListener('click', () => {
+        toggleStage('ALL');
+        lessonsTitle.focus();
+      });
+      actions.append(searchAll);
+    }
+    const clear = text('button', 'quiet-button', caughtUp ? 'Show watched lessons' : 'Clear filters');
+    clear.type = 'button';
+    clear.addEventListener('click', () => {
+      search.value = '';
+      trackSelect.value = 'ALL';
+      if (hideWatched) hideWatched.checked = false;
+      toggleStage(currentStage);
+      lessonsTitle.focus();
     });
-  }
-
-  function matchesSearch(i, q) {
-    if (!q) return true;
-    const hay = `${i.seq} ${i.stage} ${i.course} ${i.creator} ${i.title} ${i.note} ${i.caveat} ${i.id}`.toLowerCase();
-    return hay.includes(q);
+    actions.append(clear);
+    box.append(actions);
+    return box;
   }
 
   function render() {
-    const btnC = document.getElementById('compact-btn');
-    if (btnC) btnC.textContent = compactMode ? 'Compact View: ON' : 'Compact View: OFF';
+    const query = search.value.trim().toLowerCase();
+    const track = trackSelect.value;
+    const terms = query ? query.split(/\s+/) : [];
+    const stage = stages.find(stage => stage.id === currentStage);
+    const groups = stage ? [stage] : stages;
+    const view = document.createDocumentFragment();
+    groups.forEach(group => {
+      const stageItems = group.items.filter(item => matches(item, terms) &&
+        (track === 'ALL' || item.track === track) && (!hideWatched?.checked || !completed.has(item.id)));
+      if (stageItems.length) view.append(stageGroup(group, stageItems));
+    });
+    const found = view.childElementCount > 0;
+    if (!found) view.append(emptyState(terms, track));
+    queue.replaceChildren(view);
+    queue.closest('main').dataset.stage = currentStage;
+    lessonsTitle.textContent = stage ? stage.name : 'All stages';
+    stageControls.forEach((button, id) => button.setAttribute('aria-pressed', String(id === currentStage)));
+    search.placeholder = currentStage === 'ALL' ? 'Search all stages' : 'Search this stage';
+    byId('result-count').textContent = found ? 'Lessons updated.' : 'No matching lessons.';
+    updateStageToggle();
+    readouts();
+  }
 
-    const root = document.getElementById('queue');
-    root.innerHTML = '';
+  stageSelect.addEventListener('change', () => toggleStage(stageSelect.value));
+  trackSelect.addEventListener('change', render);
+  search.addEventListener('input', () => {
+    if (search.value.trim()) collapsed.clear();
+    else if (currentStage === 'ALL') stages.forEach(stage => collapsed.add(stage.id));
+    render();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey ||
+        event.target.closest?.('input, textarea, select, [contenteditable]')) return;
+    event.preventDefault();
+    search.focus();
+  });
+  search.addEventListener('keydown', event => {
+    if (event.key !== 'Escape' || !search.value) return;
+    event.preventDefault();
+    search.value = '';
+    search.dispatchEvent(new Event('input'));
+  });
+  stageToggle.addEventListener('click', () => {
+    const open = !queue.querySelector('details.stage-group[open]');
+    queue.querySelectorAll('details.stage-group').forEach(group => {
+      group.open = open;
+      if (open) collapsed.delete(group.dataset.stage);
+      else collapsed.add(group.dataset.stage);
+    });
+    updateStageToggle();
+  });
 
-    const visible = allItems.filter(i => {
-      if (currentStage === 'ALL') {
-        if (i.kind === 'quarantine') return false;
-      } else if (currentStage === 'QUARANTINE') {
-        if (i.kind !== 'quarantine') return false;
-      } else if (i.stage !== currentStage) {
-        return false;
-      }
-      if (currentTrack !== 'ALL' && i.kind !== 'quarantine' && i.track !== currentTrack) return false;
-      
-      if (!matchesSearch(i, searchQuery)) return false;
-      return true;
+  if (tracker) {
+    const options = byId('view-options');
+    options.addEventListener('keydown', event => {
+      if (event.key !== 'Escape' || !options.open) return;
+      options.open = false;
+      options.querySelector('summary').focus();
+    });
+    document.addEventListener('click', event => {
+      if (options.open && !options.contains(event.target)) options.open = false;
+    });
+    hideWatched.addEventListener('change', render);
+    byId('resume').addEventListener('click', () => {
+      const next = nextLesson();
+      if (!next) return;
+      if (!byId(`item-${next.id}`)) returnToStudyStage();
+      const row = byId(`item-${next.id}`);
+      const group = row.closest('details.stage-group');
+      if (group) group.open = true;
+      row.classList.add('flash');
+      row.querySelector('.lesson-title').focus({ preventScroll: true });
+      row.scrollIntoView({ block: 'center', behavior: motionReduced.matches ? 'auto' : 'smooth' });
+      setTimeout(() => row.classList.remove('flash'), 1800);
     });
 
-    if (visible.length === 0) {
-      const empty = document.createElement('div');
-      empty.className = 'empty-state';
-      empty.textContent = 'No resources match the current filter/search. Clear Search or click All Stages.';
-      root.appendChild(empty);
-      updateReadouts();
-      return;
-    }
-
-    let lastStage = null;
-    visible.forEach(item => {
-      const stKey = item.stage;
-      const isCollapsed = item.kind !== 'quarantine' && collapsedStages.has(stKey);
-
-      if (stKey !== lastStage) {
-        lastStage = stKey;
-        const stInfo = stageMeta[stKey];
-        const sh = document.createElement('div');
-        sh.className = 'stage-header';
-        const sItemsAll = activeItems.filter(x => x.stage === stKey);
-          const sTot = sItemsAll.reduce((a, b) => a + (b.duration_sec || 0), 0);
-          sh.innerHTML = `
-            <div>
-              <h2>${esc(stInfo ? stInfo.title : stKey)}</h2>
-              <div class="sh-sub">${esc(stInfo ? stInfo.goal : '')}</div>
-            </div>
-            <div class="sh-right">${isCollapsed ? '[+ Expand]' : '[- Collapse]'} &middot; ${sItemsAll.length} items &middot; ${fmtHours(sTot / speed)} @${speed}x</div>
-          `;
-          sh.addEventListener('click', () => {
-            if (collapsedStages.has(stKey)) collapsedStages.delete(stKey);
-            else collapsedStages.add(stKey);
-            render();
-          });
-        root.appendChild(sh);
-      }
-
-      if (isCollapsed) return;
-
-      const card = document.createElement('div');
-      card.id = `item-${item.id}`;
-      const cls = ['card'];
-      if (compactMode) cls.push('compact');
-      
-      card.className = cls.join(' ');
-
-      const trackBadge = item.track === 'core'
-        ? '<span class="tag core">ESSENTIAL CORE</span>'
-        : '<span class="tag deep">DEEP MASTERY</span>';
-
-      const durEff = (item.kind === 'course' && typeof item.duration_sec === 'number')
-        ? ` | @${speed}x: ${fmtHours(item.duration_sec / speed)}`
-        : '';
-
-      const linksHtml = (item.links || []).map(l =>
-        `<a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`
-      ).join('');
-
-      const titleHtml = item.url
-        ? `<a href="${esc(item.url)}" target="_blank" rel="noopener">${esc(item.title)}</a>`
-        : esc(item.title);
-
-      card.innerHTML = `
-        <div class="seq">#${esc(item.seq)}</div>
-        <div>
-          <div class="tags">
-            ${trackBadge}
-            <span class="tag lang">${esc(item.lang)}</span>
-            <span class="tag">${esc(item.course)}</span>
-            <span class="tag">${esc(item.creator)}</span>
-            <span class="tag">${esc(item.duration_label)}${esc(durEff)}</span>
-          </div>
-          <div class="title">${titleHtml}</div>
-          ${linksHtml ? `<div class="links-row">${linksHtml}</div>` : ''}
-          ${item.note ? `<div class="note"><strong>Focus:</strong> ${esc(item.note)}</div>` : ''}
-          ${item.caveat ? `<div class="caveat"><strong>Note:</strong> ${esc(item.caveat)}</div>` : ''}
-        </div>
-        
-      `;
-      
-      root.appendChild(card);
-    });
-
-    updateReadouts();
   }
 
   render();
