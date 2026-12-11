@@ -432,21 +432,22 @@
       "course": "MIT Missing Semester",
       "creator": "MIT Missing Semester",
       "video_id": "kgII-YWo3Zw",
-      "url": "https://www.youtube.com/watch?v=kgII-YWo3Zw",
-      "title": "Shell tools and scripting",
+      "url": "https://www.youtube.com/watch?v=kgII-YWo3Zw&t=1339s",
+      "title": "Script interpreters and shell debugging (excerpt)",
       "lang": "EN",
-      "duration_sec": 2936,
-      "duration_label": "48m 56s",
+      "duration_sec": 339,
+      "duration_label": "5m 39s",
       "links": [
         {
-          "label": "Watch Video (48m 56s)",
-          "url": "https://www.youtube.com/watch?v=kgII-YWo3Zw"
+          "label": "Watch Video (5m 39s)",
+          "url": "https://www.youtube.com/watch?v=kgII-YWo3Zw&t=1339s"
         }
       ],
-      "note": "Follow the shell tools examples after the 2026 shell introduction. Use existing Git Bash.",
+      "note": "Follow shebangs and shell debugging in the 2020 lecture using Git Bash.",
       "caveat": "",
       "id": "kgII-YWo3Zw",
-      "seq": "004"
+      "seq": "004",
+      "cue": "Watch 22:19–27:58"
     },
     {
       "stage": "S1",
@@ -796,7 +797,8 @@
       "note": "Context-managed with open(), streaming lines, binary vs text I/O.",
       "caveat": "",
       "id": "B025_Uh2ebFW8OYM",
-      "seq": "019"
+      "seq": "019",
+      "handoff": "Follow the file examples using with open(), which closes the file when the block ends. The later context-manager lesson explains how this works."
     },
     {
       "stage": "S1",
@@ -1331,6 +1333,30 @@
       "stage": "S1",
       "kind": "course",
       "track": "core",
+      "course": "Corey Schafer Comprehensions",
+      "creator": "Corey Schafer",
+      "video_id": "3dt4OGnU5sM",
+      "url": "https://www.youtube.com/watch?v=3dt4OGnU5sM",
+      "title": "Python Tutorial: Comprehensions - Lists, Dicts, Sets & Generators",
+      "lang": "EN",
+      "duration_sec": 1109,
+      "duration_label": "18m 29s",
+      "links": [
+        {
+          "label": "Watch Video (18m 29s)",
+          "url": "https://www.youtube.com/watch?v=3dt4OGnU5sM"
+        }
+      ],
+      "note": "Readable Pythonic list/dict/set comprehensions vs map/filter.",
+      "caveat": "",
+      "id": "B033_3dt4OGnU5sM",
+      "seq": "043",
+      "handoff": "Start with how a for-loop becomes a list, dict, or set comprehension. The iterator and generator lessons explain the lazy parenthesized form."
+    },
+    {
+      "stage": "S1",
+      "kind": "course",
+      "track": "core",
       "course": "Corey Schafer Functional & Iterables",
       "creator": "Corey Schafer",
       "video_id": "jTYiNjvnHZY",
@@ -1348,7 +1374,7 @@
       "note": "__iter__ and __next__ mechanics underlying every Python loop.",
       "caveat": "",
       "id": "B042_jTYiNjvnHZY",
-      "seq": "043"
+      "seq": "044"
     },
     {
       "stage": "S1",
@@ -1371,29 +1397,6 @@
       "note": "Stream huge JSONL/datasets lazily with yield instead of OOM.",
       "caveat": "",
       "id": "B043_bD05uGo_sVI",
-      "seq": "044"
-    },
-    {
-      "stage": "S1",
-      "kind": "course",
-      "track": "core",
-      "course": "Corey Schafer Comprehensions",
-      "creator": "Corey Schafer",
-      "video_id": "3dt4OGnU5sM",
-      "url": "https://www.youtube.com/watch?v=3dt4OGnU5sM",
-      "title": "Python Tutorial: Comprehensions - Lists, Dicts, Sets & Generators",
-      "lang": "EN",
-      "duration_sec": 1109,
-      "duration_label": "18m 29s",
-      "links": [
-        {
-          "label": "Watch Video (18m 29s)",
-          "url": "https://www.youtube.com/watch?v=3dt4OGnU5sM"
-        }
-      ],
-      "note": "Readable Pythonic list/dict/set comprehensions vs map/filter.",
-      "caveat": "",
-      "id": "B033_3dt4OGnU5sM",
       "seq": "045"
     },
     {
@@ -2394,29 +2397,6 @@
       "kind": "course",
       "track": "core",
       "course": "SQL & SQLite Trace Analytics",
-      "creator": "Corey Schafer",
-      "video_id": "pd-0G0MigUA",
-      "url": "https://www.youtube.com/watch?v=pd-0G0MigUA",
-      "title": "Python SQLite Tutorial: Creating DB, Tables & Running Parameterized Queries",
-      "lang": "EN",
-      "duration_sec": 1789,
-      "duration_label": "29m 49s",
-      "links": [
-        {
-          "label": "Watch Video (29m 49s)",
-          "url": "https://www.youtube.com/watch?v=pd-0G0MigUA"
-        }
-      ],
-      "note": "Zero-daemon SQLite traces + SQL injection-safe ? placeholders.",
-      "caveat": "",
-      "id": "B090_pd-0G0MigUA",
-      "seq": "089"
-    },
-    {
-      "stage": "S2",
-      "kind": "course",
-      "track": "core",
-      "course": "SQL & SQLite Trace Analytics",
       "creator": "Alex The Analyst",
       "video_id": "lXQzD09BOH0",
       "url": "https://www.youtube.com/watch?v=lXQzD09BOH0",
@@ -2433,7 +2413,7 @@
       "note": "Inner/Left/Self joins across runs, predictions, and labels.",
       "caveat": "",
       "id": "B092_lXQzD09BOH0",
-      "seq": "090",
+      "seq": "089",
       "handoff": "The instructor demonstrates MySQL. Follow the join logic and use the matching dialect if you run an example in SQLite."
     },
     {
@@ -2457,7 +2437,7 @@
       "note": "Learn GROUP BY and aggregate functions before CTE and window examples.",
       "caveat": "",
       "id": "zgYqUP_PhQo",
-      "seq": "091"
+      "seq": "090"
     },
     {
       "stage": "S2",
@@ -2480,7 +2460,7 @@
       "note": "Distinguish filtering rows from filtering grouped results. This matters when reporting per-class metrics.",
       "caveat": "",
       "id": "dCNjUOc1cBY",
-      "seq": "092"
+      "seq": "091"
     },
     {
       "stage": "S2",
@@ -2503,7 +2483,7 @@
       "note": "Nested, scalar, EXISTS, and correlated query optimization.",
       "caveat": "",
       "id": "B096_nJIEIzF7tDw",
-      "seq": "093"
+      "seq": "092"
     },
     {
       "stage": "S2",
@@ -2526,7 +2506,7 @@
       "note": "Readable Common Table Expressions (WITH) for eval slicing.",
       "caveat": "",
       "id": "B093_UC7uvOqcUTs",
-      "seq": "094"
+      "seq": "093"
     },
     {
       "stage": "S2",
@@ -2549,7 +2529,7 @@
       "note": "Cohort slicing, rank ties, and lead/lag time-series analytics in PostgreSQL/SQL.",
       "caveat": "",
       "id": "B094_Ww71knvhQ-s",
-      "seq": "095"
+      "seq": "094"
     },
     {
       "stage": "S2",
@@ -2572,6 +2552,29 @@
       "note": "ROWS vs RANGE frame boundaries, moving quantiles, and percentile slicing.",
       "caveat": "",
       "id": "B095_zAmJPdZu8Rg",
+      "seq": "095"
+    },
+    {
+      "stage": "S2",
+      "kind": "course",
+      "track": "core",
+      "course": "SQL & SQLite Trace Analytics",
+      "creator": "Corey Schafer",
+      "video_id": "pd-0G0MigUA",
+      "url": "https://www.youtube.com/watch?v=pd-0G0MigUA",
+      "title": "Python SQLite Tutorial: Creating DB, Tables & Running Parameterized Queries",
+      "lang": "EN",
+      "duration_sec": 1789,
+      "duration_label": "29m 49s",
+      "links": [
+        {
+          "label": "Watch Video (29m 49s)",
+          "url": "https://www.youtube.com/watch?v=pd-0G0MigUA"
+        }
+      ],
+      "note": "Zero-daemon SQLite traces + SQL injection-safe ? placeholders.",
+      "caveat": "",
+      "id": "B090_pd-0G0MigUA",
       "seq": "096"
     },
     {
@@ -2621,29 +2624,6 @@
       "seq": "098"
     },
     {
-      "stage": "S2",
-      "kind": "course",
-      "track": "core",
-      "course": "Hussein Nasser Database Internals",
-      "creator": "Hussein Nasser",
-      "video_id": "-qNSXK7s7_w",
-      "url": "https://www.youtube.com/watch?v=-qNSXK7s7_w",
-      "title": "Database Indexing Explained (with PostgreSQL)",
-      "lang": "EN",
-      "duration_sec": 1099,
-      "duration_label": "18m 19s",
-      "links": [
-        {
-          "label": "Watch Video (18m 19s)",
-          "url": "https://www.youtube.com/watch?v=-qNSXK7s7_w"
-        }
-      ],
-      "note": "Practical indexing trade-offs on Postgres/SQLite tables.",
-      "caveat": "",
-      "id": "B099_-qNSXK7s7_w",
-      "seq": "099"
-    },
-    {
       "id": "B091_WEB_SQLITE_EQP",
       "stage": "S2",
       "kind": "reading",
@@ -2664,54 +2644,7 @@
       ],
       "note": "Diagnose full TABLE SCAN vs USING INDEX / COVERING INDEX directly in sqlite3.",
       "caveat": "Official SQLite engineering documentation (free).",
-      "seq": "100"
-    },
-    {
-      "stage": "S2",
-      "kind": "course",
-      "track": "core",
-      "course": "Hussein Nasser Database Internals",
-      "creator": "Hussein Nasser",
-      "video_id": "P7EUFtjeAmI",
-      "url": "https://www.youtube.com/watch?v=P7EUFtjeAmI",
-      "title": "Postgres Explain Explained - Optimal Query Plans",
-      "lang": "EN",
-      "duration_sec": 617,
-      "duration_label": "10m 17s",
-      "links": [
-        {
-          "label": "Watch Video (10m 17s)",
-          "url": "https://www.youtube.com/watch?v=P7EUFtjeAmI"
-        }
-      ],
-      "note": "Cost estimates, Seq Scan vs Index Scan.",
-      "caveat": "",
-      "id": "B100_P7EUFtjeAmI",
-      "seq": "101",
-      "handoff": "Use the instructor’s PostgreSQL query plans here. The FastAPI series sets up PostgreSQL later in this stage."
-    },
-    {
-      "stage": "S2",
-      "kind": "course",
-      "track": "deep",
-      "course": "Hussein Nasser Database Internals",
-      "creator": "Hussein Nasser",
-      "video_id": "xsPBT5gIQac",
-      "url": "https://www.youtube.com/watch?v=xsPBT5gIQac",
-      "title": "Index Scan vs Index Only Scan on Database Systems",
-      "lang": "EN",
-      "duration_sec": 489,
-      "duration_label": "8m 09s",
-      "links": [
-        {
-          "label": "Watch Video (8m 09s)",
-          "url": "https://www.youtube.com/watch?v=xsPBT5gIQac"
-        }
-      ],
-      "note": "Heap fetches vs covering index wins.",
-      "caveat": "",
-      "id": "B101_xsPBT5gIQac",
-      "seq": "102"
+      "seq": "099"
     },
     {
       "stage": "S2",
@@ -2734,7 +2667,7 @@
       "note": "Why OLAP/Parquet/DuckDB beats OLTP row stores on analytics.",
       "caveat": "",
       "id": "B102_Vw1fCeD06YI",
-      "seq": "103"
+      "seq": "100"
     },
     {
       "stage": "S2",
@@ -2757,7 +2690,7 @@
       "note": "Probabilistic membership filters behind LSM-trees & caches.",
       "caveat": "",
       "id": "B103_gBygn3cVP80",
-      "seq": "104"
+      "seq": "101"
     },
     {
       "stage": "S2",
@@ -2780,7 +2713,7 @@
       "note": "Concurrency anomalies and MVCC snapshots.",
       "caveat": "",
       "id": "B104_KoULlXKK1H8",
-      "seq": "105"
+      "seq": "102"
     },
     {
       "stage": "S2",
@@ -2803,7 +2736,7 @@
       "note": "Write-Ahead Logging behind SQLite WAL mode & Postgres crash recovery.",
       "caveat": "",
       "id": "B105_uHvR7nOu5m4",
-      "seq": "106"
+      "seq": "103"
     },
     {
       "stage": "S2",
@@ -2826,7 +2759,7 @@
       "note": "In-memory cache semantics, TTLs, and rate-limit stores.",
       "caveat": "",
       "id": "B106_sVCZo5B8ghE",
-      "seq": "107"
+      "seq": "104"
     },
     {
       "stage": "S2",
@@ -2853,7 +2786,7 @@
       "note": "Images, layers, .dockerignore, volumes, and Docker Compose.",
       "caveat": "",
       "id": "B129_pg19Z8LL06w",
-      "seq": "108",
+      "seq": "105",
       "handoff": "Use Docker’s Linux containers through the WSL 2 backend on Windows."
     },
     {
@@ -2877,7 +2810,7 @@
       "note": "Runtime validation vs static type hints vs dataclasses.",
       "caveat": "",
       "id": "B107_502XOB0u8OY",
-      "seq": "109"
+      "seq": "106"
     },
     {
       "stage": "S2",
@@ -2900,7 +2833,7 @@
       "note": "BaseModel, Field validators, strict coercion, JSON schemas for LLM outputs.",
       "caveat": "",
       "id": "B108_M81pfi64eeM",
-      "seq": "110"
+      "seq": "107"
     },
     {
       "stage": "S2",
@@ -2923,7 +2856,7 @@
       "note": "App setup, routing, OpenAPI Swagger docs.",
       "caveat": "",
       "id": "B109_7AMjmCTumuo",
-      "seq": "111"
+      "seq": "108"
     },
     {
       "stage": "S2",
@@ -2946,7 +2879,7 @@
       "note": "Follow form fields, labels, and submission before the FastAPI and Jinja2 browser examples.",
       "caveat": "",
       "id": "fNcJuPIZ2WE",
-      "seq": "112"
+      "seq": "109"
     },
     {
       "stage": "S2",
@@ -2969,7 +2902,7 @@
       "note": "Follow how a route passes data into the template reused later in the series.",
       "caveat": "",
       "id": "G4NIB9Rx9Qs",
-      "seq": "113"
+      "seq": "110"
     },
     {
       "stage": "S2",
@@ -2992,7 +2925,7 @@
       "note": "HTTPException, status codes, constrained params.",
       "caveat": "",
       "id": "B110_WRjXIA5pMtk",
-      "seq": "114"
+      "seq": "111"
     },
     {
       "stage": "S2",
@@ -3015,7 +2948,7 @@
       "note": "Strict API response models & DTO separation.",
       "caveat": "",
       "id": "B111_9GHxnttXxrA",
-      "seq": "115"
+      "seq": "112"
     },
     {
       "stage": "S2",
@@ -3038,7 +2971,7 @@
       "note": "ORM sessions, relational foreign keys, lifecycle management.",
       "caveat": "",
       "id": "B112_NvOV3ig2tGY",
-      "seq": "116"
+      "seq": "113"
     },
     {
       "stage": "S2",
@@ -3061,7 +2994,7 @@
       "note": "Idempotent updates & proper REST status semantics.",
       "caveat": "",
       "id": "B113_VyoGAoxQhxM",
-      "seq": "117"
+      "seq": "114"
     },
     {
       "stage": "S2",
@@ -3084,7 +3017,7 @@
       "note": "Async endpoints, threadpools, blocking traps inside FastAPI.",
       "caveat": "",
       "id": "B114_2JPDt-Jp6fM",
-      "seq": "118"
+      "seq": "115"
     },
     {
       "stage": "S2",
@@ -3107,7 +3040,7 @@
       "note": "Multi-file modular router architecture.",
       "caveat": "",
       "id": "B115_NkgIHa6KtHg",
-      "seq": "119"
+      "seq": "116"
     },
     {
       "stage": "S2",
@@ -3130,7 +3063,8 @@
       "note": "See how browser form inputs reach the existing CRUD API.",
       "caveat": "",
       "id": "vqjZOyT4QRs",
-      "seq": "120"
+      "seq": "117",
+      "handoff": "HTML collects the form values. JavaScript's Fetch API sends those values as JSON to an existing CRUD endpoint and reads the HTTP response. Follow one form through those steps before the login lesson."
     },
     {
       "stage": "S2",
@@ -3153,7 +3087,7 @@
       "note": "Follow the origin of the user account and authentication token used in the following lessons.",
       "caveat": "",
       "id": "Go4wYJJhR3k",
-      "seq": "121"
+      "seq": "118"
     },
     {
       "stage": "S2",
@@ -3176,7 +3110,7 @@
       "note": "Understand the current-user dependency before the instructor uses it in upload and account routes.",
       "caveat": "",
       "id": "MY0TFMMm9B0",
-      "seq": "122"
+      "seq": "119"
     },
     {
       "stage": "S2",
@@ -3199,7 +3133,7 @@
       "note": "Validate MIME types and input sizes before accepting document uploads.",
       "caveat": "",
       "id": "B116_AExumWjfbyo",
-      "seq": "123"
+      "seq": "120"
     },
     {
       "stage": "S2",
@@ -3222,7 +3156,7 @@
       "note": "Clean cursor/limit bounds on trace & prediction endpoints.",
       "caveat": "",
       "id": "B117_f1zggIOxmJg",
-      "seq": "124"
+      "seq": "121"
     },
     {
       "stage": "S2",
@@ -3245,7 +3179,7 @@
       "note": "Non-blocking FastAPI BackgroundTasks pattern.",
       "caveat": "",
       "id": "B118_4HxjBvZMAg8",
-      "seq": "125"
+      "seq": "122"
     },
     {
       "stage": "S2",
@@ -3268,8 +3202,78 @@
       "note": "Production Postgres setup + schema migrations before pgvector.",
       "caveat": "",
       "id": "B119_e8NnDz8uT7o",
-      "seq": "126",
+      "seq": "123",
       "handoff": "This is where the series moves from SQLite to PostgreSQL. Follow the instructor’s PostgreSQL setup before running the migration."
+    },
+    {
+      "stage": "S2",
+      "kind": "course",
+      "track": "core",
+      "course": "Hussein Nasser Database Internals",
+      "creator": "Hussein Nasser",
+      "video_id": "-qNSXK7s7_w",
+      "url": "https://www.youtube.com/watch?v=-qNSXK7s7_w",
+      "title": "Database Indexing Explained (with PostgreSQL)",
+      "lang": "EN",
+      "duration_sec": 1099,
+      "duration_label": "18m 19s",
+      "links": [
+        {
+          "label": "Watch Video (18m 19s)",
+          "url": "https://www.youtube.com/watch?v=-qNSXK7s7_w"
+        }
+      ],
+      "note": "Practical indexing trade-offs on Postgres/SQLite tables.",
+      "caveat": "",
+      "id": "B099_-qNSXK7s7_w",
+      "seq": "124"
+    },
+    {
+      "stage": "S2",
+      "kind": "course",
+      "track": "core",
+      "course": "Hussein Nasser Database Internals",
+      "creator": "Hussein Nasser",
+      "video_id": "P7EUFtjeAmI",
+      "url": "https://www.youtube.com/watch?v=P7EUFtjeAmI",
+      "title": "Postgres Explain Explained - Optimal Query Plans",
+      "lang": "EN",
+      "duration_sec": 617,
+      "duration_label": "10m 17s",
+      "links": [
+        {
+          "label": "Watch Video (10m 17s)",
+          "url": "https://www.youtube.com/watch?v=P7EUFtjeAmI"
+        }
+      ],
+      "note": "Cost estimates, Seq Scan vs Index Scan.",
+      "caveat": "",
+      "id": "B100_P7EUFtjeAmI",
+      "seq": "125",
+      "handoff": "Use the PostgreSQL instance set up in the preceding FastAPI block to read a plan for a sample query."
+    },
+    {
+      "stage": "S2",
+      "kind": "course",
+      "track": "deep",
+      "course": "Hussein Nasser Database Internals",
+      "creator": "Hussein Nasser",
+      "video_id": "xsPBT5gIQac",
+      "url": "https://www.youtube.com/watch?v=xsPBT5gIQac",
+      "title": "Index Scan vs Index Only Scan on Database Systems",
+      "lang": "EN",
+      "duration_sec": 489,
+      "duration_label": "8m 09s",
+      "links": [
+        {
+          "label": "Watch Video (8m 09s)",
+          "url": "https://www.youtube.com/watch?v=xsPBT5gIQac"
+        }
+      ],
+      "note": "Heap fetches vs covering index wins.",
+      "caveat": "",
+      "id": "B101_xsPBT5gIQac",
+      "seq": "126"
     },
     {
       "stage": "S2",
@@ -3558,21 +3562,22 @@
       "course": "Debugging, Pytest & Code Review",
       "creator": "mCoding",
       "video_id": "DhUpxWjOhME",
-      "url": "https://www.youtube.com/watch?v=DhUpxWjOhME",
-      "title": "Automated Testing in Python with pytest, tox, and GitHub Actions",
+      "url": "https://www.youtube.com/watch?v=DhUpxWjOhME&t=1114s",
+      "title": "Running pytest across Python versions with tox and GitHub Actions (excerpt)",
       "lang": "EN",
-      "duration_sec": 1626,
-      "duration_label": "27m 06s",
+      "duration_sec": 408,
+      "duration_label": "6m 48s",
       "links": [
         {
-          "label": "Watch Video (27m 06s)",
-          "url": "https://www.youtube.com/watch?v=DhUpxWjOhME"
+          "label": "Watch Video (6m 48s)",
+          "url": "https://www.youtube.com/watch?v=DhUpxWjOhME&t=1114s"
         }
       ],
-      "note": "Fixtures, parametrize, and automated test matrices.",
+      "note": "Follow how tox creates test environments and GitHub Actions runs them on commits.",
       "caveat": "",
       "id": "B069_DhUpxWjOhME",
-      "seq": "139"
+      "seq": "139",
+      "cue": "Watch 18:34–25:22"
     },
     {
       "stage": "S3",
@@ -4038,6 +4043,56 @@
       "stage": "S3",
       "kind": "course",
       "track": "core",
+      "course": "Data-Driven Science and Engineering",
+      "creator": "Steve Brunton",
+      "video_id": "gXbThCXjZFM",
+      "url": "https://www.youtube.com/watch?v=gXbThCXjZFM",
+      "title": "Singular value decomposition: visual overview",
+      "lang": "EN",
+      "duration_sec": 404,
+      "duration_label": "6m 44s",
+      "links": [
+        {
+          "label": "Watch Video (6m 44s)",
+          "url": "https://www.youtube.com/watch?v=gXbThCXjZFM"
+        }
+      ],
+      "note": "Follow how the three matrices describe a change of coordinates, scaling along separate directions, and the output orientation. Relate the singular values to low-rank approximation before PCA.",
+      "caveat": "",
+      "id": "gXbThCXjZFM",
+      "seq": "160"
+    },
+    {
+      "stage": "S3",
+      "kind": "course",
+      "track": "core",
+      "course": "Data-Driven Science and Engineering",
+      "creator": "Steve Brunton",
+      "video_id": "02QCtHM1qb4",
+      "url": "https://www.youtube.com/watch?v=02QCtHM1qb4",
+      "title": "Least squares regression with the SVD",
+      "lang": "EN",
+      "duration_sec": 343,
+      "duration_label": "5m 43s",
+      "links": [
+        {
+          "label": "Watch Video (5m 43s)",
+          "url": "https://www.youtube.com/watch?v=02QCtHM1qb4"
+        },
+        {
+          "label": "Worked pseudoinverse and least-squares explanation",
+          "url": "https://www.youtube.com/watch?v=PjeOmOz9jSY"
+        }
+      ],
+      "note": "Connect the SVD to the pseudoinverse and to fitting a system with more observations than unknowns. The longer companion works through which systems require a pseudoinverse.",
+      "caveat": "",
+      "id": "02QCtHM1qb4",
+      "seq": "161"
+    },
+    {
+      "stage": "S3",
+      "kind": "course",
+      "track": "core",
       "course": "3Blue1Brown Essence of Calculus (1/12)",
       "creator": "3Blue1Brown",
       "video_id": "WUvTyaaNkzM",
@@ -4055,7 +4110,7 @@
       "note": "Derivatives and integrals as inverses.",
       "caveat": "",
       "id": "B145_WUvTyaaNkzM",
-      "seq": "160"
+      "seq": "162"
     },
     {
       "stage": "S3",
@@ -4078,7 +4133,7 @@
       "note": "Instantaneous rates of change.",
       "caveat": "",
       "id": "B146_9vKqVkMQHKk",
-      "seq": "161"
+      "seq": "163"
     },
     {
       "stage": "S3",
@@ -4101,7 +4156,7 @@
       "note": "Visual power/product derivatives.",
       "caveat": "",
       "id": "B147_S0_qX4VJhMQ",
-      "seq": "162"
+      "seq": "164"
     },
     {
       "stage": "S3",
@@ -4124,7 +4179,7 @@
       "note": "Visualizing backprop sensitivity propagation.",
       "caveat": "",
       "id": "B148_YG15m2VwSjA",
-      "seq": "163"
+      "seq": "165"
     },
     {
       "stage": "S3",
@@ -4147,7 +4202,7 @@
       "note": "Exponential base behind softmax & cross-entropy.",
       "caveat": "",
       "id": "B149_m2MIpDrF7Es",
-      "seq": "164"
+      "seq": "166"
     },
     {
       "stage": "S3",
@@ -4170,7 +4225,7 @@
       "note": "Rates across coupled variables.",
       "caveat": "",
       "id": "B150_qb40J4N1fa4",
-      "seq": "165"
+      "seq": "167"
     },
     {
       "stage": "S3",
@@ -4193,7 +4248,7 @@
       "note": "Formal limits.",
       "caveat": "",
       "id": "B151_kfF40MiS7zA",
-      "seq": "166"
+      "seq": "168"
     },
     {
       "stage": "S3",
@@ -4216,7 +4271,7 @@
       "note": "Continuous probability PDFs -> CDFs.",
       "caveat": "",
       "id": "B152_rfG8ce4nNh0",
-      "seq": "167"
+      "seq": "169"
     },
     {
       "stage": "S3",
@@ -4239,7 +4294,7 @@
       "note": "Geometric FTC.",
       "caveat": "",
       "id": "B153_FnJqaIESC2s",
-      "seq": "168"
+      "seq": "170"
     },
     {
       "stage": "S3",
@@ -4262,7 +4317,7 @@
       "note": "Curvature & Hessians.",
       "caveat": "",
       "id": "B154_BLkz5LGWihw",
-      "seq": "169"
+      "seq": "171"
     },
     {
       "stage": "S3",
@@ -4285,7 +4340,7 @@
       "note": "Second-order quadratic loss approximations behind optimization.",
       "caveat": "",
       "id": "B155_3d6DsjIBzJ4",
-      "seq": "170"
+      "seq": "172"
     },
     {
       "stage": "S3",
@@ -4308,7 +4363,7 @@
       "note": "Transformational derivative intuition.",
       "caveat": "",
       "id": "B156_CfW845LNObM",
-      "seq": "171"
+      "seq": "173"
     },
     {
       "stage": "S3",
@@ -4331,7 +4386,7 @@
       "note": "Start at 40:19 and follow the plane-equation examples through the end of the lecture.",
       "caveat": "",
       "id": "YBajUR3EFSM",
-      "seq": "172"
+      "seq": "174"
     },
     {
       "stage": "S3",
@@ -4354,7 +4409,7 @@
       "note": "Linear approximations, contour geometry, and partial derivatives.",
       "caveat": "",
       "id": "B157_dK3NEf13nPc",
-      "seq": "173"
+      "seq": "175"
     },
     {
       "stage": "S3",
@@ -4377,7 +4432,7 @@
       "note": "Learn critical points and least squares before Lecture 10 classifies critical points.",
       "caveat": "",
       "id": "UYe98CcxPbs",
-      "seq": "174"
+      "seq": "176"
     },
     {
       "stage": "S3",
@@ -4400,7 +4455,7 @@
       "note": "Saddle points, Hessian eigenvalues, and convex/concave curvature.",
       "caveat": "",
       "id": "B158_3_goGnJm5sA",
-      "seq": "175"
+      "seq": "177"
     },
     {
       "stage": "S3",
@@ -4423,7 +4478,7 @@
       "note": "Multivariable Jacobians & gradient flow across computational graphs.",
       "caveat": "",
       "id": "B159_7eZVshlT33Q",
-      "seq": "176"
+      "seq": "178"
     },
     {
       "stage": "S3",
@@ -4446,7 +4501,7 @@
       "note": "Why gradient descent follows -nabla f orthogonal to level surfaces.",
       "caveat": "",
       "id": "B160_2XraaWefBd8",
-      "seq": "177"
+      "seq": "179"
     },
     {
       "stage": "S3",
@@ -4469,7 +4524,7 @@
       "note": "Dual constrained optima behind SVMs, Maximum Entropy, and KL budgets.",
       "caveat": "",
       "id": "B161_15HVevXRsBA",
-      "seq": "178"
+      "seq": "180"
     },
     {
       "stage": "S3",
@@ -4492,7 +4547,7 @@
       "note": "Learn sample events, conditioning, and conditional probabilities before distributions and Bayes.",
       "caveat": "",
       "id": "_IgyaD7vOOA",
-      "seq": "179"
+      "seq": "181"
     },
     {
       "stage": "S3",
@@ -4515,7 +4570,7 @@
       "note": "Quick bridge to applied stats.",
       "caveat": "",
       "id": "B231_oI3hZJqXJuc",
-      "seq": "180"
+      "seq": "182"
     },
     {
       "stage": "S3",
@@ -4538,7 +4593,7 @@
       "note": "Sample statistics vs unobserved population truth.",
       "caveat": "",
       "id": "B232_vikkiwjQqfU",
-      "seq": "181"
+      "seq": "183"
     },
     {
       "stage": "S3",
@@ -4561,7 +4616,7 @@
       "note": "Bessel correction n-1 intuition.",
       "caveat": "",
       "id": "B233_SzZ6GpcfoQY",
-      "seq": "182"
+      "seq": "184"
     },
     {
       "stage": "S3",
@@ -4584,7 +4639,7 @@
       "note": "Expected routing cost per triage decision.",
       "caveat": "",
       "id": "B242_KLs_7b7SKi4",
-      "seq": "183"
+      "seq": "185"
     },
     {
       "stage": "S3",
@@ -4607,7 +4662,7 @@
       "note": "Base-rate neglect and calibrated decision thresholds.",
       "caveat": "",
       "id": "B162_HZGCoVF3YvM",
-      "seq": "184"
+      "seq": "186"
     },
     {
       "stage": "S3",
@@ -4630,7 +4685,7 @@
       "note": "Applied Z-thresholds.",
       "caveat": "",
       "id": "B237_rzFX5NWojp0",
-      "seq": "185"
+      "seq": "187"
     },
     {
       "stage": "S3",
@@ -4653,7 +4708,7 @@
       "note": "Why sample eval averages normalize.",
       "caveat": "",
       "id": "B238_YAlJCEDH2uY",
-      "seq": "186"
+      "seq": "188"
     },
     {
       "stage": "S3",
@@ -4676,7 +4731,7 @@
       "note": "Spread of data vs uncertainty of mean/eval score.",
       "caveat": "",
       "id": "B234_A82brFpdr9g",
-      "seq": "187"
+      "seq": "189"
     },
     {
       "stage": "S3",
@@ -4699,7 +4754,7 @@
       "note": "Scaling precision with 1/sqrt(n).",
       "caveat": "",
       "id": "B235_XNgt7F6FqDU",
-      "seq": "188"
+      "seq": "190"
     },
     {
       "stage": "S3",
@@ -4722,7 +4777,7 @@
       "note": "Unscaled joint variation.",
       "caveat": "",
       "id": "B240_qtaqvPAeEJY",
-      "seq": "189"
+      "seq": "191"
     },
     {
       "stage": "S3",
@@ -4745,7 +4800,7 @@
       "note": "Scale-invariant correlation & p-value.",
       "caveat": "",
       "id": "B241_xZ_z8KWkhXE",
-      "seq": "190"
+      "seq": "192"
     },
     {
       "stage": "S3",
@@ -4768,7 +4823,7 @@
       "note": "Clustered/correlated prompts reduce effective n!",
       "caveat": "",
       "id": "B239_67zCIqdeXpo",
-      "seq": "191"
+      "seq": "193"
     },
     {
       "stage": "S3",
@@ -4791,7 +4846,7 @@
       "note": "Falsifying null hypothesis of no model gain.",
       "caveat": "",
       "id": "B243_0oc49DyA3hU",
-      "seq": "192"
+      "seq": "194"
     },
     {
       "stage": "S3",
@@ -4814,7 +4869,7 @@
       "note": "One-sided vs two-sided tests.",
       "caveat": "",
       "id": "B244_5koKb5B_YWo",
-      "seq": "193"
+      "seq": "195"
     },
     {
       "stage": "S3",
@@ -4837,7 +4892,7 @@
       "note": "Avoid false p-value misinterpretations in interviews!",
       "caveat": "",
       "id": "B245_vemZtEM63GY",
-      "seq": "194"
+      "seq": "196"
     },
     {
       "stage": "S3",
@@ -4860,7 +4915,7 @@
       "note": "Exact pass/fail CI & significance testing.",
       "caveat": "",
       "id": "B236_J8jNoF-K8E8",
-      "seq": "195"
+      "seq": "197"
     },
     {
       "stage": "S3",
@@ -4883,7 +4938,7 @@
       "note": "Never cherry-pick eval splits or multiple hypotheses blindly.",
       "caveat": "",
       "id": "B246_HDCOUXE3HMM",
-      "seq": "196"
+      "seq": "198"
     },
     {
       "stage": "S3",
@@ -4906,7 +4961,7 @@
       "note": "Benjamini-Hochberg when testing many prompt/model ablations.",
       "caveat": "",
       "id": "B247_L3nlGfSyHV0",
-      "seq": "197"
+      "seq": "199"
     },
     {
       "stage": "S3",
@@ -4929,7 +4984,7 @@
       "note": "1 - beta probability of detecting a real improvement.",
       "caveat": "",
       "id": "B248_Rsc5znwR5FA",
-      "seq": "198"
+      "seq": "200"
     },
     {
       "stage": "S3",
@@ -4952,7 +5007,7 @@
       "note": "Compute Minimum Detectable Effect (MDE) before annotation runs!",
       "caveat": "",
       "id": "B249_VX_M3tIyiYk",
-      "seq": "199"
+      "seq": "201"
     },
     {
       "stage": "S3",
@@ -4975,7 +5030,7 @@
       "note": "Focus on estimating the population standard deviation, degrees of freedom, and using the distribution for uncertainty.",
       "caveat": "",
       "id": "kQoPUR0hQNo",
-      "seq": "200"
+      "seq": "202"
     },
     {
       "stage": "S3",
@@ -4998,122 +5053,7 @@
       "note": "How to report eval margins cleanly.",
       "caveat": "",
       "id": "B252_TqOeMYtOc1w",
-      "seq": "201"
-    },
-    {
-      "stage": "S3",
-      "kind": "course",
-      "track": "core",
-      "course": "Applied Statistics & MLE (StatQuest)",
-      "creator": "StatQuest with Josh Starmer",
-      "video_id": "Xz0x-8-cgaQ",
-      "url": "https://www.youtube.com/watch?v=Xz0x-8-cgaQ",
-      "title": "Bootstrapping Main Ideas!!!",
-      "lang": "EN",
-      "duration_sec": 567,
-      "duration_label": "9m 27s",
-      "links": [
-        {
-          "label": "Watch Video (9m 27s)",
-          "url": "https://www.youtube.com/watch?v=Xz0x-8-cgaQ"
-        }
-      ],
-      "note": "Resampling paired 95% confidence intervals.",
-      "caveat": "",
-      "id": "B250_Xz0x-8-cgaQ",
-      "seq": "202"
-    },
-    {
-      "stage": "S3",
-      "kind": "course",
-      "track": "core",
-      "course": "Applied Statistics & MLE (StatQuest)",
-      "creator": "StatQuest with Josh Starmer",
-      "video_id": "N4ZQQqyIf6k",
-      "url": "https://www.youtube.com/watch?v=N4ZQQqyIf6k",
-      "title": "Using Bootstrapping to Calculate p-values!!!",
-      "lang": "EN",
-      "duration_sec": 488,
-      "duration_label": "8m 08s",
-      "links": [
-        {
-          "label": "Watch Video (8m 08s)",
-          "url": "https://www.youtube.com/watch?v=N4ZQQqyIf6k"
-        }
-      ],
-      "note": "Nonparametric significance tests without Gaussian assumptions.",
-      "caveat": "",
-      "id": "B251_N4ZQQqyIf6k",
       "seq": "203"
-    },
-    {
-      "stage": "S3",
-      "kind": "course",
-      "track": "deep",
-      "course": "Applied Statistics & MLE (StatQuest)",
-      "creator": "StatQuest with Josh Starmer",
-      "video_id": "okjYjClSjOg",
-      "url": "https://www.youtube.com/watch?v=okjYjClSjOg",
-      "title": "Quantile-Quantile Plots (QQ plots), Clearly Explained!!!",
-      "lang": "EN",
-      "duration_sec": 416,
-      "duration_label": "6m 56s",
-      "links": [
-        {
-          "label": "Watch Video (6m 56s)",
-          "url": "https://www.youtube.com/watch?v=okjYjClSjOg"
-        }
-      ],
-      "note": "Diagnose heavy-tailed residual errors.",
-      "caveat": "",
-      "id": "B253_okjYjClSjOg",
-      "seq": "204"
-    },
-    {
-      "stage": "S3",
-      "kind": "course",
-      "track": "core",
-      "course": "Applied Statistics & MLE (StatQuest)",
-      "creator": "StatQuest with Josh Starmer",
-      "video_id": "XepXtl9YKwc",
-      "url": "https://www.youtube.com/watch?v=XepXtl9YKwc",
-      "title": "Maximum Likelihood, clearly explained!!!",
-      "lang": "EN",
-      "duration_sec": 372,
-      "duration_label": "6m 12s",
-      "links": [
-        {
-          "label": "Watch Video (6m 12s)",
-          "url": "https://www.youtube.com/watch?v=XepXtl9YKwc"
-        }
-      ],
-      "note": "MLE objective behind logistic/cross-entropy training.",
-      "caveat": "",
-      "id": "B254_XepXtl9YKwc",
-      "seq": "205"
-    },
-    {
-      "stage": "S3",
-      "kind": "course",
-      "track": "core",
-      "course": "Applied Statistics & MLE (StatQuest)",
-      "creator": "StatQuest with Josh Starmer",
-      "video_id": "ARfXDSkQf1Y",
-      "url": "https://www.youtube.com/watch?v=ARfXDSkQf1Y",
-      "title": "Odds and Log(Odds), Clearly Explained!!!",
-      "lang": "EN",
-      "duration_sec": 691,
-      "duration_label": "11m 31s",
-      "links": [
-        {
-          "label": "Watch Video (11m 31s)",
-          "url": "https://www.youtube.com/watch?v=ARfXDSkQf1Y"
-        }
-      ],
-      "note": "Logit math underlying binary classifiers & calibration.",
-      "caveat": "",
-      "id": "B255_ARfXDSkQf1Y",
-      "seq": "206"
     },
     {
       "stage": "S3",
@@ -5136,7 +5076,122 @@
       "note": "Executable scipy.stats hypothesis tests in Python.",
       "caveat": "",
       "id": "B256_CIbJSX-biu0",
+      "seq": "204"
+    },
+    {
+      "stage": "S3",
+      "kind": "course",
+      "track": "core",
+      "course": "Applied Statistics & MLE (StatQuest)",
+      "creator": "StatQuest with Josh Starmer",
+      "video_id": "Xz0x-8-cgaQ",
+      "url": "https://www.youtube.com/watch?v=Xz0x-8-cgaQ",
+      "title": "Bootstrapping Main Ideas!!!",
+      "lang": "EN",
+      "duration_sec": 567,
+      "duration_label": "9m 27s",
+      "links": [
+        {
+          "label": "Watch Video (9m 27s)",
+          "url": "https://www.youtube.com/watch?v=Xz0x-8-cgaQ"
+        }
+      ],
+      "note": "Resampling paired 95% confidence intervals.",
+      "caveat": "",
+      "id": "B250_Xz0x-8-cgaQ",
+      "seq": "205"
+    },
+    {
+      "stage": "S3",
+      "kind": "course",
+      "track": "core",
+      "course": "Applied Statistics & MLE (StatQuest)",
+      "creator": "StatQuest with Josh Starmer",
+      "video_id": "N4ZQQqyIf6k",
+      "url": "https://www.youtube.com/watch?v=N4ZQQqyIf6k",
+      "title": "Using Bootstrapping to Calculate p-values!!!",
+      "lang": "EN",
+      "duration_sec": 488,
+      "duration_label": "8m 08s",
+      "links": [
+        {
+          "label": "Watch Video (8m 08s)",
+          "url": "https://www.youtube.com/watch?v=N4ZQQqyIf6k"
+        }
+      ],
+      "note": "Nonparametric significance tests without Gaussian assumptions.",
+      "caveat": "",
+      "id": "B251_N4ZQQqyIf6k",
+      "seq": "206"
+    },
+    {
+      "stage": "S3",
+      "kind": "course",
+      "track": "deep",
+      "course": "Applied Statistics & MLE (StatQuest)",
+      "creator": "StatQuest with Josh Starmer",
+      "video_id": "okjYjClSjOg",
+      "url": "https://www.youtube.com/watch?v=okjYjClSjOg",
+      "title": "Quantile-Quantile Plots (QQ plots), Clearly Explained!!!",
+      "lang": "EN",
+      "duration_sec": 416,
+      "duration_label": "6m 56s",
+      "links": [
+        {
+          "label": "Watch Video (6m 56s)",
+          "url": "https://www.youtube.com/watch?v=okjYjClSjOg"
+        }
+      ],
+      "note": "Diagnose heavy-tailed residual errors.",
+      "caveat": "",
+      "id": "B253_okjYjClSjOg",
       "seq": "207"
+    },
+    {
+      "stage": "S3",
+      "kind": "course",
+      "track": "core",
+      "course": "Applied Statistics & MLE (StatQuest)",
+      "creator": "StatQuest with Josh Starmer",
+      "video_id": "XepXtl9YKwc",
+      "url": "https://www.youtube.com/watch?v=XepXtl9YKwc",
+      "title": "Maximum Likelihood, clearly explained!!!",
+      "lang": "EN",
+      "duration_sec": 372,
+      "duration_label": "6m 12s",
+      "links": [
+        {
+          "label": "Watch Video (6m 12s)",
+          "url": "https://www.youtube.com/watch?v=XepXtl9YKwc"
+        }
+      ],
+      "note": "MLE objective behind logistic/cross-entropy training.",
+      "caveat": "",
+      "id": "B254_XepXtl9YKwc",
+      "seq": "208"
+    },
+    {
+      "stage": "S3",
+      "kind": "course",
+      "track": "core",
+      "course": "Applied Statistics & MLE (StatQuest)",
+      "creator": "StatQuest with Josh Starmer",
+      "video_id": "ARfXDSkQf1Y",
+      "url": "https://www.youtube.com/watch?v=ARfXDSkQf1Y",
+      "title": "Odds and Log(Odds), Clearly Explained!!!",
+      "lang": "EN",
+      "duration_sec": 691,
+      "duration_label": "11m 31s",
+      "links": [
+        {
+          "label": "Watch Video (11m 31s)",
+          "url": "https://www.youtube.com/watch?v=ARfXDSkQf1Y"
+        }
+      ],
+      "note": "Logit math underlying binary classifiers & calibration.",
+      "caveat": "",
+      "id": "B255_ARfXDSkQf1Y",
+      "seq": "209"
     },
     {
       "stage": "S3",
@@ -5159,7 +5214,7 @@
       "note": "Bits/nats uncertainty measure powering cross-entropy & routing uncertainty.",
       "caveat": "",
       "id": "B257_YtebGVx-Fxw",
-      "seq": "208"
+      "seq": "210"
     },
     {
       "stage": "S3",
@@ -5182,7 +5237,7 @@
       "note": "Non-linear feature relevance beyond Pearson correlation.",
       "caveat": "",
       "id": "B258_eJIp_mgVLwE",
-      "seq": "209"
+      "seq": "211"
     },
     {
       "stage": "S3",
@@ -5205,7 +5260,7 @@
       "note": "Relative entropy D_KL(P||Q) used in Cross-Entropy, VAEs, DPO & GRPO.",
       "caveat": "",
       "id": "B259_q0AkK8aYbLY",
-      "seq": "210"
+      "seq": "212"
     },
     {
       "stage": "S4",
@@ -5228,7 +5283,7 @@
       "note": "Bridge train/test splits to ML workflows.",
       "caveat": "",
       "id": "B264_Gv9_4yMHFhI",
-      "seq": "211"
+      "seq": "213"
     },
     {
       "id": "WEB_ML_SPLITS",
@@ -5255,7 +5310,7 @@
       ],
       "note": "Learn what each split is for. Read the scikit-learn sections on grouped and time-ordered data for cases with repeats or chronological dependence.",
       "caveat": "",
-      "seq": "212"
+      "seq": "214"
     },
     {
       "stage": "S4",
@@ -5278,7 +5333,7 @@
       "note": "Least squares, R-squared, and GM Linear Regression foundation.",
       "caveat": "",
       "id": "B286_7ArmBVF2dCs",
-      "seq": "213"
+      "seq": "215"
     },
     {
       "stage": "S4",
@@ -5301,99 +5356,7 @@
       "note": "Step-by-step loss derivatives & learning rate dynamics.",
       "caveat": "",
       "id": "B285_sDv4f4s2SB8",
-      "seq": "214"
-    },
-    {
-      "stage": "S4",
-      "kind": "course",
-      "track": "core",
-      "course": "Optimization, OLS & Regularization",
-      "creator": "StatQuest with Josh Starmer",
-      "video_id": "Q81RR3yKn30",
-      "url": "https://www.youtube.com/watch?v=Q81RR3yKn30",
-      "title": "Regularization Part 1: Ridge (L2) Regression",
-      "lang": "EN",
-      "duration_sec": 1226,
-      "duration_label": "20m 26s",
-      "links": [
-        {
-          "label": "Watch Video (20m 26s)",
-          "url": "https://www.youtube.com/watch?v=Q81RR3yKn30"
-        }
-      ],
-      "note": "L2 penalty shrinking weights & fighting collinearity.",
-      "caveat": "",
-      "id": "B287_Q81RR3yKn30",
-      "seq": "215"
-    },
-    {
-      "stage": "S4",
-      "kind": "course",
-      "track": "core",
-      "course": "Optimization, OLS & Regularization",
-      "creator": "StatQuest with Josh Starmer",
-      "video_id": "NGf0voTMlcs",
-      "url": "https://www.youtube.com/watch?v=NGf0voTMlcs",
-      "title": "Regularization Part 2: Lasso (L1) Regression",
-      "lang": "EN",
-      "duration_sec": 499,
-      "duration_label": "8m 19s",
-      "links": [
-        {
-          "label": "Watch Video (8m 19s)",
-          "url": "https://www.youtube.com/watch?v=NGf0voTMlcs"
-        }
-      ],
-      "note": "L1 sparsity induction & feature zeroing.",
-      "caveat": "",
-      "id": "B288_NGf0voTMlcs",
       "seq": "216"
-    },
-    {
-      "stage": "S4",
-      "kind": "course",
-      "track": "deep",
-      "course": "Optimization, OLS & Regularization",
-      "creator": "StatQuest with Josh Starmer",
-      "video_id": "1dKRdX9bfIo",
-      "url": "https://www.youtube.com/watch?v=1dKRdX9bfIo",
-      "title": "Regularization Part 3: Elastic Net Regression",
-      "lang": "EN",
-      "duration_sec": 319,
-      "duration_label": "5m 19s",
-      "links": [
-        {
-          "label": "Watch Video (5m 19s)",
-          "url": "https://www.youtube.com/watch?v=1dKRdX9bfIo"
-        }
-      ],
-      "note": "Combined L1 + L2 penalty.",
-      "caveat": "",
-      "id": "B289_1dKRdX9bfIo",
-      "seq": "217"
-    },
-    {
-      "stage": "S4",
-      "kind": "course",
-      "track": "core",
-      "course": "Logistic Regression Internals",
-      "creator": "StatQuest with Josh Starmer",
-      "video_id": "yIYKR4sgzI8",
-      "url": "https://www.youtube.com/watch?v=yIYKR4sgzI8",
-      "title": "StatQuest: Logistic Regression",
-      "lang": "EN",
-      "duration_sec": 527,
-      "duration_label": "8m 47s",
-      "links": [
-        {
-          "label": "Watch Video (8m 47s)",
-          "url": "https://www.youtube.com/watch?v=yIYKR4sgzI8"
-        }
-      ],
-      "note": "Build intuition for the sigmoid and log-odds. Stage 9 revisits the derivation in Stanford CS229 Lecture 3.",
-      "caveat": "",
-      "id": "B290_yIYKR4sgzI8",
-      "seq": "218"
     },
     {
       "stage": "S4",
@@ -5416,7 +5379,7 @@
       "note": "Underfitting vs overfitting tradeoffs.",
       "caveat": "",
       "id": "B268_EuBBz3bI-aA",
-      "seq": "219"
+      "seq": "217"
     },
     {
       "stage": "S4",
@@ -5439,7 +5402,99 @@
       "note": "Why single split tuning overfits validation data.",
       "caveat": "",
       "id": "B265_fSytzGwwBVw",
+      "seq": "218"
+    },
+    {
+      "stage": "S4",
+      "kind": "course",
+      "track": "core",
+      "course": "Optimization, OLS & Regularization",
+      "creator": "StatQuest with Josh Starmer",
+      "video_id": "Q81RR3yKn30",
+      "url": "https://www.youtube.com/watch?v=Q81RR3yKn30",
+      "title": "Regularization Part 1: Ridge (L2) Regression",
+      "lang": "EN",
+      "duration_sec": 1226,
+      "duration_label": "20m 26s",
+      "links": [
+        {
+          "label": "Watch Video (20m 26s)",
+          "url": "https://www.youtube.com/watch?v=Q81RR3yKn30"
+        }
+      ],
+      "note": "L2 penalty shrinking weights & fighting collinearity.",
+      "caveat": "",
+      "id": "B287_Q81RR3yKn30",
+      "seq": "219"
+    },
+    {
+      "stage": "S4",
+      "kind": "course",
+      "track": "core",
+      "course": "Optimization, OLS & Regularization",
+      "creator": "StatQuest with Josh Starmer",
+      "video_id": "NGf0voTMlcs",
+      "url": "https://www.youtube.com/watch?v=NGf0voTMlcs",
+      "title": "Regularization Part 2: Lasso (L1) Regression",
+      "lang": "EN",
+      "duration_sec": 499,
+      "duration_label": "8m 19s",
+      "links": [
+        {
+          "label": "Watch Video (8m 19s)",
+          "url": "https://www.youtube.com/watch?v=NGf0voTMlcs"
+        }
+      ],
+      "note": "L1 sparsity induction & feature zeroing.",
+      "caveat": "",
+      "id": "B288_NGf0voTMlcs",
       "seq": "220"
+    },
+    {
+      "stage": "S4",
+      "kind": "course",
+      "track": "deep",
+      "course": "Optimization, OLS & Regularization",
+      "creator": "StatQuest with Josh Starmer",
+      "video_id": "1dKRdX9bfIo",
+      "url": "https://www.youtube.com/watch?v=1dKRdX9bfIo",
+      "title": "Regularization Part 3: Elastic Net Regression",
+      "lang": "EN",
+      "duration_sec": 319,
+      "duration_label": "5m 19s",
+      "links": [
+        {
+          "label": "Watch Video (5m 19s)",
+          "url": "https://www.youtube.com/watch?v=1dKRdX9bfIo"
+        }
+      ],
+      "note": "Combined L1 + L2 penalty.",
+      "caveat": "",
+      "id": "B289_1dKRdX9bfIo",
+      "seq": "221"
+    },
+    {
+      "stage": "S4",
+      "kind": "course",
+      "track": "core",
+      "course": "Logistic Regression Internals",
+      "creator": "StatQuest with Josh Starmer",
+      "video_id": "yIYKR4sgzI8",
+      "url": "https://www.youtube.com/watch?v=yIYKR4sgzI8",
+      "title": "StatQuest: Logistic Regression",
+      "lang": "EN",
+      "duration_sec": 527,
+      "duration_label": "8m 47s",
+      "links": [
+        {
+          "label": "Watch Video (8m 47s)",
+          "url": "https://www.youtube.com/watch?v=yIYKR4sgzI8"
+        }
+      ],
+      "note": "Build intuition for the sigmoid and log-odds. Stage 9 revisits the derivation in Stanford CS229 Lecture 3.",
+      "caveat": "",
+      "id": "B290_yIYKR4sgzI8",
+      "seq": "222"
     },
     {
       "stage": "S4",
@@ -5462,7 +5517,7 @@
       "note": "TP/FP/FN/TN precision vs recall clarity.",
       "caveat": "",
       "id": "B266_Kdsp6soqA7o",
-      "seq": "221"
+      "seq": "223"
     },
     {
       "stage": "S4",
@@ -5485,7 +5540,7 @@
       "note": "Asymmetric false-positive vs false-negative costs.",
       "caveat": "",
       "id": "B267_vP06aMoz4v8",
-      "seq": "222"
+      "seq": "224"
     },
     {
       "stage": "S4",
@@ -5508,7 +5563,7 @@
       "note": "Ranking thresholds (contrast w/ PR-AUC under severe imbalance).",
       "caveat": "",
       "id": "B269_4jRBRDbJemM",
-      "seq": "223"
+      "seq": "225"
     },
     {
       "stage": "S4",
@@ -5535,7 +5590,7 @@
       "note": "Compare a precision–recall curve with the preceding ROC lesson. The companion scikit-learn example walks through average precision and the effect of changing a decision threshold.",
       "caveat": "",
       "id": "6tJXX3vmYl0",
-      "seq": "224"
+      "seq": "226"
     },
     {
       "stage": "S4",
@@ -5558,7 +5613,7 @@
       "note": "Normalized dot product for embedding search & leak cosine guards.",
       "caveat": "",
       "id": "B270_e9U0QAFbfLI",
-      "seq": "225"
+      "seq": "227"
     },
     {
       "stage": "S4",
@@ -5585,7 +5640,7 @@
       "note": "Zero-leakage sklearn fit/predict/Pipeline fluency.",
       "caveat": "",
       "id": "B271_hd1W4CyPX58",
-      "seq": "226"
+      "seq": "228"
     },
     {
       "stage": "S4",
@@ -5608,7 +5663,7 @@
       "note": "Zero-leakage sklearn fit/predict/Pipeline fluency.",
       "caveat": "",
       "id": "B272_RlQuVL6-qe8",
-      "seq": "227"
+      "seq": "229"
     },
     {
       "stage": "S4",
@@ -5631,7 +5686,7 @@
       "note": "Zero-leakage sklearn fit/predict/Pipeline fluency.",
       "caveat": "",
       "id": "B273_0pP4EwWJgIU",
-      "seq": "228"
+      "seq": "230"
     },
     {
       "stage": "S4",
@@ -5654,7 +5709,7 @@
       "note": "Zero-leakage sklearn fit/predict/Pipeline fluency.",
       "caveat": "",
       "id": "B274_3ZWuPVWq7p4",
-      "seq": "229"
+      "seq": "231"
     },
     {
       "stage": "S4",
@@ -5677,7 +5732,7 @@
       "note": "Zero-leakage sklearn fit/predict/Pipeline fluency.",
       "caveat": "",
       "id": "B275_6dbrR-WymjI",
-      "seq": "230"
+      "seq": "232"
     },
     {
       "stage": "S4",
@@ -5700,7 +5755,7 @@
       "note": "Zero-leakage sklearn fit/predict/Pipeline fluency.",
       "caveat": "",
       "id": "B276_Gol_qOgRqfA",
-      "seq": "231"
+      "seq": "233"
     },
     {
       "stage": "S4",
@@ -5723,7 +5778,7 @@
       "note": "Zero-leakage sklearn fit/predict/Pipeline fluency.",
       "caveat": "",
       "id": "B277_85dtiMz9tSo",
-      "seq": "232"
+      "seq": "234"
     },
     {
       "id": "WEB_ML_LEAKAGE",
@@ -5750,7 +5805,7 @@
       ],
       "note": "Follow the before-and-after pipeline example. Learn why fitting transformations or resampling must stay inside each training fold.",
       "caveat": "",
-      "seq": "233"
+      "seq": "235"
     },
     {
       "stage": "S4",
@@ -5773,7 +5828,7 @@
       "note": "Zero-leakage sklearn fit/predict/Pipeline fluency.",
       "caveat": "",
       "id": "B278_irHhDMbw3xo",
-      "seq": "234"
+      "seq": "236"
     },
     {
       "stage": "S4",
@@ -5796,7 +5851,7 @@
       "note": "StratifiedKFold vs GroupKFold vs TimeSeriesSplit.",
       "caveat": "",
       "id": "B280_-8s9KuNo5SA",
-      "seq": "235"
+      "seq": "237"
     },
     {
       "stage": "S4",
@@ -5819,7 +5874,7 @@
       "note": "Out-of-fold target encoding to prevent target leakage.",
       "caveat": "",
       "id": "B279_589nCGeWG1w",
-      "seq": "236"
+      "seq": "238"
     },
     {
       "stage": "S4",
@@ -5842,7 +5897,7 @@
       "note": "Sparse deterministic text baseline mechanics (TF-IDF + LogReg).",
       "caveat": "",
       "id": "B281_vo6gQz5lYRI",
-      "seq": "237"
+      "seq": "239"
     },
     {
       "stage": "S4",
@@ -5865,7 +5920,7 @@
       "note": "Class weights, imbalance pitfalls, and PR tradeoffs.",
       "caveat": "",
       "id": "B282_yh2AKoJCV3k",
-      "seq": "238",
+      "seq": "240",
       "handoff": "Resample the training fold only. Keep validation and test data at their original class proportions."
     },
     {
@@ -5889,7 +5944,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B319_eSo2wvx-gTc",
-      "seq": "239"
+      "seq": "241"
     },
     {
       "stage": "S4",
@@ -5912,7 +5967,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B320_K8-GOT_RtuA",
-      "seq": "240"
+      "seq": "242"
     },
     {
       "stage": "S4",
@@ -5935,7 +5990,7 @@
       "note": "Proper scoring rules (Brier score), ECE bins, Platt sigmoid vs Isotonic calibration.",
       "caveat": "",
       "id": "B283_rG2EfFOXyg0",
-      "seq": "241"
+      "seq": "243"
     },
     {
       "id": "WEB_SELECTIVE_PREDICTION",
@@ -5958,30 +6013,7 @@
       ],
       "note": "Read the introduction and the definitions of selective risk and coverage. Relate rejected cases to a human review route. Report coverage alongside the score on accepted cases.",
       "caveat": "",
-      "seq": "242"
-    },
-    {
-      "stage": "S4",
-      "kind": "course",
-      "track": "core",
-      "course": "Splits, Text Baselines & Calibration",
-      "creator": "ritvikmath",
-      "video_id": "2XegvMul_mE",
-      "url": "https://www.youtube.com/watch?v=2XegvMul_mE",
-      "title": "Every Ranking Metric : MRR, MAP, NDCG",
-      "lang": "EN",
-      "duration_sec": 1277,
-      "duration_label": "21m 17s",
-      "links": [
-        {
-          "label": "Watch Video (21m 17s)",
-          "url": "https://www.youtube.com/watch?v=2XegvMul_mE"
-        }
-      ],
-      "note": "Mathematical derivations of MRR@k, Mean Average Precision, and NDCG for retrieval & rerank evals.",
-      "caveat": "",
-      "id": "B284_2XegvMul_mE",
-      "seq": "243"
+      "seq": "244"
     },
     {
       "stage": "S4",
@@ -6004,7 +6036,7 @@
       "note": "Quantitative ceiling & root-cause bucketing on dev sets.",
       "caveat": "",
       "id": "B324_JoAxZsdw_3w",
-      "seq": "244"
+      "seq": "245"
     },
     {
       "stage": "S4",
@@ -6027,7 +6059,7 @@
       "note": "Paired discordant 2x2 contingency test vs naive independent t-test.",
       "caveat": "",
       "id": "B260_nzznkiW8ulk",
-      "seq": "245",
+      "seq": "246",
       "handoff": "Use paired predictions from two models on the same held-out examples and compare the cases where exactly one model got the answer right."
     },
     {
@@ -6051,7 +6083,7 @@
       "note": "Bonferroni & multiple-model family-wise error control.",
       "caveat": "",
       "id": "B261_cMILHEJ6JN4",
-      "seq": "246"
+      "seq": "247"
     },
     {
       "stage": "S4",
@@ -6074,7 +6106,7 @@
       "note": "When 5x2cv paired t-test beats standard k-fold t-test.",
       "caveat": "",
       "id": "B262_hh3CR64otvE",
-      "seq": "247"
+      "seq": "248"
     },
     {
       "stage": "S4",
@@ -6097,7 +6129,7 @@
       "note": "Chance-corrected human-vs-LLM-judge inter-rater agreement.",
       "caveat": "",
       "id": "B263_aTDbySa7Nm8",
-      "seq": "248"
+      "seq": "249"
     },
     {
       "stage": "S4",
@@ -6120,7 +6152,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B308_r25dWiyDPQA",
-      "seq": "249"
+      "seq": "250"
     },
     {
       "stage": "S4",
@@ -6143,7 +6175,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B309_IvHZ4-yd5is",
-      "seq": "250"
+      "seq": "251"
     },
     {
       "stage": "S4",
@@ -6166,7 +6198,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B310_AzKP6gQVoTI",
-      "seq": "251"
+      "seq": "252"
     },
     {
       "stage": "S4",
@@ -6189,7 +6221,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B311_jsvBxkvTyQg",
-      "seq": "252"
+      "seq": "253"
     },
     {
       "stage": "S4",
@@ -6212,7 +6244,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B312_1whfIOoPTlk",
-      "seq": "253"
+      "seq": "254"
     },
     {
       "stage": "S4",
@@ -6235,7 +6267,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B313_jTva3x3Rd0s",
-      "seq": "254"
+      "seq": "255"
     },
     {
       "id": "WEB_PAIRED_BOOTSTRAP",
@@ -6262,7 +6294,7 @@
       ],
       "note": "Read the paired parameter and paired-sample example. Resample aligned example IDs together and report the confidence interval of the score difference.",
       "caveat": "",
-      "seq": "255"
+      "seq": "256"
     },
     {
       "stage": "S4",
@@ -6285,7 +6317,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B314_wb4_dEmhhgU",
-      "seq": "256"
+      "seq": "257"
     },
     {
       "stage": "S4",
@@ -6308,7 +6340,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B315_eODaLDEPtxY",
-      "seq": "257"
+      "seq": "258"
     },
     {
       "stage": "S4",
@@ -6331,7 +6363,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B316_bs1rvv4B-ck",
-      "seq": "258"
+      "seq": "259"
     },
     {
       "stage": "S4",
@@ -6354,7 +6386,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B317_XXFLFWHP9Nc",
-      "seq": "259"
+      "seq": "260"
     },
     {
       "stage": "S4",
@@ -6377,7 +6409,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B318_nuIqwnsrnH0",
-      "seq": "260"
+      "seq": "261"
     },
     {
       "stage": "S4",
@@ -6400,7 +6432,7 @@
       "note": "Gini impurity splits.",
       "caveat": "",
       "id": "B325__L39rN6gz7Y",
-      "seq": "261"
+      "seq": "262"
     },
     {
       "stage": "S4",
@@ -6423,7 +6455,7 @@
       "note": "Residual-sum splitting.",
       "caveat": "",
       "id": "B326_g9c66TUylZ4",
-      "seq": "262"
+      "seq": "263"
     },
     {
       "stage": "S4",
@@ -6446,7 +6478,7 @@
       "note": "Cost-complexity alpha pruning.",
       "caveat": "",
       "id": "B327_D0efHEJsfHo",
-      "seq": "263"
+      "seq": "264"
     },
     {
       "stage": "S4",
@@ -6469,7 +6501,7 @@
       "note": "Bagging + feature subsampling.",
       "caveat": "",
       "id": "B328_J4Wdy0Wc_xQ",
-      "seq": "264"
+      "seq": "265"
     },
     {
       "stage": "S4",
@@ -6492,7 +6524,7 @@
       "note": "Pseudo-residual fitting intuition.",
       "caveat": "",
       "id": "B329_3CC4N4z3GJc",
-      "seq": "265"
+      "seq": "266"
     },
     {
       "stage": "S4",
@@ -6515,7 +6547,7 @@
       "note": "Follow the residuals and tree updates between the regression overview and the classification version.",
       "caveat": "",
       "id": "2xudPOBz-vs",
-      "seq": "266"
+      "seq": "267"
     },
     {
       "stage": "S4",
@@ -6538,7 +6570,7 @@
       "note": "Log-odds residual updates.",
       "caveat": "",
       "id": "B330_jxuNLH5dXCs",
-      "seq": "267"
+      "seq": "268"
     },
     {
       "stage": "S4",
@@ -6561,7 +6593,7 @@
       "note": "Finish the classification derivation before the XGBoost comparison.",
       "caveat": "",
       "id": "StWY5QWMXCw",
-      "seq": "268"
+      "seq": "269"
     },
     {
       "stage": "S4",
@@ -6584,7 +6616,7 @@
       "note": "Similarity scores, gain, gamma pruning.",
       "caveat": "",
       "id": "B331_OtD8wVaFm6E",
-      "seq": "269"
+      "seq": "270"
     },
     {
       "stage": "S4",
@@ -6607,7 +6639,7 @@
       "note": "Second-order cover/Hessian regularization.",
       "caveat": "",
       "id": "B332_8b1JEDvenQU",
-      "seq": "270"
+      "seq": "271"
     },
     {
       "stage": "S4",
@@ -6630,7 +6662,7 @@
       "note": "Taylor expansion behind XGBoost objective.",
       "caveat": "",
       "id": "B333_ZVFeW798-2I",
-      "seq": "271"
+      "seq": "272"
     },
     {
       "stage": "S4",
@@ -6653,7 +6685,7 @@
       "note": "Quantile sketches, sparsity-aware splitting & blocks.",
       "caveat": "",
       "id": "B334_oRrKeUCEbq8",
-      "seq": "272"
+      "seq": "273"
     },
     {
       "stage": "S4",
@@ -6676,7 +6708,7 @@
       "note": "Leak-free sequential target stats.",
       "caveat": "",
       "id": "B335_KXOTSkPL2X4",
-      "seq": "273"
+      "seq": "274"
     },
     {
       "stage": "S4",
@@ -6699,7 +6731,7 @@
       "note": "Oblivious symmetric trees.",
       "caveat": "",
       "id": "B336_3Bg2XRFOTzg",
-      "seq": "274"
+      "seq": "275"
     },
     {
       "stage": "S4",
@@ -6722,7 +6754,7 @@
       "note": "Compare the tree-growth strategies and what they mean for training and evaluation.",
       "caveat": "",
       "id": "B337_n_ZMQj09S6w",
-      "seq": "275",
+      "seq": "276",
       "handoff": "The demo fits the scaler before splitting. Split first and fit transformations only on training data, preferably inside a pipeline.",
       "cue": "Split the data before fitting the scaler."
     },
@@ -6747,7 +6779,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B307_8T2emza6g80",
-      "seq": "276"
+      "seq": "277"
     },
     {
       "stage": "S4",
@@ -6770,7 +6802,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B321_hV_I4Xb9fRg",
-      "seq": "277"
+      "seq": "278"
     },
     {
       "stage": "S4",
@@ -6793,7 +6825,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B322__aGWjt7GKBE",
-      "seq": "278"
+      "seq": "279"
     },
     {
       "stage": "S4",
@@ -6816,7 +6848,7 @@
       "note": "Rigorous statistical evaluation, nested CV, .632+, and feature selection.",
       "caveat": "",
       "id": "B323_VUvShOEFdQo",
-      "seq": "279"
+      "seq": "280"
     },
     {
       "stage": "S4",
@@ -6839,7 +6871,7 @@
       "note": "Coalitional game-theoretic SHAP feature attribution for GBDT & tabular debugging.",
       "caveat": "",
       "id": "B338_NBg7YirBTN8",
-      "seq": "280"
+      "seq": "281"
     },
     {
       "stage": "S4",
@@ -6862,7 +6894,7 @@
       "note": "Exact Shapley weighting symmetry, dummy, and efficiency axioms.",
       "caveat": "",
       "id": "B339_UJeu29wq7d0",
-      "seq": "281"
+      "seq": "282"
     },
     {
       "stage": "S4",
@@ -6885,7 +6917,7 @@
       "note": "Variance projection, scree plots & loadings.",
       "caveat": "",
       "id": "B340_FgakZw6K1QQ",
-      "seq": "282"
+      "seq": "283"
     },
     {
       "stage": "S4",
@@ -6908,7 +6940,7 @@
       "note": "Centroid clustering for embedding error discovery.",
       "caveat": "",
       "id": "B341_4b5d3muPQmA",
-      "seq": "283"
+      "seq": "284"
     },
     {
       "stage": "S4",
@@ -6931,7 +6963,7 @@
       "note": "Density-based outlier/OOD clustering.",
       "caveat": "",
       "id": "B342_RDZUdRSDOok",
-      "seq": "284"
+      "seq": "285"
     },
     {
       "stage": "S5",
@@ -6954,7 +6986,7 @@
       "note": "Hierarchical layered activations.",
       "caveat": "",
       "id": "B343_aircAruvnKk",
-      "seq": "285"
+      "seq": "286"
     },
     {
       "stage": "S5",
@@ -6977,7 +7009,7 @@
       "note": "Optimization in high-dimensional loss landscapes.",
       "caveat": "",
       "id": "B344_IHZwWFHWa-w",
-      "seq": "286"
+      "seq": "287"
     },
     {
       "stage": "S5",
@@ -7000,7 +7032,7 @@
       "note": "Credit assignment across weights & biases.",
       "caveat": "",
       "id": "B345_Ilg3gGewQ5U",
-      "seq": "287"
+      "seq": "288"
     },
     {
       "stage": "S5",
@@ -7023,7 +7055,7 @@
       "note": "Exact chain rule partials.",
       "caveat": "",
       "id": "B346_tIeHLnjs5U8",
-      "seq": "288"
+      "seq": "289"
     },
     {
       "stage": "S5",
@@ -7046,7 +7078,7 @@
       "note": "Mini-batch stochastic noise & convergence.",
       "caveat": "",
       "id": "B351_vMh0zPT0tLI",
-      "seq": "289"
+      "seq": "290"
     },
     {
       "stage": "S5",
@@ -7069,7 +7101,7 @@
       "note": "Logits to calibrated class distributions.",
       "caveat": "",
       "id": "B349_KpKog-L9veg",
-      "seq": "290"
+      "seq": "291"
     },
     {
       "stage": "S5",
@@ -7092,7 +7124,7 @@
       "note": "Why cross-entropy beats MSE for classification.",
       "caveat": "",
       "id": "B350_6ArSys5qHAU",
-      "seq": "291"
+      "seq": "292"
     },
     {
       "stage": "S5",
@@ -7115,7 +7147,7 @@
       "note": "Information-theoretic meaning of perplexity & cross-entropy.",
       "caveat": "",
       "id": "B347_GlYgs6v2YfU",
-      "seq": "292"
+      "seq": "293"
     },
     {
       "stage": "S5",
@@ -7138,7 +7170,7 @@
       "note": "Spatial sliding kernels before CNNs.",
       "caveat": "",
       "id": "B348_KuXjwB4LzSA",
-      "seq": "293"
+      "seq": "294"
     },
     {
       "stage": "S5",
@@ -7161,7 +7193,7 @@
       "note": "Implement autograd Value DAG, backward(), and MLP in raw Python.",
       "caveat": "Zero TensorFlow/Keras; pure Python + PyTorch only.",
       "id": "B354_VMj-3S1tku0",
-      "seq": "294"
+      "seq": "295"
     },
     {
       "stage": "S5",
@@ -7200,7 +7232,7 @@
       "note": "Follow the recording's chapters in order. The bookmarks let you resume from the next chapter within this lesson.",
       "caveat": "",
       "id": "B360_V_xro1bcAuA",
-      "seq": "295",
+      "seq": "296",
       "handoff": "Follow the course’s Python and PyTorch setup in its own environment. On Windows, use the supported CPU build or the instructor’s notebook runtime."
     },
     {
@@ -7224,7 +7256,35 @@
       "note": "Follow the feature-extractor and full fine-tuning examples. Compare how the instructor evaluates the two approaches.",
       "caveat": "",
       "id": "K0lWSB2QoIQ",
-      "seq": "296"
+      "seq": "297"
+    },
+    {
+      "stage": "S5",
+      "kind": "course",
+      "track": "core",
+      "course": "Stanford CS231N",
+      "creator": "Stanford Online",
+      "video_id": "dyNGd06MWn4",
+      "url": "https://www.youtube.com/watch?v=dyNGd06MWn4&t=3146s",
+      "title": "Adam, AdamW, and decoupled weight decay (excerpt)",
+      "lang": "EN",
+      "duration_sec": 411,
+      "duration_label": "6m 51s",
+      "links": [
+        {
+          "label": "Watch Video (6m 51s)",
+          "url": "https://www.youtube.com/watch?v=dyNGd06MWn4&t=3146s"
+        },
+        {
+          "label": "PyTorch AdamW reference",
+          "url": "https://docs.pytorch.org/docs/stable/generated/torch.optim.AdamW.html"
+        }
+      ],
+      "note": "Compare how Adam adapts the gradient step and how AdamW applies weight decay separately. Relate the weight-decay setting to the learning rate in the next lesson.",
+      "caveat": "",
+      "id": "dyNGd06MWn4",
+      "seq": "298",
+      "cue": "Watch 52:26–59:17"
     },
     {
       "stage": "S5",
@@ -7247,7 +7307,7 @@
       "note": "CosineAnnealingLR, StepLR, ReduceLROnPlateau.",
       "caveat": "",
       "id": "B361_81NJgoR5RfY",
-      "seq": "297"
+      "seq": "299"
     },
     {
       "stage": "S5",
@@ -7270,7 +7330,7 @@
       "note": "Why LayerNorm/RMSNorm replaced BatchNorm in Transformers.",
       "caveat": "",
       "id": "B362_2V3Uduw1zwQ",
-      "seq": "298"
+      "seq": "300"
     },
     {
       "stage": "S5",
@@ -7293,7 +7353,35 @@
       "note": "Best-checkpoint patience + safe state_dict serialization.",
       "caveat": "",
       "id": "B363_lS0vvIWiahU",
-      "seq": "299"
+      "seq": "301"
+    },
+    {
+      "stage": "S5",
+      "kind": "course",
+      "track": "core",
+      "course": "Machine learning calibration",
+      "creator": "University of Tartu (Meelis Kull)",
+      "video_id": "zSNQTfKGvhE",
+      "url": "https://www.youtube.com/watch?v=zSNQTfKGvhE&t=1024s",
+      "title": "Calibrating neural-network confidence with temperature scaling (excerpt)",
+      "lang": "EN",
+      "duration_sec": 398,
+      "duration_label": "6m 38s",
+      "links": [
+        {
+          "label": "Watch Video (6m 38s)",
+          "url": "https://www.youtube.com/watch?v=zSNQTfKGvhE&t=1024s"
+        },
+        {
+          "label": "Original authors’ PyTorch example",
+          "url": "https://github.com/gpleiss/temperature_scaling"
+        }
+      ],
+      "note": "Connect the earlier reliability diagrams to a single fitted temperature. Fit it on a separate calibration split, then compare confidence and log loss on untouched test examples.",
+      "caveat": "",
+      "id": "zSNQTfKGvhE",
+      "seq": "302",
+      "cue": "Watch 17:04–23:42"
     },
     {
       "stage": "S5",
@@ -7316,7 +7404,7 @@
       "note": "Turning messy notebook scripts into modular Python packages.",
       "caveat": "",
       "id": "B077_ka70COItN40",
-      "seq": "300"
+      "seq": "303"
     },
     {
       "stage": "S5",
@@ -7339,7 +7427,7 @@
       "note": "Putting transformations and model logic where data lives.",
       "caveat": "",
       "id": "B078_Tx4AxbQNv3U",
-      "seq": "301"
+      "seq": "304"
     },
     {
       "stage": "S5",
@@ -7362,7 +7450,7 @@
       "note": "Typed configs replacing magic globals in ML experiments.",
       "caveat": "",
       "id": "B079_8fFqakxhW84",
-      "seq": "302"
+      "seq": "305"
     },
     {
       "stage": "S5",
@@ -7385,7 +7473,7 @@
       "note": "Vanishing/exploding gradients motivating Transformers.",
       "caveat": "",
       "id": "B352_AsNTP8Kwu80",
-      "seq": "303"
+      "seq": "306"
     },
     {
       "stage": "S5",
@@ -7408,7 +7496,7 @@
       "note": "Gated state carry vs quadratic attention.",
       "caveat": "",
       "id": "B353_YCzL96nL7j0",
-      "seq": "304"
+      "seq": "307"
     },
     {
       "stage": "S5",
@@ -7431,7 +7519,7 @@
       "note": "Count tables vs neural bigrams, negative log-likelihood.",
       "caveat": "Zero TensorFlow/Keras; pure Python + PyTorch only.",
       "id": "B355_PaCmpygFfXo",
-      "seq": "305"
+      "seq": "308"
     },
     {
       "stage": "S5",
@@ -7454,7 +7542,7 @@
       "note": "Embeddings, Bengio MLP, torch CrossEntropy, train/val splits.",
       "caveat": "Zero TensorFlow/Keras; pure Python + PyTorch only.",
       "id": "B356_TCH_1BHY58I",
-      "seq": "306"
+      "seq": "309"
     },
     {
       "stage": "S5",
@@ -7477,7 +7565,7 @@
       "note": "Dead neurons, Kaiming init, activation distributions & diagnostic histograms.",
       "caveat": "Zero TensorFlow/Keras; pure Python + PyTorch only.",
       "id": "B357_P6sfmUTpUmc",
-      "seq": "307"
+      "seq": "310"
     },
     {
       "stage": "S5",
@@ -7500,7 +7588,7 @@
       "note": "Hand-derive & check every tensor backprop gradient against autograd.",
       "caveat": "Zero TensorFlow/Keras; pure Python + PyTorch only.",
       "id": "B358_q8SA3rM6ckI",
-      "seq": "308"
+      "seq": "311"
     },
     {
       "stage": "S5",
@@ -7523,7 +7611,7 @@
       "note": "Dilated hierarchical convolutions & PyTorchifying your own nn.Module.",
       "caveat": "Zero TensorFlow/Keras; pure Python + PyTorch only.",
       "id": "B359_t3YJ5hKiMQ0",
-      "seq": "309"
+      "seq": "312"
     },
     {
       "stage": "S5",
@@ -7546,7 +7634,7 @@
       "note": "Next-token prediction -> pretraining -> RLHF overview.",
       "caveat": "",
       "id": "B370_LPZh9BOjkQs",
-      "seq": "310"
+      "seq": "313"
     },
     {
       "stage": "S5",
@@ -7569,7 +7657,7 @@
       "note": "Tokenization, residual stream & unembedding.",
       "caveat": "",
       "id": "B371_wjZofJX0v4M",
-      "seq": "311"
+      "seq": "314"
     },
     {
       "stage": "S5",
@@ -7592,7 +7680,7 @@
       "note": "Q, K, V, causal mask & multi-head value updates.",
       "caveat": "",
       "id": "B372_eMlx5fFNoYc",
-      "seq": "312"
+      "seq": "315"
     },
     {
       "stage": "S5",
@@ -7615,7 +7703,7 @@
       "note": "MLPs as key-value associative memories.",
       "caveat": "",
       "id": "B373_9-Jl0dxWQs8",
-      "seq": "313"
+      "seq": "316"
     },
     {
       "stage": "S5",
@@ -7638,7 +7726,7 @@
       "note": "Exact paper derivations, positional sin/cos, cross-attention & beam search.",
       "caveat": "",
       "id": "B379_bCz4OMemCcA",
-      "seq": "314"
+      "seq": "317"
     },
     {
       "stage": "S5",
@@ -7661,7 +7749,7 @@
       "note": "Full self-attention, LayerNorm, causal blocks & generation in PyTorch.",
       "caveat": "",
       "id": "B374_kCc8FmEb1nY",
-      "seq": "315"
+      "seq": "318"
     },
     {
       "stage": "S5",
@@ -7684,7 +7772,7 @@
       "note": "Byte-level BPE (minbpe), special tokens & weird tokenization bugs.",
       "caveat": "",
       "id": "B375_zduSFxRajkE",
-      "seq": "316"
+      "seq": "319"
     },
     {
       "stage": "S5",
@@ -7707,7 +7795,7 @@
       "note": "Pretraining data, SFT conversations, RLHF, reasoning RL & psychology.",
       "caveat": "",
       "id": "B377_7xTGNNLPyMI",
-      "seq": "317"
+      "seq": "320"
     },
     {
       "stage": "S5",
@@ -7730,7 +7818,7 @@
       "note": "Encoder-only architecture powering bge-small & MiniLM rerankers.",
       "caveat": "",
       "id": "B380_90mGPxR2GgY",
-      "seq": "318"
+      "seq": "321"
     },
     {
       "stage": "S5",
@@ -7753,7 +7841,7 @@
       "note": "Modern decoder primitives across LLaMA/Qwen/Mistral families.",
       "caveat": "",
       "id": "B381_Mn_9W1nCFLo",
-      "seq": "319"
+      "seq": "322"
     },
     {
       "stage": "S5",
@@ -7780,8 +7868,66 @@
       "note": "Watch 1:41:48–2:08:20. Connect the earlier attention lessons to vision tokens and see how pretrained ViT features are adapted to a labeled image dataset.",
       "caveat": "",
       "id": "tjpW_BY8y3g",
-      "seq": "320",
+      "seq": "323",
       "cue": "Watch 1:41:48–2:08:20"
+    },
+    {
+      "id": "WEB_IMAGE_INGESTION",
+      "stage": "S5",
+      "kind": "reading",
+      "track": "core",
+      "course": "Image ingestion",
+      "creator": "Pillow and ImageHash maintainers",
+      "video_id": null,
+      "url": "https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.open",
+      "title": "Validating image uploads and detecting near-duplicates",
+      "lang": "EN",
+      "duration_sec": 660,
+      "duration_label": "~11m 00s read",
+      "links": [
+        {
+          "label": "Read (~11m 00s)",
+          "url": "https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.open"
+        },
+        {
+          "label": "Applying EXIF orientation",
+          "url": "https://pillow.readthedocs.io/en/stable/reference/ImageOps.html#PIL.ImageOps.exif_transpose"
+        },
+        {
+          "label": "Perceptual hashes and hash distance",
+          "url": "https://github.com/JohannesBuchner/imagehash"
+        }
+      ],
+      "note": "Read the format and pixel-limit guidance. Restrict accepted formats, enforce a decoded pixel limit, and treat oversized images as invalid. Apply orientation before re-encoding without the original EXIF. Compare perceptual hashes before splitting the dataset so near-duplicates stay in the same split.",
+      "caveat": "",
+      "seq": "324"
+    },
+    {
+      "stage": "S5",
+      "kind": "course",
+      "track": "core",
+      "course": "Computer Vision Quality Gating",
+      "creator": "Pysource",
+      "video_id": "5YP7OoMhXbM",
+      "url": "https://www.youtube.com/watch?v=5YP7OoMhXbM",
+      "title": "Detect when an image is Blurry - OpenCV with Python",
+      "lang": "EN",
+      "duration_sec": 724,
+      "duration_label": "12m 04s",
+      "links": [
+        {
+          "label": "Watch Video (12m 04s)",
+          "url": "https://www.youtube.com/watch?v=5YP7OoMhXbM"
+        },
+        {
+          "label": "OpenCV Laplacian explanation and Python example",
+          "url": "https://docs.opencv.org/4.x/d5/db5/tutorial_laplace_operator.html"
+        }
+      ],
+      "note": "For the desktop demo, install opencv-python in the active environment and supply a local image. The Laplacian highlights rapid intensity changes. Compare its variance across sharp and blurry images, then choose a threshold on your own labeled examples.",
+      "caveat": "",
+      "id": "B364_5YP7OoMhXbM",
+      "seq": "325"
     },
     {
       "stage": "S5",
@@ -7804,30 +7950,38 @@
       "note": "Follow how a tokenizer, pretrained model, and pipeline fit together. Check the companion documentation when a library version differs.",
       "caveat": "",
       "id": "QEaBAZQCtwE",
-      "seq": "321"
+      "seq": "326"
     },
     {
-      "stage": "S6",
+      "stage": "S5",
       "kind": "course",
       "track": "core",
-      "course": "Computer Vision Quality Gating",
-      "creator": "Pysource",
-      "video_id": "5YP7OoMhXbM",
-      "url": "https://www.youtube.com/watch?v=5YP7OoMhXbM",
-      "title": "Detect when an image is Blurry - OpenCV with Python",
+      "course": "Hugging Face LLM Course",
+      "creator": "Hugging Face",
+      "video_id": "nvBXf7s7vTI",
+      "url": "https://www.youtube.com/watch?v=nvBXf7s7vTI",
+      "title": "Preparing data and fine-tuning with the Trainer API",
       "lang": "EN",
-      "duration_sec": 724,
-      "duration_label": "12m 04s",
+      "duration_sec": 210,
+      "duration_label": "3m 30s",
       "links": [
         {
-          "label": "Watch Video (12m 04s)",
-          "url": "https://www.youtube.com/watch?v=5YP7OoMhXbM"
+          "label": "Watch Video (3m 30s)",
+          "url": "https://www.youtube.com/watch?v=nvBXf7s7vTI"
+        },
+        {
+          "label": "Batched tokenization with Dataset.map",
+          "url": "https://huggingface.co/learn/llm-course/chapter3/2"
+        },
+        {
+          "label": "Current Trainer example",
+          "url": "https://huggingface.co/learn/llm-course/chapter3/3"
         }
       ],
-      "note": "Laplacian variance blur gate before OCR/VLM inference.",
+      "note": "Follow tokenization with Dataset.map, separate training and validation splits, padding, and evaluation. Use the current companion example for argument names before the later PEFT and SFT lessons.",
       "caveat": "",
-      "id": "B364_5YP7OoMhXbM",
-      "seq": "322"
+      "id": "nvBXf7s7vTI",
+      "seq": "327"
     },
     {
       "stage": "S6",
@@ -7850,7 +8004,7 @@
       "note": "Systematic prompt structure, tool specifications, and failure-driven iteration.",
       "caveat": "",
       "id": "B429_ysPbXH0LpIE",
-      "seq": "323"
+      "seq": "328"
     },
     {
       "stage": "S6",
@@ -7873,7 +8027,7 @@
       "note": "Real messy multi-column PDF parsing instead of clean fake markdown.",
       "caveat": "",
       "id": "B420_G0PApj7YPBo",
-      "seq": "324"
+      "seq": "329"
     },
     {
       "stage": "S6",
@@ -7900,8 +8054,39 @@
       "note": "Watch the local CLI walkthrough through 7:55. Follow the official OCR example for a scanned page. Keep page and table structure when exporting the document.",
       "caveat": "",
       "id": "BWxdLm1KqTU",
-      "seq": "325",
+      "seq": "330",
       "cue": "Watch through 7:55"
+    },
+    {
+      "stage": "S6",
+      "kind": "course",
+      "track": "core",
+      "course": "Transcript and OCR accuracy",
+      "creator": "Samuel Nduw",
+      "video_id": "2LPK63ej6fI",
+      "url": "https://www.youtube.com/watch?v=2LPK63ej6fI",
+      "title": "Word error rate and character error rate",
+      "lang": "EN",
+      "duration_sec": 281,
+      "duration_label": "4m 41s",
+      "links": [
+        {
+          "label": "Watch Video (4m 41s)",
+          "url": "https://www.youtube.com/watch?v=2LPK63ej6fI"
+        },
+        {
+          "label": "Worked error-rate examples and normalization",
+          "url": "https://jitsi.github.io/jiwer/usage/"
+        },
+        {
+          "label": "Hugging Face lesson on WER and CER",
+          "url": "https://huggingface.co/learn/audio-course/chapter5/evaluation"
+        }
+      ],
+      "note": "Follow substitutions, deletions, and insertions at the word and character level. The same measures apply to OCR. Use the companion example to score matched references and predictions, and apply the same normalization to both.",
+      "caveat": "",
+      "id": "2LPK63ej6fI",
+      "seq": "331"
     },
     {
       "stage": "S6",
@@ -7924,7 +8109,7 @@
       "note": "Graph-based HNSW ANN mechanics from first principles.",
       "caveat": "",
       "id": "B425_rhZgXNdhWDY",
-      "seq": "326"
+      "seq": "332"
     },
     {
       "stage": "S6",
@@ -7951,7 +8136,7 @@
       "note": "Watch through 22:31. Follow the instructor’s Sentence Transformers notebook for encoding queries and documents on the same local model. This is the local embedding path for the later hybrid retrieval demo.",
       "caveat": "",
       "id": "OlhNZg4gOvA",
-      "seq": "327",
+      "seq": "333",
       "cue": "Watch through 22:31"
     },
     {
@@ -7979,7 +8164,7 @@
       "note": "Watch 3:01–9:45. Learn the fixed and document-aware splits before the embedding-based comparison. The semantic example is a walkthrough. The local embedding lesson supplies the encoder for the course’s local path.",
       "caveat": "",
       "id": "pIGRwMjhMaQ",
-      "seq": "328",
+      "seq": "334",
       "cue": "Watch 3:01–9:45"
     },
     {
@@ -8003,7 +8188,7 @@
       "note": "Follow the local setup and Python call. The subsequent retrieval demo uses this model runtime.",
       "caveat": "",
       "id": "UtSSMs6ObqY",
-      "seq": "329"
+      "seq": "335"
     },
     {
       "stage": "S6",
@@ -8026,7 +8211,7 @@
       "note": "Follow the instructor’s local Ollama demo for embeddings, cosine search, and grounded generation.",
       "caveat": "",
       "id": "f9uAG3AQGWM",
-      "seq": "330"
+      "seq": "336"
     },
     {
       "stage": "S6",
@@ -8049,99 +8234,7 @@
       "note": "IndexFlatIP exact search vs IVF/PQ/HNSW speed/recall curves.",
       "caveat": "",
       "id": "B424_sKyvsdEv6rk",
-      "seq": "331"
-    },
-    {
-      "stage": "S6",
-      "kind": "course",
-      "track": "core",
-      "course": "Stanford CS329Z Agent Engineering (1/17)",
-      "creator": "Stanford Online (CS329Z)",
-      "video_id": "DGI4vucR71w",
-      "url": "https://www.youtube.com/watch?v=DGI4vucR71w",
-      "title": "L1: What Are AI Agents? Agentic Systems Explained (Diyi Yang)",
-      "lang": "EN",
-      "duration_sec": 4176,
-      "duration_label": "1h 09m 36s",
-      "links": [
-        {
-          "label": "Watch Video (1h 09m 36s)",
-          "url": "https://www.youtube.com/watch?v=DGI4vucR71w"
-        }
-      ],
-      "note": "Foundational agent loops & tool/environment framing.",
-      "caveat": "",
-      "id": "B437_DGI4vucR71w",
-      "seq": "332"
-    },
-    {
-      "stage": "S6",
-      "kind": "course",
-      "track": "core",
-      "course": "Stanford CS329Z Agent Engineering (2/17)",
-      "creator": "Stanford Online (CS329Z)",
-      "video_id": "Vr1NzH8bT44",
-      "url": "https://www.youtube.com/watch?v=Vr1NzH8bT44",
-      "title": "L2: LLMs for Agent Builders: Context Engineering (Michael Ryan)",
-      "lang": "EN",
-      "duration_sec": 4673,
-      "duration_label": "1h 17m 53s",
-      "links": [
-        {
-          "label": "Watch Video (1h 17m 53s)",
-          "url": "https://www.youtube.com/watch?v=Vr1NzH8bT44"
-        }
-      ],
-      "note": "Context packing, compaction, retrieval & memory budgets.",
-      "caveat": "",
-      "id": "B438_Vr1NzH8bT44",
-      "seq": "333"
-    },
-    {
-      "stage": "S6",
-      "kind": "course",
-      "track": "deep",
-      "course": "Stanford CS329Z Agent Engineering (3/17)",
-      "creator": "Stanford Online (CS329Z)",
-      "video_id": "psLc-46GqY0",
-      "url": "https://www.youtube.com/watch?v=psLc-46GqY0",
-      "title": "L3: RAG Explained: From BM25 to Agentic RAG (Diyi Yang)",
-      "lang": "EN",
-      "duration_sec": 4591,
-      "duration_label": "1h 16m 31s",
-      "links": [
-        {
-          "label": "Watch Video (1h 16m 31s)",
-          "url": "https://www.youtube.com/watch?v=psLc-46GqY0"
-        }
-      ],
-      "note": "Multi-hop iterative retrieval.",
-      "caveat": "",
-      "id": "B439_psLc-46GqY0",
-      "seq": "334"
-    },
-    {
-      "stage": "S6",
-      "kind": "course",
-      "track": "core",
-      "course": "World-Class AI Evaluation Mastery",
-      "creator": "AI Engineer (Yan, Shankar, Husain, Liu, Bischof)",
-      "video_id": "qBHfQT3YtyY",
-      "url": "https://www.youtube.com/watch?v=qBHfQT3YtyY",
-      "title": "Lessons From A Year Building With LLMs",
-      "lang": "EN",
-      "duration_sec": 2120,
-      "duration_label": "35m 20s",
-      "links": [
-        {
-          "label": "Watch Video (35m 20s)",
-          "url": "https://www.youtube.com/watch?v=qBHfQT3YtyY"
-        }
-      ],
-      "note": "Hard-won production wisdom across prompting, RAG & evals.",
-      "caveat": "",
-      "id": "B454_qBHfQT3YtyY",
-      "seq": "335"
+      "seq": "337"
     },
     {
       "id": "WEB_EVAL_DATASETS",
@@ -8168,7 +8261,7 @@
       ],
       "note": "Read the eval-driven development and dataset guidance. Keep near-duplicate queries together when splitting. Compare candidate systems on the same frozen test queries and inspect misses by slice.",
       "caveat": "",
-      "seq": "336"
+      "seq": "338"
     },
     {
       "stage": "S6",
@@ -8191,7 +8284,7 @@
       "note": "Hands-on CI/prod eval architecture, open/axial trace coding & calibrated LLM judges.",
       "caveat": "",
       "id": "B455_9iN-cPnp7xg",
-      "seq": "337"
+      "seq": "339"
     },
     {
       "id": "WEB_ENTERPRET_EVALS",
@@ -8214,7 +8307,53 @@
       ],
       "note": "Read the steps on the versioned taxonomy, run-to-run repeatability, per-label reporting, and reviewing production samples.",
       "caveat": "",
-      "seq": "338"
+      "seq": "340"
+    },
+    {
+      "stage": "S6",
+      "kind": "course",
+      "track": "core",
+      "course": "Splits, Text Baselines & Calibration",
+      "creator": "ritvikmath",
+      "video_id": "2XegvMul_mE",
+      "url": "https://www.youtube.com/watch?v=2XegvMul_mE",
+      "title": "Every Ranking Metric : MRR, MAP, NDCG",
+      "lang": "EN",
+      "duration_sec": 1277,
+      "duration_label": "21m 17s",
+      "links": [
+        {
+          "label": "Watch Video (21m 17s)",
+          "url": "https://www.youtube.com/watch?v=2XegvMul_mE"
+        }
+      ],
+      "note": "Mathematical derivations of MRR@k, Mean Average Precision, and NDCG for retrieval & rerank evals.",
+      "caveat": "",
+      "id": "B284_2XegvMul_mE",
+      "seq": "341"
+    },
+    {
+      "stage": "S6",
+      "kind": "course",
+      "track": "core",
+      "course": "Dense Embeddings, FAISS & Hybrid Reranking",
+      "creator": "Abid Saudagar",
+      "video_id": "tA85v3aGBIU",
+      "url": "https://www.youtube.com/watch?v=tA85v3aGBIU",
+      "title": "RAG Reranking Explained: Bi-Encoder vs Cross-Encoder (Benchmarks)",
+      "lang": "EN",
+      "duration_sec": 721,
+      "duration_label": "12m 01s",
+      "links": [
+        {
+          "label": "Watch Video (12m 01s)",
+          "url": "https://www.youtube.com/watch?v=tA85v3aGBIU"
+        }
+      ],
+      "note": "Two-stage recall vs cross-encoder (MiniLM) precision bottleneck.",
+      "caveat": "",
+      "id": "B426_tA85v3aGBIU",
+      "seq": "342"
     },
     {
       "stage": "S6",
@@ -8238,37 +8377,19 @@
           "url": "https://www.youtube.com/watch?v=OlhNZg4gOvA"
         },
         {
+          "label": "Local MiniLM reranking example",
+          "url": "https://sbert.net/docs/cross_encoder/usage/usage.html"
+        },
+        {
           "label": "Hybrid retrieval instructor’s repository",
           "url": "https://github.com/daveebbelaar/ai-cookbook/tree/main/knowledge/hybrid-retrieval"
         }
       ],
-      "note": "Follow lexical and dense retrieval, fusion by document ID, and reranking. For the runnable local route, use the earlier Sentence Transformers notebook to supply document and query vectors instead of the hosted embedding call.",
+      "note": "Follow BM25, dense retrieval, and reciprocal rank fusion by document ID. Use the earlier Sentence Transformers notebook for corpus and query vectors. Normalize both sets of vectors if you reuse the demo’s dot-product scoring. Rerank the fused top-k candidate texts with the local MiniLM CrossEncoder and map the returned positions back to document IDs. The companion repository uses OpenAI and Cohere for these two steps.",
       "caveat": "",
       "id": "XvKiTfd6Xvo",
-      "seq": "339"
-    },
-    {
-      "stage": "S6",
-      "kind": "course",
-      "track": "core",
-      "course": "Dense Embeddings, FAISS & Hybrid Reranking",
-      "creator": "Abid Saudagar",
-      "video_id": "tA85v3aGBIU",
-      "url": "https://www.youtube.com/watch?v=tA85v3aGBIU",
-      "title": "RAG Reranking Explained: Bi-Encoder vs Cross-Encoder (Benchmarks)",
-      "lang": "EN",
-      "duration_sec": 721,
-      "duration_label": "12m 01s",
-      "links": [
-        {
-          "label": "Watch Video (12m 01s)",
-          "url": "https://www.youtube.com/watch?v=tA85v3aGBIU"
-        }
-      ],
-      "note": "Two-stage recall vs cross-encoder (MiniLM) precision bottleneck.",
-      "caveat": "",
-      "id": "B426_tA85v3aGBIU",
-      "seq": "340"
+      "seq": "343",
+      "cue": "Run locally with Sentence Transformers for embeddings and MiniLM for reranking."
     },
     {
       "stage": "S6",
@@ -8291,8 +8412,101 @@
       "note": "Prepending chunk-level document context + BM25 hybrid retrieval to cut failure rates.",
       "caveat": "",
       "id": "B423_u-ocR-2P_YA",
-      "seq": "341",
-      "handoff": "Follow the hosted demo for the retrieval design. The local RAG lesson has already shown how to run the baseline without hosted services."
+      "seq": "344",
+      "handoff": "Follow how chunk-level context gets added before indexing. The earlier local hybrid-search pipeline is the runnable baseline.",
+      "cue": "Hosted demo. Use the earlier local pipeline to run the retrieval pattern."
+    },
+    {
+      "stage": "S6",
+      "kind": "course",
+      "track": "core",
+      "course": "Stanford CS329Z Agent Engineering (1/17)",
+      "creator": "Stanford Online (CS329Z)",
+      "video_id": "DGI4vucR71w",
+      "url": "https://www.youtube.com/watch?v=DGI4vucR71w",
+      "title": "L1: What Are AI Agents? Agentic Systems Explained (Diyi Yang)",
+      "lang": "EN",
+      "duration_sec": 4176,
+      "duration_label": "1h 09m 36s",
+      "links": [
+        {
+          "label": "Watch Video (1h 09m 36s)",
+          "url": "https://www.youtube.com/watch?v=DGI4vucR71w"
+        }
+      ],
+      "note": "Foundational agent loops & tool/environment framing.",
+      "caveat": "",
+      "id": "B437_DGI4vucR71w",
+      "seq": "345"
+    },
+    {
+      "stage": "S6",
+      "kind": "course",
+      "track": "core",
+      "course": "Stanford CS329Z Agent Engineering (2/17)",
+      "creator": "Stanford Online (CS329Z)",
+      "video_id": "Vr1NzH8bT44",
+      "url": "https://www.youtube.com/watch?v=Vr1NzH8bT44",
+      "title": "L2: LLMs for Agent Builders: Context Engineering (Michael Ryan)",
+      "lang": "EN",
+      "duration_sec": 4673,
+      "duration_label": "1h 17m 53s",
+      "links": [
+        {
+          "label": "Watch Video (1h 17m 53s)",
+          "url": "https://www.youtube.com/watch?v=Vr1NzH8bT44"
+        }
+      ],
+      "note": "Context packing, compaction, retrieval & memory budgets.",
+      "caveat": "",
+      "id": "B438_Vr1NzH8bT44",
+      "seq": "346"
+    },
+    {
+      "stage": "S6",
+      "kind": "course",
+      "track": "deep",
+      "course": "Stanford CS329Z Agent Engineering (3/17)",
+      "creator": "Stanford Online (CS329Z)",
+      "video_id": "psLc-46GqY0",
+      "url": "https://www.youtube.com/watch?v=psLc-46GqY0",
+      "title": "L3: RAG Explained: From BM25 to Agentic RAG (Diyi Yang)",
+      "lang": "EN",
+      "duration_sec": 4591,
+      "duration_label": "1h 16m 31s",
+      "links": [
+        {
+          "label": "Watch Video (1h 16m 31s)",
+          "url": "https://www.youtube.com/watch?v=psLc-46GqY0"
+        }
+      ],
+      "note": "Multi-hop iterative retrieval.",
+      "caveat": "",
+      "id": "B439_psLc-46GqY0",
+      "seq": "347"
+    },
+    {
+      "stage": "S6",
+      "kind": "course",
+      "track": "core",
+      "course": "World-Class AI Evaluation Mastery",
+      "creator": "AI Engineer (Yan, Shankar, Husain, Liu, Bischof)",
+      "video_id": "qBHfQT3YtyY",
+      "url": "https://www.youtube.com/watch?v=qBHfQT3YtyY",
+      "title": "Lessons From A Year Building With LLMs",
+      "lang": "EN",
+      "duration_sec": 2120,
+      "duration_label": "35m 20s",
+      "links": [
+        {
+          "label": "Watch Video (35m 20s)",
+          "url": "https://www.youtube.com/watch?v=qBHfQT3YtyY"
+        }
+      ],
+      "note": "Hard-won production wisdom across prompting, RAG & evals.",
+      "caveat": "",
+      "id": "B454_qBHfQT3YtyY",
+      "seq": "348"
     },
     {
       "id": "WEB_RAG_TRIAD",
@@ -8315,7 +8529,7 @@
       ],
       "note": "Use the three questions to distinguish a retrieval failure from an unsupported or irrelevant answer.",
       "caveat": "",
-      "seq": "342"
+      "seq": "349"
     },
     {
       "stage": "S6",
@@ -8338,7 +8552,7 @@
       "note": "Start at 2:00. Follow how the authenticated user’s permissions become a search filter and how only authorized documents reach the prompt. Review the distinction between relevance and permission.",
       "caveat": "",
       "id": "4VBHpziqw3o",
-      "seq": "343",
+      "seq": "350",
       "cue": "Watch from 2:00"
     },
     {
@@ -8370,7 +8584,7 @@
       "note": "The selected sections extend the previous retrieval baseline. Follow the design and compare it with what the simple retriever does already.",
       "caveat": "",
       "id": "B427_sVcwVQRHIc8",
-      "seq": "344",
+      "seq": "351",
       "handoff": "Watch 22:14–33:57 for query expansion and fusion, 52:07–59:08 for routing, and 1:05:05–1:11:39 for multi-representation indexing. Use the earlier plain-Python lesson as the implementation baseline.",
       "cue": "Watch 22:14–33:57 · 52:07–59:08 · 1:05:05–1:11:39"
     },
@@ -8395,7 +8609,7 @@
       "note": "Autonomy sliders & verification-first AI software engineering.",
       "caveat": "",
       "id": "B378_LCEmiRjPEtQ",
-      "seq": "345"
+      "seq": "352"
     },
     {
       "stage": "S7",
@@ -8418,7 +8632,7 @@
       "note": "Workflows vs bounded agents; simplicity before heavy frameworks.",
       "caveat": "",
       "id": "B432_D7_ipDqhtwk",
-      "seq": "346"
+      "seq": "353"
     },
     {
       "stage": "S7",
@@ -8441,7 +8655,7 @@
       "note": "Zero invalid JSON via logit masking / CFG FSMs.",
       "caveat": "",
       "id": "B430_xpvFinvqRCA",
-      "seq": "347"
+      "seq": "354"
     },
     {
       "stage": "S7",
@@ -8464,7 +8678,38 @@
       "note": "Guaranteed schema-compliant token generation locally.",
       "caveat": "",
       "id": "B431_6YxF8P3HFa8",
-      "seq": "348"
+      "seq": "355"
+    },
+    {
+      "stage": "S7",
+      "kind": "course",
+      "track": "core",
+      "course": "Grammar-constrained output",
+      "creator": "Association for Computing Machinery (XGrammar authors)",
+      "video_id": "DNYhF2PvBJY",
+      "url": "https://www.youtube.com/watch?v=DNYhF2PvBJY",
+      "title": "XGrammar: masking tokens and switching output grammars",
+      "lang": "EN",
+      "duration_sec": 623,
+      "duration_label": "10m 23s",
+      "links": [
+        {
+          "label": "Watch Video (10m 23s)",
+          "url": "https://www.youtube.com/watch?v=DNYhF2PvBJY"
+        },
+        {
+          "label": "XGrammar token-mask walkthrough",
+          "url": "https://xgrammar.mlc.ai/docs/latest/start/quick_start.html"
+        },
+        {
+          "label": "Original XGrammar paper on grammar stacks",
+          "url": "https://arxiv.org/abs/2411.15100"
+        }
+      ],
+      "note": "Use the preceding Outlines lesson and the companion matcher example to follow how a schema becomes a token mask. The original XGrammar paper explains how a pushdown automaton tracks nested structure. The talk shows how XGrammar switches grammars at tags. Score schema validity and argument correctness separately.",
+      "caveat": "",
+      "id": "DNYhF2PvBJY",
+      "seq": "356"
     },
     {
       "stage": "S7",
@@ -8487,7 +8732,7 @@
       "note": "Tool schemas, error recovery & MCP integration.",
       "caveat": "",
       "id": "B440_s0S38lz6O7M",
-      "seq": "349"
+      "seq": "357"
     },
     {
       "stage": "S7",
@@ -8510,7 +8755,7 @@
       "note": "Typed tool contracts, dependency injection & schema validation.",
       "caveat": "",
       "id": "B433_-WB0T0XmDrY",
-      "seq": "350"
+      "seq": "358"
     },
     {
       "stage": "S7",
@@ -8533,7 +8778,7 @@
       "note": "Clean Python abstractions over multi-step tool loops.",
       "caveat": "",
       "id": "B434_8_liatgLkLc",
-      "seq": "351"
+      "seq": "359"
     },
     {
       "stage": "S7",
@@ -8556,7 +8801,7 @@
       "note": "Dual-LLM / untrusted-data privilege separation.",
       "caveat": "",
       "id": "B466_FgxwCaL6UTA",
-      "seq": "352"
+      "seq": "360"
     },
     {
       "stage": "S7",
@@ -8579,7 +8824,7 @@
       "note": "LLM01 injection, excessive agency, supply chain & DoS.",
       "caveat": "",
       "id": "B467_cYuesqIKf9A",
-      "seq": "353"
+      "seq": "361"
     },
     {
       "stage": "S7",
@@ -8602,7 +8847,7 @@
       "note": "Stdio/HTTP MCP tools & strict typed resource servers.",
       "caveat": "",
       "id": "B435__mUuhOwv9PY",
-      "seq": "354"
+      "seq": "362"
     },
     {
       "stage": "S7",
@@ -8625,7 +8870,7 @@
       "note": "Solvers, scorers, sandboxes & OSS target architecture (inspect_ai!).",
       "caveat": "",
       "id": "B456__UY49Q_qFhs",
-      "seq": "355"
+      "seq": "363"
     },
     {
       "stage": "S7",
@@ -8648,7 +8893,7 @@
       "note": "Architectural comparison — know why raw/clean Python wins.",
       "caveat": "",
       "id": "B441_q0Q-Hy8TTps",
-      "seq": "356"
+      "seq": "364"
     },
     {
       "stage": "S7",
@@ -8671,7 +8916,7 @@
       "note": "Execution-grounded CodeAct vs fragile JSON tool loops.",
       "caveat": "",
       "id": "B442_JC_pLC5EX_w",
-      "seq": "357"
+      "seq": "365"
     },
     {
       "stage": "S7",
@@ -8694,7 +8939,7 @@
       "note": "Episodic, semantic & working memory hierarchies.",
       "caveat": "",
       "id": "B443_qh5tP6PBZ6U",
-      "seq": "358"
+      "seq": "366"
     },
     {
       "stage": "S7",
@@ -8717,7 +8962,7 @@
       "note": "Coordination tax & latency vs specialization gains.",
       "caveat": "",
       "id": "B444_TlX_ft_PQIM",
-      "seq": "359"
+      "seq": "367"
     },
     {
       "stage": "S7",
@@ -8740,7 +8985,7 @@
       "note": "Focus on agents, environments, reward, policies, and value so the agent-optimization lecture has the right foundation.",
       "caveat": "",
       "id": "2pWv7GOvuf0",
-      "seq": "360"
+      "seq": "368"
     },
     {
       "stage": "S7",
@@ -8763,7 +9008,7 @@
       "note": "Prompt optimizers vs RL policy adaptation on tool trajectories.",
       "caveat": "",
       "id": "B445_e_m99aR7_3Q",
-      "seq": "361"
+      "seq": "369"
     },
     {
       "stage": "S7",
@@ -8786,7 +9031,7 @@
       "note": "Trajectory curation & synthetic environment engineering.",
       "caveat": "",
       "id": "B446_HbgZFwWj4vY",
-      "seq": "362"
+      "seq": "370"
     },
     {
       "stage": "S7",
@@ -8809,7 +9054,7 @@
       "note": "Deduplicating, filtering & verifying agent rollout data.",
       "caveat": "",
       "id": "B447_y2cwbmOy12U",
-      "seq": "363"
+      "seq": "371"
     },
     {
       "id": "WEB_ANNOTATION_QC",
@@ -8836,7 +9081,7 @@
       ],
       "note": "Read the human-evaluation methodology. Follow rater selection, quality checks, how disagreement is treated, and why results should be broken down by language or task.",
       "caveat": "",
-      "seq": "364"
+      "seq": "372"
     },
     {
       "stage": "S7",
@@ -8859,7 +9104,39 @@
       "note": "Constructing valid, uncontaminated agent benchmarks.",
       "caveat": "",
       "id": "B448__iVIugwpiUI",
-      "seq": "365"
+      "seq": "373"
+    },
+    {
+      "stage": "S7",
+      "kind": "course",
+      "track": "core",
+      "course": "Function calling and agent reliability",
+      "creator": "Latent Space (Sam Julien)",
+      "video_id": "qNix1Tz8yH0",
+      "url": "https://www.youtube.com/watch?v=qNix1Tz8yH0",
+      "title": "Berkeley Function Calling Leaderboard and multi-turn evaluation (excerpt)",
+      "lang": "EN",
+      "duration_sec": 1028,
+      "duration_label": "17m 08s",
+      "links": [
+        {
+          "label": "Watch Video (17m 08s)",
+          "url": "https://www.youtube.com/watch?v=qNix1Tz8yH0"
+        },
+        {
+          "label": "BFCL results by evaluation category",
+          "url": "https://gorilla.cs.berkeley.edu/leaderboard"
+        },
+        {
+          "label": "τ-bench paper and repeated-trial scoring",
+          "url": "https://arxiv.org/html/2406.12045"
+        }
+      ],
+      "note": "Follow how BFCL scores the expected function and arguments, then adds state checks for multi-turn tasks. Use Berkeley’s companion to check current categories. The τ-bench comparison introduces pass^k, the fraction of tasks that succeed on every one of k attempts.",
+      "caveat": "",
+      "id": "qNix1Tz8yH0",
+      "seq": "374",
+      "cue": "Watch through 17:08"
     },
     {
       "stage": "S7",
@@ -8882,7 +9159,7 @@
       "note": "Execution-based shell task sandboxing & grading.",
       "caveat": "",
       "id": "B449_7GW-9ug2nvw",
-      "seq": "366"
+      "seq": "375"
     },
     {
       "stage": "S7",
@@ -8905,7 +9182,7 @@
       "note": "Watch 10:13–23:40 for rater disagreements, defining failure modes, checking judge alignment, and using the judge in production.",
       "caveat": "",
       "id": "mF4CaijvJos",
-      "seq": "367",
+      "seq": "376",
       "cue": "Watch 10:13–23:40"
     },
     {
@@ -8929,7 +9206,7 @@
       "note": "Calibrating automated LLM judges, rubric invariance & human alignment.",
       "caveat": "",
       "id": "B450_J61-q-mk9y0",
-      "seq": "368"
+      "seq": "377"
     },
     {
       "stage": "S7",
@@ -8952,7 +9229,7 @@
       "note": "Follow the production evaluation pipeline and its failure diagnosis before reading how Inspect exports run artifacts.",
       "caveat": "",
       "id": "spvXj9tnWAQ",
-      "seq": "369"
+      "seq": "378"
     },
     {
       "id": "WEB_INSPECT_RUN_LOGS",
@@ -8975,7 +9252,7 @@
       ],
       "note": "Read the log overview and format. Trace a result back to its dataset, configuration, model, and per-sample output. Associate the run with the code revision before treating it as release evidence.",
       "caveat": "",
-      "seq": "370"
+      "seq": "379"
     },
     {
       "stage": "S7",
@@ -8998,7 +9275,7 @@
       "note": "Defense-in-depth against untrusted tool outputs, exfiltration & jailbreaks.",
       "caveat": "",
       "id": "B451_svGRZtwuUs4",
-      "seq": "371"
+      "seq": "380"
     },
     {
       "stage": "S7",
@@ -9021,7 +9298,7 @@
       "note": "Agent-computer interfaces (ACI) & tool UX design.",
       "caveat": "",
       "id": "B452_kx6314HoVPI",
-      "seq": "372"
+      "seq": "381"
     },
     {
       "stage": "S7",
@@ -9044,7 +9321,7 @@
       "note": "Confidence-gated initiative & user interruption budgets.",
       "caveat": "",
       "id": "B453_qGPH0rxoBwE",
-      "seq": "373"
+      "seq": "382"
     },
     {
       "stage": "S8",
@@ -9075,7 +9352,7 @@
       "note": "Follow the instructor’s export and inference notebook. Use the official parity example to compare the same inputs through PyTorch and ONNX Runtime CPU before changing precision.",
       "caveat": "",
       "id": "cZtXdMao7Ic",
-      "seq": "374"
+      "seq": "383"
     },
     {
       "stage": "S8",
@@ -9098,7 +9375,7 @@
       "note": "Understand quantization scales, zero points, and PTQ versus QAT before the ONNX Runtime comparison.",
       "caveat": "",
       "id": "B470_0VdNflU08yA",
-      "seq": "375"
+      "seq": "384"
     },
     {
       "id": "WEB_ONNX_INT8_PARITY",
@@ -9121,7 +9398,7 @@
       ],
       "note": "Read the dynamic and static quantization examples and the accuracy-debugging section. Check the same held-out inputs against the unquantized CPU baseline. Measure the task metric and latency separately.",
       "caveat": "",
-      "seq": "376"
+      "seq": "385"
     },
     {
       "stage": "S8",
@@ -9152,7 +9429,7 @@
       "note": "Follow the service configuration, build, and start steps. Check the current Render free-instance setup. The same FastAPI service can be tested locally with the course’s Docker workflow.",
       "caveat": "",
       "id": "B489_tLd5GsixfU4",
-      "seq": "377"
+      "seq": "386"
     },
     {
       "stage": "S8",
@@ -9175,7 +9452,7 @@
       "note": "Roofline memory-bandwidth vs compute bounds, TTFT vs TPOT.",
       "caveat": "",
       "id": "B475_hMs8VNRy5Ys",
-      "seq": "378"
+      "seq": "387"
     },
     {
       "stage": "S8",
@@ -9198,7 +9475,7 @@
       "note": "From vLLM's author: eliminating KV-cache fragmentation via virtual paging.",
       "caveat": "",
       "id": "B477_5ZlavKF_98U",
-      "seq": "379",
+      "seq": "388",
       "handoff": "vLLM’s CUDA setup targets Linux. On Windows, follow the lecture as a walkthrough or use a supported Linux runtime."
     },
     {
@@ -9222,7 +9499,7 @@
       "note": "Connect reliability targets to measurable indicators before the instrumentation and load-testing lessons.",
       "caveat": "",
       "id": "U53wC2A75Is",
-      "seq": "380"
+      "seq": "389"
     },
     {
       "stage": "S8",
@@ -9245,7 +9522,7 @@
       "note": "Instrument FastAPI traces, spans & attributes cleanly.",
       "caveat": "",
       "id": "B485_m28TTogdcbk",
-      "seq": "381"
+      "seq": "390"
     },
     {
       "stage": "S8",
@@ -9268,7 +9545,7 @@
       "note": "OpenTelemetry GenAI spans, trace-to-evals flywheels & experiment comparisons.",
       "caveat": "",
       "id": "B486_JsCCrBF7F1g",
-      "seq": "382"
+      "seq": "391"
     },
     {
       "stage": "S8",
@@ -9291,31 +9568,35 @@
       "note": "Simulate concurrency curves & plot local/Kaggle TTFT/TPOT.",
       "caveat": "NEVER run Locust against Leapcell Hobby or Render Free URLs — local Docker / Kaggle only!",
       "id": "B481_G03B4ZM93bs",
-      "seq": "383",
+      "seq": "392",
       "cue": "Run the load test against a local server."
     },
     {
-      "id": "WEB_LORA_ADAPTERS",
       "stage": "S8",
-      "kind": "reading",
+      "kind": "course",
       "track": "core",
-      "course": "vLLM contributors",
-      "creator": "vLLM contributors",
-      "video_id": null,
-      "url": "https://docs.vllm.ai/en/latest/features/lora/",
-      "title": "Serving one base model with several LoRA adapters",
+      "course": "LoRA adapter serving",
+      "creator": "Edward Hu (LoRA co-author)",
+      "video_id": "DhRoTONcyZE",
+      "url": "https://www.youtube.com/watch?v=DhRoTONcyZE",
+      "title": "LoRA adapters and why several can share one base model",
       "lang": "EN",
-      "duration_sec": 540,
-      "duration_label": "~9m 00s read",
+      "duration_sec": 448,
+      "duration_label": "7m 28s",
       "links": [
         {
-          "label": "Read (~9m 00s)",
+          "label": "Watch Video (7m 28s)",
+          "url": "https://www.youtube.com/watch?v=DhRoTONcyZE"
+        },
+        {
+          "label": "Serving an adapter per request with vLLM",
           "url": "https://docs.vllm.ai/en/latest/features/lora/"
         }
       ],
-      "note": "Read the overview and per-request adapter example. Identify the base model, adapter weights, and route for each request before the LoRAX lecture.",
+      "note": "Follow what stays frozen, what the adapter learns, and how separate adapters can share a base model at inference time. The optional vLLM example shows how a request selects an adapter.",
       "caveat": "",
-      "seq": "384"
+      "id": "DhRoTONcyZE",
+      "seq": "393"
     },
     {
       "stage": "S8",
@@ -9338,7 +9619,7 @@
       "note": "After the adapter primer, follow how requests for several adapters share a base model, GPU memory, and batches.",
       "caveat": "",
       "id": "i6zVvfvIFpc",
-      "seq": "385"
+      "seq": "394"
     },
     {
       "stage": "S8",
@@ -9361,7 +9642,7 @@
       "note": "Hardware targets, calibration sets & quality-vs-VRAM Pareto choices.",
       "caveat": "",
       "id": "B472_mNE_d-C82lI",
-      "seq": "386"
+      "seq": "395"
     },
     {
       "stage": "S8",
@@ -9384,7 +9665,7 @@
       "note": "K-quants, block quantization & llama.cpp binary weight layouts.",
       "caveat": "",
       "id": "B473_vW30o4U9BFE",
-      "seq": "387"
+      "seq": "396"
     },
     {
       "stage": "S8",
@@ -9407,7 +9688,7 @@
       "note": "Exact distribution-preserving draft-verify speedup.",
       "caveat": "",
       "id": "B476_l8gWQlrVOKQ",
-      "seq": "388"
+      "seq": "397"
     },
     {
       "stage": "S8",
@@ -9430,7 +9711,7 @@
       "note": "Separating compute-bound prefill from bandwidth-bound decode clusters.",
       "caveat": "",
       "id": "B478_FPr37jCOvrA",
-      "seq": "389"
+      "seq": "398"
     },
     {
       "stage": "S8",
@@ -9453,7 +9734,7 @@
       "note": "Prefix radix trees & compressed FSM constrained decoding.",
       "caveat": "",
       "id": "B479_XQylGyG7yp8",
-      "seq": "390"
+      "seq": "399"
     },
     {
       "id": "WEB_PGVECTOR_HYBRID",
@@ -9476,7 +9757,7 @@
       ],
       "note": "Follow the schema, index, and hybrid query examples. Identify the HNSW vector index, the tsvector full-text index, and the ranking fusion. The SQL can run in a local PostgreSQL instance with pgvector.",
       "caveat": "",
-      "seq": "391"
+      "seq": "400"
     },
     {
       "stage": "S8",
@@ -9499,7 +9780,7 @@
       "note": "Understand approximate cache hits, then consider which misses and wrong hits need evaluation before raising the cache threshold.",
       "caveat": "",
       "id": "AtVTT_s8AGc",
-      "seq": "392"
+      "seq": "401"
     },
     {
       "id": "WEB_SEMANTIC_CACHE_CHECKS",
@@ -9522,7 +9803,7 @@
       ],
       "note": "Use the telemetry example to distinguish cache hits from correct hits. Compare paraphrases with pairs whose meaning reverses, such as whether a policy permits or forbids an action. Treat a cached answer reused for the opposite intent as a false hit.",
       "caveat": "",
-      "seq": "393"
+      "seq": "402"
     },
     {
       "stage": "S8",
@@ -9545,7 +9826,7 @@
       "note": "Detecting covariate, prediction & embedding drift in production.",
       "caveat": "",
       "id": "B487_cgc3dSEAel0",
-      "seq": "394"
+      "seq": "403"
     },
     {
       "stage": "S8",
@@ -9568,7 +9849,7 @@
       "note": "Full zero-cost local OTel + metrics + logs + traces stack.",
       "caveat": "",
       "id": "B488_WeWgBQVxLus",
-      "seq": "395"
+      "seq": "404"
     },
     {
       "id": "WEB_INCIDENT_RESPONSE",
@@ -9591,7 +9872,7 @@
       ],
       "note": "Focus on detection, mitigation, communication, and the follow-up. Connect the response to the traces, metrics, and alerts in the preceding lessons.",
       "caveat": "",
-      "seq": "396"
+      "seq": "405"
     },
     {
       "stage": "S8",
@@ -9614,7 +9895,7 @@
       "note": "Data distributions, feature stores, continual learning & monitoring tradeoffs.",
       "caveat": "",
       "id": "B491_c_AUuTuPA5k",
-      "seq": "397"
+      "seq": "406"
     },
     {
       "stage": "S8",
@@ -9637,7 +9918,7 @@
       "note": "Candidate generation architecture powering search, ads & recommendations.",
       "caveat": "",
       "id": "B492_o-pZk5R0TZg",
-      "seq": "398"
+      "seq": "407"
     },
     {
       "stage": "S8",
@@ -9660,7 +9941,7 @@
       "note": "Sharded indexes, hot/cold storage, cache & latency SLAs.",
       "caveat": "",
       "id": "B493_NQZqET-jjws",
-      "seq": "399"
+      "seq": "408"
     },
     {
       "stage": "S8",
@@ -9683,7 +9964,7 @@
       "note": "Candidate generation -> scoring -> ranking -> online/offline metrics under time pressure.",
       "caveat": "",
       "id": "B494_xvmSiU8sGxA",
-      "seq": "400"
+      "seq": "409"
     },
     {
       "stage": "S9",
@@ -9706,7 +9987,7 @@
       "note": "Gilbert Strang roadmap.",
       "caveat": "",
       "id": "B163_YeyrH-Oc2p4",
-      "seq": "401"
+      "seq": "410"
     },
     {
       "stage": "S9",
@@ -9729,7 +10010,7 @@
       "note": "Row picture vs Column picture of Ax = b.",
       "caveat": "",
       "id": "B164_J7DzL2_Na80",
-      "seq": "402"
+      "seq": "411"
     },
     {
       "stage": "S9",
@@ -9752,7 +10033,7 @@
       "note": "Gaussian elimination as matrix factorization.",
       "caveat": "",
       "id": "B165_QVKj3LADCnA",
-      "seq": "403"
+      "seq": "412"
     },
     {
       "stage": "S9",
@@ -9775,7 +10056,7 @@
       "note": "4 ways to multiply AB and Gauss-Jordan inverses.",
       "caveat": "",
       "id": "B166_FX4C-JpTFgY",
-      "seq": "404"
+      "seq": "413"
     },
     {
       "stage": "S9",
@@ -9798,7 +10079,7 @@
       "note": "Numerical linear system solving without inverting A.",
       "caveat": "",
       "id": "B167_MsIvs_6vC38",
-      "seq": "405"
+      "seq": "414"
     },
     {
       "stage": "S9",
@@ -9821,7 +10102,7 @@
       "note": "Vector spaces and subspaces.",
       "caveat": "",
       "id": "B168_JibVXBElKL0",
-      "seq": "406"
+      "seq": "415"
     },
     {
       "stage": "S9",
@@ -9844,7 +10125,7 @@
       "note": "What all linear combinations Ax can reach.",
       "caveat": "",
       "id": "B169_8o5Cmfpeo6g",
-      "seq": "407"
+      "seq": "416"
     },
     {
       "stage": "S9",
@@ -9867,7 +10148,7 @@
       "note": "Rank and nullspace basis.",
       "caveat": "",
       "id": "B170_VqP2tREMvt0",
-      "seq": "408"
+      "seq": "417"
     },
     {
       "stage": "S9",
@@ -9890,7 +10171,7 @@
       "note": "Complete solution sets when solvable.",
       "caveat": "",
       "id": "B171_9Q1q7s1jTzU",
-      "seq": "409"
+      "seq": "418"
     },
     {
       "stage": "S9",
@@ -9913,7 +10194,7 @@
       "note": "Linear independence and spanning.",
       "caveat": "",
       "id": "B172_yjBerM5jWsc",
-      "seq": "410"
+      "seq": "419"
     },
     {
       "stage": "S9",
@@ -9936,7 +10217,7 @@
       "note": "Heart of 18.06: Row, Column, Null, Left Nullspace.",
       "caveat": "",
       "id": "B173_nHlE7EgJFds",
-      "seq": "411"
+      "seq": "420"
     },
     {
       "stage": "S9",
@@ -9959,7 +10240,7 @@
       "note": "Rank-1 outer products (basis of LoRA AB!) and graph matrices.",
       "caveat": "",
       "id": "B174_2IdtqGM6KWU",
-      "seq": "412"
+      "seq": "421"
     },
     {
       "stage": "S9",
@@ -9982,7 +10263,7 @@
       "note": "Kirchhoff / graph Laplacian structure.",
       "caveat": "",
       "id": "B175_6-wh6yvk6uc",
-      "seq": "413"
+      "seq": "422"
     },
     {
       "stage": "S9",
@@ -10005,7 +10286,7 @@
       "note": "Fundamental theorem orthogonality.",
       "caveat": "",
       "id": "B176_YzZUIYRCE38",
-      "seq": "414"
+      "seq": "423"
     },
     {
       "stage": "S9",
@@ -10028,7 +10309,7 @@
       "note": "Projection matrices P = A(A^TA)^(-1)A^T.",
       "caveat": "",
       "id": "B177_Y_Ac6KiQ1t0",
-      "seq": "415"
+      "seq": "424"
     },
     {
       "stage": "S9",
@@ -10051,7 +10332,7 @@
       "note": "Normal equations A^TA x_hat = A^Tb behind OLS!",
       "caveat": "",
       "id": "B178_osh80YCg_GM",
-      "seq": "416"
+      "seq": "425"
     },
     {
       "stage": "S9",
@@ -10074,7 +10355,7 @@
       "note": "Orthonormal bases Q & A = QR numerical stability.",
       "caveat": "",
       "id": "B179_0MtwqhIwdrI",
-      "seq": "417"
+      "seq": "426"
     },
     {
       "stage": "S9",
@@ -10097,7 +10378,7 @@
       "note": "Multilinear determinant laws.",
       "caveat": "",
       "id": "B180_srxexLishgY",
-      "seq": "418"
+      "seq": "427"
     },
     {
       "stage": "S9",
@@ -10120,7 +10401,7 @@
       "note": "Pivot product, big formula, cofactors.",
       "caveat": "",
       "id": "B181_23LLB9mNJvc",
-      "seq": "419"
+      "seq": "428"
     },
     {
       "stage": "S9",
@@ -10143,7 +10424,7 @@
       "note": "Geometric Jacobian volume scaling.",
       "caveat": "",
       "id": "B182_QNpj-gOXW9M",
-      "seq": "420"
+      "seq": "429"
     },
     {
       "stage": "S9",
@@ -10166,7 +10447,7 @@
       "note": "Ax = lambda x characteristic equation.",
       "caveat": "",
       "id": "B183_cdZnhQjJu4I",
-      "seq": "421"
+      "seq": "430"
     },
     {
       "stage": "S9",
@@ -10189,7 +10470,7 @@
       "note": "S Lambda S^(-1) and Markov steady states.",
       "caveat": "",
       "id": "B184_13r9QY6cmjc",
-      "seq": "422"
+      "seq": "431"
     },
     {
       "stage": "S9",
@@ -10212,7 +10493,7 @@
       "note": "Connect a derivative equation to a family of solutions before Strang introduces matrix exponentials.",
       "caveat": "",
       "id": "p_di4Zn4wz4",
-      "seq": "423"
+      "seq": "432"
     },
     {
       "stage": "S9",
@@ -10235,7 +10516,7 @@
       "note": "Follow the rules for the imaginary unit and multiplication before Strang discusses complex matrices.",
       "caveat": "",
       "id": "cWn6g8Qqvs4",
-      "seq": "424"
+      "seq": "433"
     },
     {
       "stage": "S9",
@@ -10258,7 +10539,7 @@
       "note": "Matrix exponentials and dynamical stability.",
       "caveat": "",
       "id": "B185_IZqwi0wJovM",
-      "seq": "425"
+      "seq": "434"
     },
     {
       "stage": "S9",
@@ -10281,7 +10562,7 @@
       "note": "Stochastic transition matrices & orthonormal basis expansion.",
       "caveat": "",
       "id": "B186_lGGDIGizcQ0",
-      "seq": "426"
+      "seq": "435"
     },
     {
       "stage": "S9",
@@ -10304,7 +10585,7 @@
       "note": "Q Lambda Q^T covariance & Hessian convexity!",
       "caveat": "",
       "id": "B187_UCc9q_cAhho",
-      "seq": "427"
+      "seq": "436"
     },
     {
       "stage": "S9",
@@ -10327,7 +10608,7 @@
       "note": "Hermitian/unitary matrices and FFT.",
       "caveat": "",
       "id": "B188_M0Sa8fLOajA",
-      "seq": "428"
+      "seq": "437"
     },
     {
       "stage": "S9",
@@ -10350,7 +10631,7 @@
       "note": "Connecting x^T A x > 0 directly to convex ML optimization!",
       "caveat": "",
       "id": "B189_vF7eyJ2g3kU",
-      "seq": "429"
+      "seq": "438"
     },
     {
       "stage": "S9",
@@ -10373,7 +10654,7 @@
       "note": "Same transformation across bases.",
       "caveat": "",
       "id": "B190_TSdXJw83kyA",
-      "seq": "430"
+      "seq": "439"
     },
     {
       "stage": "S9",
@@ -10396,7 +10677,7 @@
       "note": "U Sigma V^T: PCA, pseudoinverse, low-rank matrix factorization.",
       "caveat": "",
       "id": "B191_TX_vooSnhm8",
-      "seq": "431"
+      "seq": "440"
     },
     {
       "stage": "S9",
@@ -10419,7 +10700,7 @@
       "note": "SVD as optimal change-of-basis coordinates.",
       "caveat": "",
       "id": "B192_Ts3o2I8_Mxc",
-      "seq": "432"
+      "seq": "441"
     },
     {
       "stage": "S9",
@@ -10442,7 +10723,7 @@
       "note": "JPEG/wavelets and low-rank approximations.",
       "caveat": "",
       "id": "B193_0h43aV4aH7I",
-      "seq": "433"
+      "seq": "442"
     },
     {
       "stage": "S9",
@@ -10465,7 +10746,7 @@
       "note": "Moore-Penrose pseudoinverse A^+ for over/under-determined ML.",
       "caveat": "",
       "id": "B194_Go2aLo7ZOlU",
-      "seq": "434"
+      "seq": "443"
     },
     {
       "stage": "S9",
@@ -10488,7 +10769,7 @@
       "note": "Big-picture linear algebra synthesis.",
       "caveat": "",
       "id": "B195_RWvi4Vx4CDc",
-      "seq": "435"
+      "seq": "444"
     },
     {
       "stage": "S9",
@@ -10511,7 +10792,7 @@
       "note": "Sample spaces, symmetry, multiplication rule, combinations.",
       "caveat": "",
       "id": "B196_KbB0FjPg0mw",
-      "seq": "436"
+      "seq": "445"
     },
     {
       "stage": "S9",
@@ -10534,7 +10815,7 @@
       "note": "Combinatorial intuition and Kolmogorov axioms.",
       "caveat": "",
       "id": "B197_FJd_1H3rZGg",
-      "seq": "437"
+      "seq": "446"
     },
     {
       "stage": "S9",
@@ -10557,7 +10838,7 @@
       "note": "Hash collision intuition & inclusion-exclusion.",
       "caveat": "",
       "id": "B198_LZ5Wergp_PA",
-      "seq": "438"
+      "seq": "447"
     },
     {
       "stage": "S9",
@@ -10580,7 +10861,7 @@
       "note": "Updating probabilities, chain rule, Bayes.",
       "caveat": "",
       "id": "B199_P7NE4WF8j-Q",
-      "seq": "439"
+      "seq": "448"
     },
     {
       "stage": "S9",
@@ -10603,7 +10884,7 @@
       "note": "LOTP and independence traps.",
       "caveat": "",
       "id": "B200_JzDvVgNDxo8",
-      "seq": "440"
+      "seq": "449"
     },
     {
       "stage": "S9",
@@ -10626,7 +10907,7 @@
       "note": "Confounding in observational & benchmark evaluation slices!",
       "caveat": "",
       "id": "B201_fDcjhAKuhqQ",
-      "seq": "441"
+      "seq": "450"
     },
     {
       "stage": "S9",
@@ -10649,7 +10930,7 @@
       "note": "Difference equations and Bernoulli/Binomial RVs.",
       "caveat": "",
       "id": "B202_PNrqCdslGi4",
-      "seq": "442"
+      "seq": "451"
     },
     {
       "stage": "S9",
@@ -10672,7 +10953,7 @@
       "note": "PMFs, Binomial vs Hypergeometric.",
       "caveat": "",
       "id": "B203_k2BB0p8byGA",
-      "seq": "443"
+      "seq": "452"
     },
     {
       "stage": "S9",
@@ -10695,7 +10976,7 @@
       "note": "Linearity of expectation without independence!",
       "caveat": "",
       "id": "B204_LX2q356N2rU",
-      "seq": "444"
+      "seq": "453"
     },
     {
       "stage": "S9",
@@ -10718,7 +10999,7 @@
       "note": "Negative Binomial, St. Petersburg paradox, Poisson intuition.",
       "caveat": "",
       "id": "B205_P1fSFvhPf7Q",
-      "seq": "445"
+      "seq": "454"
     },
     {
       "stage": "S9",
@@ -10741,7 +11022,7 @@
       "note": "Rare-event count modeling (arrivals, faults, API bursts).",
       "caveat": "",
       "id": "B206_TD1N4hxqMzY",
-      "seq": "446"
+      "seq": "455"
     },
     {
       "stage": "S9",
@@ -10764,7 +11045,7 @@
       "note": "PDFs, CDFs, and Universality of the Uniform.",
       "caveat": "",
       "id": "B207_Tci---bVs60",
-      "seq": "447"
+      "seq": "456"
     },
     {
       "stage": "S9",
@@ -10787,7 +11068,7 @@
       "note": "Z-scores, 68-95-99.7 rule, symmetry.",
       "caveat": "",
       "id": "B208_72QjzHnYvL0",
-      "seq": "448"
+      "seq": "457"
     },
     {
       "stage": "S9",
@@ -10810,7 +11091,7 @@
       "note": "Law of the Unconscious Statistician, Variance.",
       "caveat": "",
       "id": "B209_9vp1Ll2NpRw",
-      "seq": "449"
+      "seq": "458"
     },
     {
       "stage": "S9",
@@ -10833,7 +11114,7 @@
       "note": "Midterm synthesis.",
       "caveat": "",
       "id": "B210_yFRZf81sB5k",
-      "seq": "450"
+      "seq": "459"
     },
     {
       "stage": "S9",
@@ -10856,7 +11137,7 @@
       "note": "Memoryless waiting times.",
       "caveat": "",
       "id": "B211_bM6nFDjvEns",
-      "seq": "451"
+      "seq": "460"
     },
     {
       "stage": "S9",
@@ -10879,7 +11160,7 @@
       "note": "Uniqueness & sums of independent RVs.",
       "caveat": "",
       "id": "B212_N8O6zd6vTZ8",
-      "seq": "452"
+      "seq": "461"
     },
     {
       "stage": "S9",
@@ -10902,7 +11183,7 @@
       "note": "Poisson/Normal MGF proofs.",
       "caveat": "",
       "id": "B213_tVDdx6xUOcs",
-      "seq": "453"
+      "seq": "462"
     },
     {
       "stage": "S9",
@@ -10925,7 +11206,7 @@
       "note": "Joint models P(X,Y) vs conditionals P(Y|X).",
       "caveat": "",
       "id": "B214_J70dP_AECzQ",
-      "seq": "454"
+      "seq": "463"
     },
     {
       "stage": "S9",
@@ -10948,7 +11229,7 @@
       "note": "Multiclass softmax outcome distribution + heavy tails.",
       "caveat": "",
       "id": "B215_xiVWNkQUqKk",
-      "seq": "455"
+      "seq": "464"
     },
     {
       "stage": "S9",
@@ -10971,7 +11252,7 @@
       "note": "Linear dependence & variance of sums.",
       "caveat": "",
       "id": "B216_IujCYxtpszU",
-      "seq": "456"
+      "seq": "465"
     },
     {
       "stage": "S9",
@@ -10994,7 +11275,7 @@
       "note": "Change of variables & Jacobians (normalizing flows/GAN/VAE foundation).",
       "caveat": "",
       "id": "B217_yXwPUAIvFyg",
-      "seq": "457"
+      "seq": "466"
     },
     {
       "stage": "S9",
@@ -11017,7 +11298,7 @@
       "note": "Conjugate priors over probabilities & Bayesian A/B calibration.",
       "caveat": "",
       "id": "B218_UZjlBQbV1KU",
-      "seq": "458"
+      "seq": "467"
     },
     {
       "stage": "S9",
@@ -11040,7 +11321,7 @@
       "note": "Wait times for k arrivals.",
       "caveat": "",
       "id": "B219_Qjeswpm0cWY",
-      "seq": "459"
+      "seq": "468"
     },
     {
       "stage": "S9",
@@ -11063,7 +11344,7 @@
       "note": "Min/max distributions & E(Y|X) as an RV.",
       "caveat": "",
       "id": "B220_2LR5JYbhyjg",
-      "seq": "460"
+      "seq": "469"
     },
     {
       "stage": "S9",
@@ -11086,7 +11367,7 @@
       "note": "Adam's Law (Law of Iterated Expectation).",
       "caveat": "",
       "id": "B221_PgawcWisb0I",
-      "seq": "461"
+      "seq": "470"
     },
     {
       "stage": "S9",
@@ -11109,7 +11390,7 @@
       "note": "Law of Total Variance & MMSE projection.",
       "caveat": "",
       "id": "B222_gjBvCiRt8QA",
-      "seq": "462"
+      "seq": "471"
     },
     {
       "stage": "S9",
@@ -11132,7 +11413,7 @@
       "note": "Jensen's inequality explaining ELBO, KL>=0, and log-loss convexity!",
       "caveat": "",
       "id": "B223_UtXK_EQ3Pow",
-      "seq": "463"
+      "seq": "472"
     },
     {
       "stage": "S9",
@@ -11155,7 +11436,7 @@
       "note": "Asymptotic convergence behind sample evaluation & CIs.",
       "caveat": "",
       "id": "B224_OprNqnHsVIA",
-      "seq": "464"
+      "seq": "473"
     },
     {
       "stage": "S9",
@@ -11178,7 +11459,7 @@
       "note": "MVN covariance geometry & Gaussian discriminant models.",
       "caveat": "",
       "id": "B225_MF-XSJOsGqw",
-      "seq": "465"
+      "seq": "474"
     },
     {
       "stage": "S9",
@@ -11201,7 +11482,7 @@
       "note": "Transitions & MDPs.",
       "caveat": "",
       "id": "B226_8AJPs3gvNlY",
-      "seq": "466"
+      "seq": "475"
     },
     {
       "stage": "S9",
@@ -11224,7 +11505,7 @@
       "note": "Stationary distributions.",
       "caveat": "",
       "id": "B227_aBGOyZv2pZE",
-      "seq": "467"
+      "seq": "476"
     },
     {
       "stage": "S9",
@@ -11247,7 +11528,7 @@
       "note": "PageRank / MCMC / Random Walks.",
       "caveat": "",
       "id": "B228_Q-pCzTpwPBU",
-      "seq": "468"
+      "seq": "477"
     },
     {
       "stage": "S9",
@@ -11270,7 +11551,7 @@
       "note": "Course synthesis.",
       "caveat": "",
       "id": "B229_ChS3K2O-h7o",
-      "seq": "469"
+      "seq": "478"
     },
     {
       "stage": "S9",
@@ -11293,7 +11574,7 @@
       "note": "Thinking probabilistically under uncertainty.",
       "caveat": "",
       "id": "B230_dzFf3r1yph8",
-      "seq": "470"
+      "seq": "479"
     },
     {
       "stage": "S9",
@@ -11316,7 +11597,7 @@
       "note": "Andrew Ng CS229 framework.",
       "caveat": "",
       "id": "B291_jGwO_UgTS7I",
-      "seq": "471"
+      "seq": "480"
     },
     {
       "stage": "S9",
@@ -11339,7 +11620,7 @@
       "note": "Normal equations matrix calculus.",
       "caveat": "",
       "id": "B292_4b4MUYve_U8",
-      "seq": "472"
+      "seq": "481"
     },
     {
       "stage": "S9",
@@ -11362,7 +11643,7 @@
       "note": "Probabilistic interpretation, Newton's method.",
       "caveat": "",
       "id": "B293_het9HFqo1TQ",
-      "seq": "473"
+      "seq": "482"
     },
     {
       "stage": "S9",
@@ -11385,7 +11666,7 @@
       "note": "Exponential family & canonical link derivations!",
       "caveat": "",
       "id": "B294_iZTeva0WSTQ",
-      "seq": "474"
+      "seq": "483"
     },
     {
       "stage": "S9",
@@ -11408,7 +11689,7 @@
       "note": "Generative vs discriminative classifiers & Laplace smoothing.",
       "caveat": "",
       "id": "B295_nt63k3bfXS0",
-      "seq": "475"
+      "seq": "484"
     },
     {
       "stage": "S9",
@@ -11431,7 +11712,7 @@
       "note": "Margins, Lagrange duality, KKT.",
       "caveat": "",
       "id": "B296_lDwow4aOrtg",
-      "seq": "476"
+      "seq": "485"
     },
     {
       "stage": "S9",
@@ -11454,7 +11735,7 @@
       "note": "Mercer's theorem, kernel trick, L1 soft-margin SVM.",
       "caveat": "",
       "id": "B297_8NYoQiRANpg",
-      "seq": "477"
+      "seq": "486"
     },
     {
       "stage": "S9",
@@ -11477,7 +11758,7 @@
       "note": "ERM, structural risk minimization, model selection.",
       "caveat": "",
       "id": "B298_rjbkWSTjHzM",
-      "seq": "478"
+      "seq": "487"
     },
     {
       "stage": "S9",
@@ -11500,7 +11781,7 @@
       "note": "VC dimension, sample complexity, bias-variance theory.",
       "caveat": "",
       "id": "B299_iVOxMcumR4A",
-      "seq": "479"
+      "seq": "488"
     },
     {
       "stage": "S9",
@@ -11523,7 +11804,7 @@
       "note": "Information gain, bagging, boosting.",
       "caveat": "",
       "id": "B300_wr9gUr-eWdA",
-      "seq": "480"
+      "seq": "489"
     },
     {
       "stage": "S9",
@@ -11546,7 +11827,7 @@
       "note": "Multi-layer representations.",
       "caveat": "",
       "id": "B301_MfIjxPh6Pys",
-      "seq": "481"
+      "seq": "490"
     },
     {
       "stage": "S9",
@@ -11569,7 +11850,7 @@
       "note": "Backprop, initialization, normalization.",
       "caveat": "",
       "id": "B302_zUazLXZZA2U",
-      "seq": "482"
+      "seq": "491"
     },
     {
       "stage": "S9",
@@ -11592,7 +11873,7 @@
       "note": "Learning curves, ablation & error analysis discipline.",
       "caveat": "",
       "id": "B303_ORrStCArmP4",
-      "seq": "483"
+      "seq": "492"
     },
     {
       "stage": "S9",
@@ -11615,7 +11896,7 @@
       "note": "Jensen's inequality, GMMs, latent variables.",
       "caveat": "",
       "id": "B304_rVfZHWTwXSA",
-      "seq": "484"
+      "seq": "493"
     },
     {
       "stage": "S9",
@@ -11638,7 +11919,7 @@
       "note": "High-dimensional Gaussian latent structure.",
       "caveat": "",
       "id": "B305_tw6cmL5STuY",
-      "seq": "485"
+      "seq": "494"
     },
     {
       "stage": "S9",
@@ -11661,7 +11942,7 @@
       "note": "Maximum variance projection & source separation.",
       "caveat": "",
       "id": "B306_dyb_cFywuik",
-      "seq": "486"
+      "seq": "495"
     },
     {
       "stage": "S9",
@@ -11684,7 +11965,7 @@
       "note": "Mechanistic probing & failure debugging inside deep nets.",
       "caveat": "",
       "id": "B365_lg1-M8hEX50",
-      "seq": "487"
+      "seq": "496"
     },
     {
       "stage": "S9",
@@ -11707,7 +11988,7 @@
       "note": "Attribution graphs, circuit tracing & safety probing inside frontier LLMs.",
       "caveat": "",
       "id": "B366_fGKNUvivvnc",
-      "seq": "488"
+      "seq": "497"
     },
     {
       "stage": "S9",
@@ -11730,7 +12011,7 @@
       "note": "Implement RoPE, GQA, RMSNorm, SwiGLU & KV-cache from scratch.",
       "caveat": "",
       "id": "B382_oM4VmoabDAI",
-      "seq": "489"
+      "seq": "498"
     },
     {
       "stage": "S9",
@@ -11753,7 +12034,7 @@
       "note": "Sparse Mixture-of-Experts routing & KV rolling buffer.",
       "caveat": "",
       "id": "B383_UiX8K-xBUpE",
-      "seq": "490"
+      "seq": "499"
     },
     {
       "stage": "S9",
@@ -11776,7 +12057,7 @@
       "note": "Contrastive InfoNCE vision-language pretraining.",
       "caveat": "",
       "id": "B385_L3BTG8ETY_Y",
-      "seq": "491"
+      "seq": "500"
     },
     {
       "stage": "S9",
@@ -11799,7 +12080,7 @@
       "note": "SigLIP + Linear Projector + Gemma KV-cache built from scratch!",
       "caveat": "",
       "id": "B386_vAmKB7iPkWw",
-      "seq": "492"
+      "seq": "501"
     },
     {
       "stage": "S9",
@@ -11826,7 +12107,7 @@
       "note": "Mechanics, efficiency & system framing of language modeling.",
       "caveat": "",
       "id": "B401_SQ3fZ1sAqXI",
-      "seq": "493"
+      "seq": "502"
     },
     {
       "stage": "S9",
@@ -11849,7 +12130,7 @@
       "note": "Memory footprints, activation checkpointing, FLOPs math.",
       "caveat": "",
       "id": "B402_msHyYioAyNE",
-      "seq": "494"
+      "seq": "503"
     },
     {
       "stage": "S9",
@@ -11872,7 +12153,7 @@
       "note": "RoPE, RMSNorm, SwiGLU, GQA scaling choices.",
       "caveat": "",
       "id": "B403_ptFiH_bHnJw",
-      "seq": "495"
+      "seq": "504"
     },
     {
       "stage": "S9",
@@ -11895,7 +12176,7 @@
       "note": "Routing, load balancing & sparse compute efficiency.",
       "caveat": "",
       "id": "B404_LPv1KfUXLCo",
-      "seq": "496"
+      "seq": "505"
     },
     {
       "stage": "S9",
@@ -11918,7 +12199,7 @@
       "note": "Streaming multiprocessors, arithmetic intensity, memory bandwidth bounds.",
       "caveat": "",
       "id": "B405_6OBtO9niT00",
-      "seq": "497"
+      "seq": "506"
     },
     {
       "stage": "S9",
@@ -11941,7 +12222,7 @@
       "note": "Kernel fusion & hardware-aware GPU benchmarking.",
       "caveat": "",
       "id": "B406_E8Mju53VB00",
-      "seq": "498"
+      "seq": "507"
     },
     {
       "stage": "S9",
@@ -11964,7 +12245,7 @@
       "note": "Data, Tensor, Pipeline parallelism & collectives.",
       "caveat": "",
       "id": "B407_l1RJcDjzK8M",
-      "seq": "499"
+      "seq": "508"
     },
     {
       "stage": "S9",
@@ -11987,7 +12268,7 @@
       "note": "ZeRO, FSDP, communication overlap.",
       "caveat": "",
       "id": "B408_LHpr5ytssLo",
-      "seq": "500"
+      "seq": "509"
     },
     {
       "stage": "S9",
@@ -12010,7 +12291,7 @@
       "note": "Chinchilla compute-optimal frontiers.",
       "caveat": "",
       "id": "B409_6Q-ESEmDf4Q",
-      "seq": "501"
+      "seq": "510"
     },
     {
       "stage": "S9",
@@ -12033,7 +12314,7 @@
       "note": "Prefill vs decode bottlenecks, KV-cache & throughput curves.",
       "caveat": "",
       "id": "B410_fcgPYo3OtV0",
-      "seq": "502"
+      "seq": "511"
     },
     {
       "stage": "S9",
@@ -12056,7 +12337,7 @@
       "note": "Empirical power-law fits & extrapolations.",
       "caveat": "",
       "id": "B411_OSYuUqGBQxw",
-      "seq": "503"
+      "seq": "512"
     },
     {
       "stage": "S9",
@@ -12079,7 +12360,7 @@
       "note": "Benchmark validity, contamination, sensitivity & perplexity.",
       "caveat": "",
       "id": "B412_x-R5l2HsXqM",
-      "seq": "504"
+      "seq": "513"
     },
     {
       "stage": "S9",
@@ -12102,7 +12383,7 @@
       "note": "CommonCrawl filtering, extraction & corpus quality.",
       "caveat": "",
       "id": "B413_WePxmeXU1xg",
-      "seq": "505"
+      "seq": "514"
     },
     {
       "stage": "S9",
@@ -12125,7 +12406,7 @@
       "note": "MinHash/LSH deduplication & synthetic data filtering.",
       "caveat": "",
       "id": "B414_9Cd0THLS1t0",
-      "seq": "506"
+      "seq": "515"
     },
     {
       "stage": "S9",
@@ -12148,7 +12429,7 @@
       "note": "Alignment pipelines at frontier scale.",
       "caveat": "",
       "id": "B415_Dfu7vC9jo4w",
-      "seq": "507"
+      "seq": "516"
     },
     {
       "stage": "S9",
@@ -12171,7 +12452,7 @@
       "note": "2026 update: Multi-head Latent Attention (DeepSeek) & sub-quadratic variants.",
       "caveat": "",
       "id": "B416_cKSwj_qZ8Jg",
-      "seq": "508"
+      "seq": "517"
     },
     {
       "stage": "S9",
@@ -12194,7 +12475,7 @@
       "note": "torchrun, rank/world_size, DistributedSampler, gradient all-reduce.",
       "caveat": "",
       "id": "B367_toUSzwR0EV8",
-      "seq": "509"
+      "seq": "518"
     },
     {
       "stage": "S9",
@@ -12217,7 +12498,7 @@
       "note": "TorchDynamo graph capture, Inductor kernel fusion & PyTorch 2 execution optimization.",
       "caveat": "",
       "id": "B368_rew5CSUaIXg",
-      "seq": "510"
+      "seq": "519"
     },
     {
       "stage": "S9",
@@ -12240,7 +12521,7 @@
       "note": "PyTorch Profiler, CUDA sync discipline & finding HBM bottlenecks.",
       "caveat": "",
       "id": "B469_LuhJEEJQgUM",
-      "seq": "511",
+      "seq": "520",
       "handoff": "This profiling lesson uses a CUDA GPU. Follow the instructor’s trace if your environment has no CUDA device."
     },
     {
@@ -12264,7 +12545,7 @@
       "note": "SRAM vs HBM tiling, online softmax & custom GPU Triton kernels.",
       "caveat": "",
       "id": "B384_zy8ChVd_oTM",
-      "seq": "512"
+      "seq": "521"
     },
     {
       "stage": "S9",
@@ -12287,7 +12568,7 @@
       "note": "Hardware-aware model co-design & FlashAttention engineering lessons.",
       "caveat": "",
       "id": "B419_9EEm4iMAF5s",
-      "seq": "513"
+      "seq": "522"
     },
     {
       "stage": "S9",
@@ -12310,7 +12591,7 @@
       "note": "torch.compile, FlashAttention, mixed precision, DDP & HellaSwag eval.",
       "caveat": "",
       "id": "B376_l8pRSuU81PU",
-      "seq": "514"
+      "seq": "523"
     },
     {
       "stage": "S9",
@@ -12319,21 +12600,22 @@
       "course": "Interpretability, Distributed PyTorch & LoRA",
       "creator": "Umar Jamil",
       "video_id": "PXWYUTMt-AU",
-      "url": "https://www.youtube.com/watch?v=PXWYUTMt-AU",
-      "title": "LoRA: Low-Rank Adaptation Explained Visually + PyTorch Code From Scratch",
+      "url": "https://www.youtube.com/watch?v=PXWYUTMt-AU&t=538s",
+      "title": "LoRA math and PyTorch implementation (excerpt)",
       "lang": "EN",
-      "duration_sec": 1614,
-      "duration_label": "26m 54s",
+      "duration_sec": 1076,
+      "duration_label": "17m 56s",
       "links": [
         {
-          "label": "Watch Video (26m 54s)",
-          "url": "https://www.youtube.com/watch?v=PXWYUTMt-AU"
+          "label": "Watch Video (17m 56s)",
+          "url": "https://www.youtube.com/watch?v=PXWYUTMt-AU&t=538s"
         }
       ],
-      "note": "Rank r, alpha/r scaling, W + BA parameter-efficient adaptation.",
+      "note": "Build on the earlier adapter introduction. Follow rank, scaling, and how the trainable matrices update the frozen layer.",
       "caveat": "",
       "id": "B369_PXWYUTMt-AU",
-      "seq": "515"
+      "seq": "524",
+      "cue": "Start at 8:58 for the math and PyTorch implementation."
     },
     {
       "stage": "S9",
@@ -12356,7 +12638,7 @@
       "note": "Follow the model and training setup before Part 2.",
       "caveat": "",
       "id": "ACxyIp0M_UI",
-      "seq": "516"
+      "seq": "525"
     },
     {
       "stage": "S9",
@@ -12379,7 +12661,7 @@
       "note": "NF4 quantization + QLoRA fine-tuning workflow (Kaggle 2xT4 target).",
       "caveat": "",
       "id": "B388_RNORMID4qeI",
-      "seq": "517"
+      "seq": "526"
     },
     {
       "id": "WEB_SFT_ASSISTANT_LABELS",
@@ -12402,7 +12684,7 @@
       ],
       "note": "Read Train on assistant messages only. Inspect which labels receive loss, which labels are ignored as -100, and whether the chat template supports the assistant mask before using the option.",
       "caveat": "",
-      "seq": "518"
+      "seq": "527"
     },
     {
       "stage": "S9",
@@ -12425,7 +12707,7 @@
       "note": "Policy gradient, advantage/GAE, clipped PPO, reward & KL derivations.",
       "caveat": "",
       "id": "B389_qGyFrqc34yc",
-      "seq": "519"
+      "seq": "528"
     },
     {
       "stage": "S9",
@@ -12448,7 +12730,7 @@
       "note": "Closed-form preference alignment without a separate RM or PPO loop.",
       "caveat": "",
       "id": "B390_hvGa5Mba4c8",
-      "seq": "520"
+      "seq": "529"
     },
     {
       "stage": "S9",
@@ -12471,7 +12753,7 @@
       "note": "Critic-free group advantage estimation behind RLVR reasoning.",
       "caveat": "",
       "id": "B391_xT4jxQUl0X8",
-      "seq": "521"
+      "seq": "530"
     },
     {
       "stage": "S9",
@@ -12494,7 +12776,7 @@
       "note": "Benchmarking reasoning vs base LLMs and modular repo scaffold.",
       "caveat": "",
       "id": "B393_Kh9mqTzjuEQ",
-      "seq": "522"
+      "seq": "531"
     },
     {
       "stage": "S9",
@@ -12517,7 +12799,7 @@
       "note": "From-scratch reasoning generation harness & KV caching.",
       "caveat": "",
       "id": "B394_BJua0yjO5dk",
-      "seq": "523"
+      "seq": "532"
     },
     {
       "stage": "S9",
@@ -12540,7 +12822,7 @@
       "note": "Deterministic verifiable reward graders before RLVR training.",
       "caveat": "",
       "id": "B395_JQJ_8_jSAoY",
-      "seq": "524"
+      "seq": "533"
     },
     {
       "stage": "S9",
@@ -12563,7 +12845,7 @@
       "note": "Majority voting & sampling budgets at inference time.",
       "caveat": "",
       "id": "B396_t5y-kS9nNxU",
-      "seq": "525"
+      "seq": "534"
     },
     {
       "stage": "S9",
@@ -12586,7 +12868,7 @@
       "note": "Process scoring & iterative refinement loops.",
       "caveat": "",
       "id": "B397_TVMyOJ_3Gxo",
-      "seq": "526"
+      "seq": "535"
     },
     {
       "stage": "S9",
@@ -12609,7 +12891,7 @@
       "note": "Code GRPO group rollout optimization from scratch in PyTorch.",
       "caveat": "",
       "id": "B398_237Hf7Q3lgg",
-      "seq": "527"
+      "seq": "536"
     },
     {
       "stage": "S9",
@@ -12632,7 +12914,7 @@
       "note": "Reward collapse diagnostics, KL regularization & stability.",
       "caveat": "",
       "id": "B399_VxfUrUrrczs",
-      "seq": "528"
+      "seq": "537"
     },
     {
       "stage": "S9",
@@ -12655,7 +12937,7 @@
       "note": "Distilling long-CoT verification traces into compact models.",
       "caveat": "",
       "id": "B400_msp69FR5NZs",
-      "seq": "529"
+      "seq": "538"
     },
     {
       "stage": "S9",
@@ -12678,7 +12960,7 @@
       "note": "2026 update: Verifiable rewards, outcome grading & reasoning Scaling.",
       "caveat": "",
       "id": "B417_dIFAi87Ws4E",
-      "seq": "530"
+      "seq": "539"
     },
     {
       "stage": "S9",
@@ -12701,7 +12983,7 @@
       "note": "2026 update: Vision-language post-training, grounding & refusal tuning.",
       "caveat": "",
       "id": "B418_26FtD08ZpOU",
-      "seq": "531"
+      "seq": "540"
     },
     {
       "stage": "S9",
@@ -12724,7 +13006,7 @@
       "note": "Stochastic multi-turn reliability & pass^k metrics!",
       "caveat": "",
       "id": "B457_R78NYFkWH10",
-      "seq": "532"
+      "seq": "541"
     },
     {
       "stage": "S9",
@@ -12747,7 +13029,7 @@
       "note": "Start with the instructors’ definitions and course map before the lectures on test-time and train-time scaling.",
       "caveat": "",
       "id": "6YnLB0XbTnI",
-      "seq": "533"
+      "seq": "542"
     },
     {
       "stage": "S9",
@@ -12770,7 +13052,7 @@
       "note": "Best-of-N, majority voting & verifier-guided scaling laws!",
       "caveat": "",
       "id": "B460_-Ggc37xLj_Y",
-      "seq": "534"
+      "seq": "543"
     },
     {
       "stage": "S9",
@@ -12793,7 +13075,7 @@
       "note": "Outcome vs process reward models & resistance to reward hacking.",
       "caveat": "",
       "id": "B461_p7TdPUcPoik",
-      "seq": "535"
+      "seq": "544"
     },
     {
       "stage": "S9",
@@ -12816,7 +13098,7 @@
       "note": "Execution feedback loops in code, math & sandboxed agents.",
       "caveat": "",
       "id": "B462_Lxh9RF5S-K0",
-      "seq": "536"
+      "seq": "545"
     },
     {
       "stage": "S9",
@@ -12839,7 +13121,7 @@
       "note": "Tree search, MCTS & reflection.",
       "caveat": "",
       "id": "B463_Ml_fp9XkB8Y",
-      "seq": "537"
+      "seq": "546"
     },
     {
       "stage": "S9",
@@ -12862,7 +13144,7 @@
       "note": "Combining test-time compute with RLVR.",
       "caveat": "",
       "id": "B464_yVnmHSAy3ck",
-      "seq": "538"
+      "seq": "547"
     },
     {
       "stage": "S9",
@@ -12885,7 +13167,7 @@
       "note": "Follow the worked agent examples before the lecture on long-horizon evaluation.",
       "caveat": "",
       "id": "Uni9dqyuuDM",
-      "seq": "539"
+      "seq": "548"
     },
     {
       "stage": "S9",
@@ -12908,7 +13190,7 @@
       "note": "Pass^k, multi-step credit assignment & benchmark reliability.",
       "caveat": "",
       "id": "B465_8JAqLnTaZu4",
-      "seq": "540"
+      "seq": "549"
     }
   ]
 }
@@ -13000,7 +13282,7 @@
 
   function matches(item, terms) {
     if (!terms.length) return true;
-    const haystack = [item.seq, `#${item.seq}`, item.stage, item.course, item.creator, item.title, item.handoff, item.note, item.caveat, item.id]
+    const haystack = [item.seq, `#${item.seq}`, item.stage, item.course, item.creator, item.title, item.cue, item.handoff, item.note, item.caveat, item.id]
       .join(' ').toLowerCase();
     return terms.every(term => haystack.includes(term));
   }
