@@ -15,7 +15,6 @@
       --line: #dfe5da;
       --accent: #1a5943;
       --soft: #e8f0e4;
-      --hero: #13362d;
       --highlight: #d6efa1;
       --focus: #20664c;
       --radius: 18px;
@@ -58,27 +57,30 @@
     .nav-index { font-variant-numeric: tabular-nums; }
     .nav-index { color: var(--muted); font-size: .73rem; }
     .nav-overview { display: flex; justify-content: space-between; margin-bottom: 4px; }
+    @property --hero-mid { syntax: "<color>"; inherits: false; initial-value: #164238; }
+    @property --hero-edge { syntax: "<color>"; inherits: false; initial-value: #295845; }
+    @property --hero-glow { syntax: "<color>"; inherits: true; initial-value: #a3bc81; }
     .hero {
+      --hero-mid: #164238; --hero-edge: #295845; --hero-glow: #a3bc81;
       position: relative; isolation: isolate; overflow: hidden;
       padding: clamp(24px, 3.8vw, 55px); border-radius: 24px;
-      background: radial-gradient(ellipse at 95% 0, #73966145 0, transparent 54%),
-        linear-gradient(122deg, #102c24 10%, #164238 62%, #295845 100%);
-      color: #f9faee; box-shadow: 0 15px 35px #254f2f1a;
+      background: radial-gradient(ellipse at 95% 0, color-mix(in srgb, var(--hero-glow) 24%, transparent) 0, transparent 56%),
+        linear-gradient(122deg, #102c24 10%, var(--hero-mid) 62%, var(--hero-edge) 100%);
+      color: #f9faee; box-shadow: inset 0 1px #fff2, 0 15px 35px #254f2f1a;
+      transition: --hero-mid 480ms ease, --hero-edge 480ms ease, --hero-glow 480ms ease;
     }
-    main[data-stage^="S"] .hero { --contour: #d6efa129; }
-    main:is([data-stage="S4"], [data-stage="S5"]) .hero {
-      --contour: #f2dda130;
-      background: radial-gradient(ellipse at 95% 0, #a1a56755 0, transparent 58%),
-        linear-gradient(122deg, #192b25 10%, #314439 64%, #52674a 100%);
-    }
-    main:is([data-stage="S6"], [data-stage="S7"], [data-stage="S8"], [data-stage="S9"]) .hero {
-      --contour: #b8e5d530;
-      background: radial-gradient(ellipse at 95% 0, #728eb455 0, transparent 58%),
-        linear-gradient(122deg, #152b2b 10%, #1f4345 62%, #335763 100%);
-    }
+    main[data-stage="S2"] .hero { --hero-mid: #1d4337; --hero-edge: #315a44; --hero-glow: #afbd82; }
+    main[data-stage="S3"] .hero { --hero-mid: #254538; --hero-edge: #3b5d46; --hero-glow: #bebf87; }
+    main[data-stage="S4"] .hero { --hero-mid: #2c473a; --hero-edge: #455f49; --hero-glow: #cdc38f; }
+    main[data-stage="S5"] .hero { --hero-mid: #2a493e; --hero-edge: #465f4e; --hero-glow: #c8c79a; }
+    main[data-stage="S6"] .hero { --hero-mid: #244842; --hero-edge: #3c5e55; --hero-glow: #adbfa6; }
+    main[data-stage="S7"] .hero { --hero-mid: #214649; --hero-edge: #345b60; --hero-glow: #a0bcb8; }
+    main[data-stage="S8"] .hero { --hero-mid: #234450; --hero-edge: #34596a; --hero-glow: #99b6c6; }
+    main[data-stage="S9"] .hero { --hero-mid: #284354; --hero-edge: #3b5670; --hero-glow: #a1b5d2; }
     .hero::before {
       content: ""; position: absolute; pointer-events: none; inset: 0;
-      background: repeating-radial-gradient(ellipse at 99% 112%, transparent 0 14px, var(--contour, #d6efa129) 15px 16px, transparent 17px 24px);
+      background: repeating-radial-gradient(ellipse at 99% 112%, transparent 0 14px,
+        color-mix(in srgb, var(--hero-glow) 23%, transparent) 15px 16px, transparent 17px 24px);
       mask-image: linear-gradient(108deg, transparent 38%, #000 88%);
     }
     .hero-content { position: relative; z-index: 1; }
@@ -247,6 +249,7 @@
       .lesson-notes { margin-top: -3px; }
     }
     @media (prefers-reduced-motion: reduce) {
+      .hero { transition: none; }
       .milestone { animation: none; }
     }
   </style>
