@@ -4004,7 +4004,7 @@
           "url": "https://www.youtube.com/watch?v=nbBvuuNVfco"
         }
       ],
-      "note": "Read A = UΣVᵀ from right to left. Vᵀ changes coordinates, Σ scales along perpendicular directions and U maps back to output coordinates. Keeping the largest singular values gives a lower-rank approximation.",
+      "note": "Read X = UΣVᵀ from right to left. For real data, the columns of U and V are perpendicular unit vectors. Vᵀ changes coordinates, Σ stretches or shrinks each direction and U maps to the output. Rank counts the nonzero singular values. Retaining the largest ones gives a low-rank approximation.",
       "caveat": "",
       "id": "nbBvuuNVfco",
       "seq": "144"
@@ -5688,40 +5688,40 @@
       "course": "Splits, Text Baselines & Calibration",
       "creator": "CampusX",
       "video_id": "vo6gQz5lYRI",
-      "url": "https://www.youtube.com/watch?v=vo6gQz5lYRI&t=864s",
+      "url": "https://www.youtube.com/watch?v=vo6gQz5lYRI&t=857s",
       "title": "Text Representation | Bag of Words | TF-IDF | N-grams",
       "lang": "HI",
-      "duration_sec": 4137,
-      "duration_label": "1h 08m 57s",
+      "duration_sec": 4142,
+      "duration_label": "1h 09m 02s",
       "links": [
         {
-          "label": "Watch 14:24–18:00",
-          "url": "https://www.youtube.com/watch?v=vo6gQz5lYRI&t=864s"
+          "label": "Watch 14:17–18:00",
+          "url": "https://www.youtube.com/watch?v=vo6gQz5lYRI&t=857s"
         },
         {
-          "label": "Watch 33:25–1:38:46",
-          "url": "https://www.youtube.com/watch?v=vo6gQz5lYRI&t=2005s"
+          "label": "Watch 33:17–1:38:36",
+          "url": "https://www.youtube.com/watch?v=vo6gQz5lYRI&t=1997s"
         },
         {
           "label": "Worked sparse text classification baseline",
           "url": "https://scikit-learn.org/stable/auto_examples/text/plot_document_classification_20newsgroups.html"
         }
       ],
-      "note": "Follow how counts, n-grams and TF-IDF build sparse features. Use the scikit-learn companion for the actual baseline: normalize and deduplicate before splitting, fit TfidfVectorizer and LogisticRegression in one train-only pipeline, and inspect errors on untouched text. Keep a deterministic rules baseline alongside the sparse classifier.",
+      "note": "A corpus is the collection of documents. A vocabulary lists the tokens used as features. Follow counts, n-grams and TF-IDF. Group duplicates before splitting. Fit a pipeline of TfidfVectorizer and LogisticRegression on training data only. Compare with deterministic rules on the same held-out rows.",
       "caveat": "",
       "id": "B281_vo6gQz5lYRI",
       "seq": "215",
       "chapters": [
         [
-          864,
+          857,
           1080
         ],
         [
-          2005,
-          5926
+          1997,
+          5916
         ]
       ],
-      "cue": "Watch 14:24–18:00 · Watch 33:25–1:38:46"
+      "cue": "Watch 14:17–18:00 · Watch 33:17–1:38:36"
     },
     {
       "stage": "S4",
@@ -7589,32 +7589,32 @@
       "course": "Andrej Karpathy LLM Mastery",
       "creator": "Andrej Karpathy",
       "video_id": "zduSFxRajkE",
-      "url": "https://www.youtube.com/watch?v=zduSFxRajkE&t=350s",
+      "url": "https://www.youtube.com/watch?v=zduSFxRajkE",
       "title": "Let's build the GPT Tokenizer",
       "lang": "EN",
-      "duration_sec": 4778,
-      "duration_label": "1h 19m 38s",
+      "duration_sec": 5129,
+      "duration_label": "1h 25m 29s",
       "links": [
         {
-          "label": "Watch 5:50–1:25:28",
-          "url": "https://www.youtube.com/watch?v=zduSFxRajkE&t=350s"
+          "label": "Watch 0:00–1:25:29",
+          "url": "https://www.youtube.com/watch?v=zduSFxRajkE"
         },
         {
           "label": "minbpe source",
           "url": "https://github.com/karpathy/minbpe"
         }
       ],
-      "note": "Follow byte-level BPE, Unicode and UTF-8, encoding/decoding, regex pretokenization and special tokens.",
+      "note": "Start with the character IDs and embedding table from the preceding GPT lesson. Follow the move to UTF-8 bytes, repeated pair merges, encoding and decoding, regex boundaries and special tokens.",
       "caveat": "",
       "id": "B375_zduSFxRajkE",
       "seq": "290",
       "chapters": [
         [
-          350,
-          5128
+          0,
+          5129
         ]
       ],
-      "cue": "Watch 5:50–1:25:28"
+      "cue": "Watch 0:00–1:25:29"
     },
     {
       "stage": "S5",
@@ -7932,11 +7932,11 @@
       "url": "https://www.youtube.com/watch?v=OlhNZg4gOvA",
       "title": "Local sentence embeddings and semantic search (excerpt)",
       "lang": "EN",
-      "duration_sec": 1351,
-      "duration_label": "22m 31s",
+      "duration_sec": 1346,
+      "duration_label": "22m 26s",
       "links": [
         {
-          "label": "Watch 0:00–22:31",
+          "label": "Watch 0:00–22:26",
           "url": "https://www.youtube.com/watch?v=OlhNZg4gOvA"
         },
         {
@@ -7944,17 +7944,17 @@
           "url": "https://github.com/PradipNichite/Youtube-Tutorials/blob/main/Youtube_Course_Sentence_Transformers.ipynb"
         }
       ],
-      "note": "Local embedding and evaluation reliability. Use a short example set with known retrieval IDs. Audit cross-split similarities with a frozen encoder. Verify candidate pairs above 0.95 and regroup related rows before training.",
+      "note": "Follow sentence encoding and semantic search. For unit-length vectors, the dot product equals cosine similarity. To check for leakage, use a fixed encoder and review labeled pairs across a range of scores. Choose a cutoff on development examples and group confirmed duplicates before freezing the split.",
       "caveat": "",
       "id": "OlhNZg4gOvA",
       "seq": "301",
-      "cue": "Watch 0:00–22:31",
       "chapters": [
         [
           0,
-          1351
+          1346
         ]
-      ]
+      ],
+      "cue": "Watch 0:00–22:26"
     },
     {
       "stage": "S6",
@@ -8751,11 +8751,11 @@
       "url": "https://www.youtube.com/watch?v=_mUuhOwv9PY&t=191s",
       "title": "Python + MCP: Building MCP servers with FastMCP",
       "lang": "EN",
-      "duration_sec": 2755,
-      "duration_label": "45m 55s",
+      "duration_sec": 2753,
+      "duration_label": "45m 53s",
       "links": [
         {
-          "label": "Watch 3:11–49:06",
+          "label": "Watch 3:11–49:04",
           "url": "https://www.youtube.com/watch?v=_mUuhOwv9PY&t=191s"
         },
         {
@@ -8763,17 +8763,17 @@
           "url": "https://github.com/Azure-Samples/python-mcp-demos"
         }
       ],
-      "note": "Follow the complete MCP setup, including mcp.json from 10:09 and Inspector launch at 42:52. Use a local server, test fixtures and no credentials.",
+      "note": "Follow the local MCP server and client setup. The instructor discusses mcp.json around 21:00 and introduces Inspector around 46:50. Trace a tool call from its declared inputs to its returned result using local test data without credentials.",
       "caveat": "",
       "id": "B435__mUuhOwv9PY",
       "seq": "328",
       "chapters": [
         [
           191,
-          2946
+          2944
         ]
       ],
-      "cue": "Watch 3:11–49:06"
+      "cue": "Watch 3:11–49:04"
     },
     {
       "stage": "S7",
@@ -8820,28 +8820,28 @@
       "course": "AI Evals",
       "creator": "Hamel Husain (Shreya Shankar)",
       "video_id": "tqUDjc1HzO4",
-      "url": "https://www.youtube.com/watch?v=tqUDjc1HzO4&t=491s",
+      "url": "https://www.youtube.com/watch?v=tqUDjc1HzO4",
       "title": "Discovering failure modes in real AI traces (excerpt)",
       "lang": "EN",
-      "duration_sec": 1019,
-      "duration_label": "16m 59s",
+      "duration_sec": 1584,
+      "duration_label": "26m 24s",
       "links": [
         {
-          "label": "Watch 8:11–25:10",
-          "url": "https://www.youtube.com/watch?v=tqUDjc1HzO4&t=491s"
+          "label": "Watch 0:00–26:24",
+          "url": "https://www.youtube.com/watch?v=tqUDjc1HzO4"
         }
       ],
-      "note": "Preserve examples and counterexamples with a taxonomy and domain-specific priorities.",
+      "note": "Follow the full evaluation cycle. Inspect traces, name failures, measure how often they occur and prioritize fixes by severity and frequency. Revisit earlier examples when a new failure category emerges. Keep borderline cases for the annotation lesson.",
       "caveat": "",
       "id": "tqUDjc1HzO4",
       "seq": "330",
-      "cue": "Watch 8:11–25:10",
       "chapters": [
         [
-          491,
-          1510
+          0,
+          1584
         ]
-      ]
+      ],
+      "cue": "Watch 0:00–26:24"
     },
     {
       "id": "WEB_ANNOTATION_QC",
@@ -8918,11 +8918,11 @@
       "url": "https://www.youtube.com/watch?v=qNix1Tz8yH0",
       "title": "Berkeley Function Calling Leaderboard and multi-turn evaluation (excerpt)",
       "lang": "EN",
-      "duration_sec": 1028,
-      "duration_label": "17m 08s",
+      "duration_sec": 992,
+      "duration_label": "16m 32s",
       "links": [
         {
-          "label": "Watch 0:00–17:08",
+          "label": "Watch 0:00–16:32",
           "url": "https://www.youtube.com/watch?v=qNix1Tz8yH0"
         },
         {
@@ -8934,17 +8934,17 @@
           "url": "https://arxiv.org/html/2406.12045"
         }
       ],
-      "note": "Compare tool-name and argument scoring with actual state and multi-turn outcomes. Repeated-trial metrics follow judge calibration.",
+      "note": "Compare function names and arguments with changes to the environment. In the fuel and authentication examples, identify the starting state and decide whether the tool changed it as intended.",
       "caveat": "",
       "id": "qNix1Tz8yH0",
       "seq": "333",
-      "cue": "Watch 0:00–17:08",
       "chapters": [
         [
           0,
-          1028
+          992
         ]
-      ]
+      ],
+      "cue": "Watch 0:00–16:32"
     },
     {
       "stage": "S7",
@@ -9862,7 +9862,7 @@
           "url": "https://www.youtube.com/watch?v=IH2YdosJEZM"
         }
       ],
-      "note": "After offline checks, compare a baseline and a candidate by random assignment. If users make repeated requests, follow why keeping each user in one group matters. Decide which outcome to improve and which latency or cost limit to protect.",
+      "note": "An A/B test randomly assigns a baseline or a candidate. Choose one primary outcome, such as the share of users who finish a task, and a guardrail, such as p95 latency. Reuse Stage 3 power analysis for the smallest useful improvement. Follow why repeat visits from one user can belong together.",
       "caveat": "",
       "id": "IH2YdosJEZM",
       "seq": "363"
@@ -9885,7 +9885,7 @@
           "url": "https://www.youtube.com/watch?v=Zywxt3nt0JA"
         }
       ],
-      "note": "Check that the observed split matches the planned assignment before interpreting a lift. Revisit power, false positives and stopping decisions. Trace a suspicious result back to assignment or logging before recommending a rollout.",
+      "note": "The overall evaluation criterion (OEC) determines success. Guardrails limit harms. Check the observed allocation against the planned split before interpreting a lift. Trace how missing events or stopping at the first favorable result can distort a release decision.",
       "caveat": "",
       "id": "Zywxt3nt0JA",
       "seq": "364"
@@ -9990,7 +9990,7 @@
           "url": "https://huggingface.co/docs/peft/main/en/package_reference/lora"
         }
       ],
-      "note": "Follow the complete LoRA implementation. Combine rank-one updates as BA, freeze base weights and compare the same scaled adapter to PEFT with dropout off, tolerance 1e-5. Allow about 5 minutes for the companion reading.",
+      "note": "Follow the small classifier first. For a frozen weight matrix with m rows and n columns, multiply B (m × r) by A (r × n) to form an update of rank at most r. Check why initializing B to zero preserves the starting predictions. When comparing implementations, match scaling and disable dropout. Allow about 5 minutes for the companion reading.",
       "caveat": "",
       "id": "B369_PXWYUTMt-AU",
       "seq": "367",
