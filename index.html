@@ -3625,6 +3625,10 @@
         {
           "label": "Watch Video (4m 26s)",
           "url": "https://www.youtube.com/watch?v=5jwXThH6fg4"
+        },
+        {
+          "label": "Worked examples of finite sums",
+          "url": "https://www.mathsisfun.com/algebra/sigma-notation.html"
         }
       ],
       "note": "Expand a sum into individual terms before reading means and loss functions. The lower index is the starting value and the upper index is inclusive. Allow about 3 minutes for the companion reading.",
@@ -3766,7 +3770,7 @@
           "url": "https://www.youtube.com/watch?v=aKhhYguY0DQ"
         }
       ],
-      "note": "Compute each output entry as a row times a column. Check that inner dimensions match before composing transformations.",
+      "note": "Matrix addition combines matching entries of equal-sized matrices. For multiplication, check the inner dimensions, then pair each row with a column and sum the products.",
       "caveat": "",
       "id": "aKhhYguY0DQ",
       "seq": "134"
@@ -3977,7 +3981,7 @@
           "url": "https://www.youtube.com/watch?v=JgXLoBvRALA"
         }
       ],
-      "note": "np.dot, matmul @, transpose, norms.",
+      "note": "Follow the shapes through NumPy dot products, matrix multiplication and transposition. A vector’s Euclidean norm is its length, the square root of its dot product with itself.",
       "caveat": "",
       "id": "B084_JgXLoBvRALA",
       "seq": "143"
@@ -3988,21 +3992,21 @@
       "track": "core",
       "course": "Data-Driven Science and Engineering",
       "creator": "Steve Brunton",
-      "video_id": "gXbThCXjZFM",
-      "url": "https://www.youtube.com/watch?v=gXbThCXjZFM",
-      "title": "Singular value decomposition: visual overview",
+      "video_id": "nbBvuuNVfco",
+      "url": "https://www.youtube.com/watch?v=nbBvuuNVfco",
+      "title": "Singular value decomposition, mathematical overview",
       "lang": "EN",
-      "duration_sec": 404,
-      "duration_label": "6m 44s",
+      "duration_sec": 770,
+      "duration_label": "12m 50s",
       "links": [
         {
-          "label": "Watch Video (6m 44s)",
-          "url": "https://www.youtube.com/watch?v=gXbThCXjZFM"
+          "label": "Watch Video (12m 50s)",
+          "url": "https://www.youtube.com/watch?v=nbBvuuNVfco"
         }
       ],
-      "note": "Read the two basis changes and diagonal stretches. Keeping the largest singular values gives a low-rank approximation. Reuse this picture for PCA and LoRA.",
+      "note": "Read A = UΣVᵀ from right to left. Vᵀ changes coordinates, Σ scales along perpendicular directions and U maps back to output coordinates. Keeping the largest singular values gives a lower-rank approximation.",
       "caveat": "",
-      "id": "gXbThCXjZFM",
+      "id": "nbBvuuNVfco",
       "seq": "144"
     },
     {
@@ -4266,7 +4270,7 @@
       "creator": "Khan Academy",
       "video_id": "uzkc-qNVoOk",
       "url": "https://www.youtube.com/watch?v=uzkc-qNVoOk",
-      "title": "Probability explained, independent and dependent events",
+      "title": "Probability basics and mutually exclusive events",
       "lang": "EN",
       "duration_sec": 498,
       "duration_label": "8m 18s",
@@ -4276,7 +4280,7 @@
           "url": "https://www.youtube.com/watch?v=uzkc-qNVoOk"
         }
       ],
-      "note": "Trace how the sample space changes when an outcome is known. Distinguish a joint event from conditioning before Bayes.",
+      "note": "Count equally likely outcomes. A single die cannot show both 2 and 3. By contrast, separate fair rolls are independent because knowing the first result leaves the second roll’s probabilities unchanged.",
       "caveat": "",
       "id": "uzkc-qNVoOk",
       "seq": "156"
@@ -4322,10 +4326,33 @@
           "url": "https://www.youtube.com/watch?v=oI3hZJqXJuc"
         }
       ],
-      "note": "Quick bridge to applied stats. A Bernoulli variable is one binary outcome. A binomial count sums independent trials with a common probability.",
+      "note": "A histogram groups observations into ranges and shows how often each occurs. A distribution describes how probability is spread across outcomes. One yes/no trial is Bernoulli. Counting successes in independent trials with the same success probability gives a binomial count.",
       "caveat": "",
       "id": "B231_oI3hZJqXJuc",
       "seq": "158"
+    },
+    {
+      "stage": "S3",
+      "kind": "course",
+      "track": "core",
+      "course": "Applied Statistics & MLE (StatQuest)",
+      "creator": "StatQuest with Josh Starmer",
+      "video_id": "rzFX5NWojp0",
+      "url": "https://www.youtube.com/watch?v=rzFX5NWojp0",
+      "title": "The Normal Distribution, Clearly Explained!!!",
+      "lang": "EN",
+      "duration_sec": 312,
+      "duration_label": "5m 12s",
+      "links": [
+        {
+          "label": "Watch Video (5m 12s)",
+          "url": "https://www.youtube.com/watch?v=rzFX5NWojp0"
+        }
+      ],
+      "note": "Locate the centre and spread of the bell curve. The mean is the average and the standard deviation measures spread. The next two lessons explain how to estimate both from a sample.",
+      "caveat": "",
+      "id": "B237_rzFX5NWojp0",
+      "seq": "159"
     },
     {
       "stage": "S3",
@@ -4348,7 +4375,7 @@
       "note": "Sample statistics vs unobserved population truth.",
       "caveat": "",
       "id": "B232_vikkiwjQqfU",
-      "seq": "159"
+      "seq": "160"
     },
     {
       "stage": "S3",
@@ -4371,7 +4398,7 @@
       "note": "Bessel correction n-1 intuition. Sigma means sum over data points. Divide squared deviations by n for a population and n minus one for sample variance.",
       "caveat": "",
       "id": "B233_SzZ6GpcfoQY",
-      "seq": "160"
+      "seq": "161"
     },
     {
       "stage": "S3",
@@ -4394,7 +4421,7 @@
       "note": "Expected routing cost per triage decision.",
       "caveat": "",
       "id": "B242_KLs_7b7SKi4",
-      "seq": "161"
+      "seq": "162"
     },
     {
       "stage": "S3",
@@ -4417,29 +4444,6 @@
       "note": "Base-rate neglect and calibrated decision thresholds.",
       "caveat": "",
       "id": "B162_HZGCoVF3YvM",
-      "seq": "162"
-    },
-    {
-      "stage": "S3",
-      "kind": "course",
-      "track": "core",
-      "course": "Applied Statistics & MLE (StatQuest)",
-      "creator": "StatQuest with Josh Starmer",
-      "video_id": "rzFX5NWojp0",
-      "url": "https://www.youtube.com/watch?v=rzFX5NWojp0",
-      "title": "The Normal Distribution, Clearly Explained!!!",
-      "lang": "EN",
-      "duration_sec": 312,
-      "duration_label": "5m 12s",
-      "links": [
-        {
-          "label": "Watch Video (5m 12s)",
-          "url": "https://www.youtube.com/watch?v=rzFX5NWojp0"
-        }
-      ],
-      "note": "Applied Z-thresholds.",
-      "caveat": "",
-      "id": "B237_rzFX5NWojp0",
       "seq": "163"
     },
     {
@@ -4483,7 +4487,7 @@
           "url": "https://www.youtube.com/watch?v=YAlJCEDH2uY"
         }
       ],
-      "note": "Why sample eval averages normalize.",
+      "note": "Compare means from repeated independent samples of the same size. With finite variance, the distribution of sample means approaches a bell shape as sample size grows. Individual observations can remain skewed.",
       "caveat": "",
       "id": "B238_YAlJCEDH2uY",
       "seq": "165"
@@ -4575,7 +4579,7 @@
           "url": "https://www.youtube.com/watch?v=xZ_z8KWkhXE"
         }
       ],
-      "note": "Scale-invariant correlation & p-value.",
+      "note": "Correlation measures the direction and strength of a linear relationship. The p-value preview asks how unusual a result this extreme would be under zero correlation. Hypothesis testing follows shortly.",
       "caveat": "",
       "id": "B241_xZ_z8KWkhXE",
       "seq": "169"
@@ -4598,7 +4602,7 @@
           "url": "https://www.youtube.com/watch?v=67zCIqdeXpo"
         }
       ],
-      "note": "Clustered/correlated prompts reduce effective n!",
+      "note": "Technical replicates measure the same subject repeatedly. Biological replicates use distinct subjects. Likewise, ten responses to one prompt give less evidence about new prompts than ten independent prompts.",
       "caveat": "",
       "id": "B239_67zCIqdeXpo",
       "seq": "170"
@@ -4644,7 +4648,7 @@
           "url": "https://www.youtube.com/watch?v=5koKb5B_YWo"
         }
       ],
-      "note": "One-sided vs two-sided tests.",
+      "note": "Identify the alternative to the null. A two-sided test allows a change in either direction. A one-sided test specifies the direction in advance.",
       "caveat": "",
       "id": "B244_5koKb5B_YWo",
       "seq": "172"
@@ -4906,7 +4910,7 @@
           "url": "https://www.youtube.com/watch?v=okjYjClSjOg"
         }
       ],
-      "note": "Diagnose heavy-tailed residual errors.",
+      "note": "A quantile is a cutoff in sorted data. The median is the 50th percentile. Compare matching quantiles on the two axes and look for departures from the line near the tails.",
       "caveat": "",
       "id": "B253_okjYjClSjOg",
       "seq": "183"
@@ -4998,7 +5002,7 @@
           "url": "https://www.youtube.com/watch?v=eJIp_mgVLwE"
         }
       ],
-      "note": "Non-linear feature relevance beyond Pearson correlation.",
+      "note": "R² describes the share of variation explained by a standard fitted regression with an intercept. Here it is a comparison. Focus on how knowing one variable reduces uncertainty about another.",
       "caveat": "",
       "id": "B258_eJIp_mgVLwE",
       "seq": "187"
@@ -5106,25 +5110,21 @@
       "track": "core",
       "course": "Data-Driven Science and Engineering",
       "creator": "Steve Brunton",
-      "video_id": "02QCtHM1qb4",
-      "url": "https://www.youtube.com/watch?v=02QCtHM1qb4",
-      "title": "Least squares regression with the SVD",
+      "video_id": "PjeOmOz9jSY",
+      "url": "https://www.youtube.com/watch?v=PjeOmOz9jSY",
+      "title": "Linear systems, least squares and the pseudoinverse",
       "lang": "EN",
-      "duration_sec": 343,
-      "duration_label": "5m 43s",
+      "duration_sec": 712,
+      "duration_label": "11m 52s",
       "links": [
         {
-          "label": "Watch Video (5m 43s)",
-          "url": "https://www.youtube.com/watch?v=02QCtHM1qb4"
-        },
-        {
-          "label": "Worked pseudoinverse and least-squares explanation",
+          "label": "Watch Video (11m 52s)",
           "url": "https://www.youtube.com/watch?v=PjeOmOz9jSY"
         }
       ],
-      "note": "After the first linear regression example, connect its fitted line to the least-squares matrix problem. Reuse the visual SVD from Stage 3 to understand the pseudoinverse solution.",
+      "note": "For Ax ≈ b, follow why a rectangular matrix can lack an ordinary inverse. The pseudoinverse gives the least-squares solution of smallest length. Reverse the coordinate changes and invert only nonzero singular values.",
       "caveat": "",
-      "id": "02QCtHM1qb4",
+      "id": "PjeOmOz9jSY",
       "seq": "192"
     },
     {
@@ -5785,6 +5785,10 @@
         {
           "label": "Watch Video (17m 18s)",
           "url": "https://www.youtube.com/watch?v=rG2EfFOXyg0"
+        },
+        {
+          "label": "ECE formula and bin weights only",
+          "url": "https://lightning.ai/docs/torchmetrics/stable/classification/calibration_error"
         }
       ],
       "note": "Proper scoring rules (Brier score), ECE bins, Platt sigmoid vs Isotonic calibration. Bin probabilities, compare average confidence to accuracy and weight absolute gaps by bin size for ECE. Report bin choices and Brier score. Allow about 4 minutes for the companion reading.",
@@ -6230,7 +6234,7 @@
           "url": "https://www.youtube.com/watch?v=3CC4N4z3GJc"
         }
       ],
-      "note": "Pseudo-residual fitting intuition.",
+      "note": "AdaBoost gives more weight to examples the previous classifier missed. In this regression example, each new tree predicts the residuals left by the current model. Follow how its scaled predictions update the fit.",
       "caveat": "",
       "id": "B329_3CC4N4z3GJc",
       "seq": "236"
@@ -6518,7 +6522,7 @@
           "url": "https://www.youtube.com/watch?v=NBg7YirBTN8"
         }
       ],
-      "note": "Coalitional game-theoretic SHAP feature attribution for GBDT & tabular debugging.",
+      "note": "A partial dependence plot averages predictions as one feature varies. Here, follow how adding a feature to different groups changes a prediction and how those contributions are averaged.",
       "caveat": "",
       "id": "B338_NBg7YirBTN8",
       "seq": "248"
@@ -6929,7 +6933,7 @@
           "url": "https://www.youtube.com/watch?v=34PDIFvvESc"
         }
       ],
-      "note": "Follow mini-batch statistics, learned scale and offset, and running statistics at evaluation. Contrast normalization axes in LayerNorm.",
+      "note": "Follow the mean and variance of a mini-batch and the learned scale and shift. In PyTorch, BatchNorm normally uses running statistics at evaluation. LayerNorm comes later.",
       "caveat": "",
       "id": "34PDIFvvESc",
       "seq": "265"
@@ -7366,7 +7370,7 @@
           "url": "https://www.youtube.com/watch?v=AsNTP8Kwu80"
         }
       ],
-      "note": "Vanishing/exploding gradients motivating Transformers.",
+      "note": "Follow a hidden state through time and see why repeated multiplication during backpropagation can shrink or amplify gradients.",
       "caveat": "",
       "id": "B352_AsNTP8Kwu80",
       "seq": "280"
@@ -7389,7 +7393,7 @@
           "url": "https://www.youtube.com/watch?v=YCzL96nL7j0"
         }
       ],
-      "note": "Gated state carry vs quadratic attention.",
+      "note": "Trace what the forget, input and output gates do to the cell state and hidden state. Compare this with the preceding recurrent network.",
       "caveat": "",
       "id": "B353_YCzL96nL7j0",
       "seq": "281"
@@ -8371,10 +8375,6 @@
           "url": "https://www.youtube.com/watch?v=XvKiTfd6Xvo"
         },
         {
-          "label": "Local embedding workflow",
-          "url": "https://www.youtube.com/watch?v=OlhNZg4gOvA"
-        },
-        {
           "label": "Local MiniLM reranking example",
           "url": "https://sbert.net/docs/cross_encoder/usage/usage.html"
         },
@@ -8450,14 +8450,6 @@
         },
         {
           "label": "Watch 1:05:05–1:11:39",
-          "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8&t=3905s"
-        },
-        {
-          "label": "Routing (52:07–59:08)",
-          "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8&t=3127s"
-        },
-        {
-          "label": "Multi-representation indexing (1:05:05–1:11:39)",
           "url": "https://www.youtube.com/watch?v=sVcwVQRHIc8&t=3905s"
         }
       ],
@@ -9506,7 +9498,7 @@
           "url": "https://www.youtube.com/watch?v=5ZlavKF_98U"
         }
       ],
-      "note": "Linux or supported environment for the GPU demo. If Windows has no compatible device, watch and benchmark a local Ollama service; don't assume local vLLM equals Ollama or install prerequisites unbounded.",
+      "note": "Follow how PagedAttention allocates blocks for cached keys and values. On Windows without a supported GPU environment, treat the installation as a demonstration.",
       "caveat": "",
       "id": "B477_5ZlavKF_98U",
       "seq": "350",
@@ -9853,6 +9845,52 @@
       "seq": "362"
     },
     {
+      "stage": "S8",
+      "kind": "course",
+      "track": "core",
+      "course": "Online experiments",
+      "creator": "Emma Ding",
+      "video_id": "IH2YdosJEZM",
+      "url": "https://www.youtube.com/watch?v=IH2YdosJEZM",
+      "title": "Choosing the randomization unit in A/B tests",
+      "lang": "EN",
+      "duration_sec": 510,
+      "duration_label": "8m 30s",
+      "links": [
+        {
+          "label": "Watch Video (8m 30s)",
+          "url": "https://www.youtube.com/watch?v=IH2YdosJEZM"
+        }
+      ],
+      "note": "After offline checks, compare a baseline and a candidate by random assignment. If users make repeated requests, follow why keeping each user in one group matters. Decide which outcome to improve and which latency or cost limit to protect.",
+      "caveat": "",
+      "id": "IH2YdosJEZM",
+      "seq": "363"
+    },
+    {
+      "stage": "S8",
+      "kind": "course",
+      "track": "core",
+      "course": "Online experiments",
+      "creator": "Ronny Kohavi and Luke Sonnet · GrowthBook",
+      "video_id": "Zywxt3nt0JA",
+      "url": "https://www.youtube.com/watch?v=Zywxt3nt0JA",
+      "title": "Trustworthy A/B testing before release",
+      "lang": "EN",
+      "duration_sec": 3570,
+      "duration_label": "59m 30s",
+      "links": [
+        {
+          "label": "Watch Video (59m 30s)",
+          "url": "https://www.youtube.com/watch?v=Zywxt3nt0JA"
+        }
+      ],
+      "note": "Check that the observed split matches the planned assignment before interpreting a lift. Revisit power, false positives and stopping decisions. Trace a suspicious result back to assignment or logging before recommending a rollout.",
+      "caveat": "",
+      "id": "Zywxt3nt0JA",
+      "seq": "364"
+    },
+    {
       "stage": "S9",
       "kind": "course",
       "track": "core",
@@ -9873,7 +9911,7 @@
       "note": "Contrastive InfoNCE vision-language pretraining.",
       "caveat": "",
       "id": "B385_L3BTG8ETY_Y",
-      "seq": "363"
+      "seq": "365"
     },
     {
       "stage": "S9",
@@ -9912,7 +9950,7 @@
       "note": "Follow SigLIP loss and the PaliGemma projector and token merge. Use the supplied vision tower. For deduplication compare normalized SigLIP image features with pHash candidates. Validate the 0.95 similarity starting threshold on labeled pairs before grouping splits. Allow about 5 minutes for the companion reading.",
       "caveat": "",
       "id": "B386_vAmKB7iPkWw",
-      "seq": "364",
+      "seq": "366",
       "chapters": [
         [
           1379,
@@ -9955,7 +9993,7 @@
       "note": "Follow the complete LoRA implementation. Combine rank-one updates as BA, freeze base weights and compare the same scaled adapter to PEFT with dropout off, tolerance 1e-5. Allow about 5 minutes for the companion reading.",
       "caveat": "",
       "id": "B369_PXWYUTMt-AU",
-      "seq": "365",
+      "seq": "367",
       "cue": "Watch 0:00–26:54",
       "chapters": [
         [
@@ -9986,7 +10024,7 @@
       "note": "Follow the model and training setup before Part 2.",
       "caveat": "",
       "id": "ACxyIp0M_UI",
-      "seq": "366",
+      "seq": "368",
       "cue": "GPU fine-tuning walkthrough"
     },
     {
@@ -10014,7 +10052,7 @@
       ],
       "note": "Check the actual template supports assistant masks. Inspect one tokenized conversation. Set prompt, padding and image placeholder labels to -100 and preserve assistant targets. Verify image spans survive collation.",
       "caveat": "",
-      "seq": "367"
+      "seq": "369"
     },
     {
       "stage": "S9",
@@ -10057,7 +10095,7 @@
       "note": "Trace NF4 base weights, trainable adapters and checkpoint reload with PeftModel.from_pretrained. For Qwen3-VL-2B use its processor and the TRL VLM example. Preserve image tokens and verify the loss mask. Review T4 compatibility and memory separately. A two-GPU run is a later project measurement. Allow about 12 minutes for the companion reading.",
       "caveat": "",
       "id": "B388_RNORMID4qeI",
-      "seq": "368",
+      "seq": "370",
       "handoff": "The 4-bit training demo uses a supported GPU. Follow the instructor’s notebook outputs if the local machine has only a CPU.",
       "cue": "Use the current TRL example. Reload saved adapter weights with PeftModel.from_pretrained.",
       "reading_sec": 720
@@ -10083,7 +10121,7 @@
       "note": "Closed-form preference alignment without a separate RM or PPO loop.",
       "caveat": "",
       "id": "B390_hvGa5Mba4c8",
-      "seq": "369"
+      "seq": "371"
     },
     {
       "id": "REVIEW_VLM_DPO",
@@ -10110,7 +10148,7 @@
       ],
       "note": "Follow image plus prompt, chosen response, rejected response and the processor. Compare the same held-out image pairs using the base, SFT and DPO checkpoints; keep the image/document groups disjoint across splits. Hold the image and prompt fixed for chosen and rejected completions. Keep preference data separate from final evaluation.",
       "caveat": "",
-      "seq": "370"
+      "seq": "372"
     },
     {
       "stage": "S9",
@@ -10137,7 +10175,7 @@
       "note": "Follow agent/environment interaction, reward and the difference between choosing actions with a policy and estimating their future value.",
       "caveat": "",
       "id": "q0BiUn5LiBc",
-      "seq": "371",
+      "seq": "373",
       "chapters": [
         [
           127,
@@ -10167,7 +10205,7 @@
       "note": "Follow policy ratios, advantage and clipping. This is the vocabulary the next GRPO lecture reuses.",
       "caveat": "",
       "id": "8jtAzxUwDj0",
-      "seq": "372"
+      "seq": "374"
     },
     {
       "stage": "S9",
@@ -10194,7 +10232,7 @@
       "note": "Trace the same prompt through several generations, verify each result, and see how the group-relative reward encourages a change. Watch for near-zero reward variance and unreliable verifiers before using the trainer.",
       "caveat": "",
       "id": "B391_xT4jxQUl0X8",
-      "seq": "373"
+      "seq": "375"
     },
     {
       "stage": "S9",
@@ -10217,7 +10255,7 @@
       "note": "After GRPO, compare verifier errors with actual task outcomes and identify reward gaming.",
       "caveat": "",
       "id": "B461_p7TdPUcPoik",
-      "seq": "374"
+      "seq": "376"
     }
   ]
 }
